@@ -2283,7 +2283,7 @@
     "exibido_em": "2026-11-25T20:29:26Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0731,
+    "epss_max": 0.1242,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -2496,7 +2496,7 @@
     "exibido_em": "2026-11-24T14:37:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0114,
+    "epss_max": 0.0145,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -2728,6 +2728,90 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005",
         "publicado": "2026-11-28T10:17:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-138199": {
+    "cve": "CVE-2026-138199",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.9,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-29T06:17:52Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-11-29T06:17:52Z",
+    "exibido_em": "2026-11-29T19:16:00Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0187,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
+        "publicado": "2026-11-29T06:17:52Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-138201": {
+    "cve": "CVE-2026-138201",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.9,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-29T07:17:59Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-11-29T07:17:59Z",
+    "exibido_em": "2026-11-29T19:16:00Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0184,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138201",
+        "publicado": "2026-11-29T07:17:59Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-138223": {
+    "cve": "CVE-2026-138223",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-29T13:17:04Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-11-29T13:17:04Z",
+    "exibido_em": "2026-11-29T19:16:00Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
+        "publicado": "2026-11-29T13:17:04Z"
       }
     ],
     "prioridade_max": "P2"
