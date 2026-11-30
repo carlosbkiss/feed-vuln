@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-29",
-  "foto_em": "2026-11-29T19:16:00Z",
+  "foto_em": "2026-11-30T01:27:09Z",
   "metricas": {
     "janela_dias": 7,
     "elegiveis": 58,
@@ -12,7 +12,7 @@
     "epss_alto": 9,
     "novos_7d": 35,
     "radar_dias": 14,
-    "fora_do_escopo": 31,
+    "fora_do_escopo": 33,
     "artigos": 328,
     "artigos_com_cve": 60,
     "keyword_rn004": 68,
@@ -30,7 +30,7 @@
     "kev_com_noticia_antes": 18,
     "kev_cobertura_pct": 1.0,
     "sem_cve_exploracao": 15,
-    "fontes_ok": 13,
+    "fontes_ok": 12,
     "fontes_total": 13
   },
   "fontes": [
@@ -110,7 +110,7 @@
       "id": "cybernews",
       "nome": "Cybernews",
       "grupo": "noticias",
-      "estado": "ok",
+      "estado": "erro",
       "papel": "sem retorno",
       "artigos": 69,
       "cves_elegiveis": 0,
@@ -215,8 +215,10 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
-  "falhas_por_fonte": {},
+  "rodadas": 2,
+  "falhas_por_fonte": {
+    "Cybernews": 1
+  },
   "p0": [
     "CVE-2026-136716",
     "CVE-2026-123903",
