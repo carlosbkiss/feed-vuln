@@ -1004,7 +1004,7 @@
     "cve": "CVE-2026-120705",
     "produto": "OSGeo GeoServer",
     "titulo": "OSGeo GeoServer XML Injection Vulnerability",
-    "cvss": null,
+    "cvss": 8.6,
     "prioridade": "P2",
     "elegivel_por": [
       "zero-day",
@@ -1018,10 +1018,10 @@
     },
     "primeira_vez": "2026-11-25T12:48:54Z",
     "primeira_noticia": "2026-11-25T12:48:54Z",
-    "publicado_nvd": null,
+    "publicado_nvd": "2026-11-30T18:18:29Z",
     "exibido_em": "2026-11-27T19:58:59Z",
     "aguardando_nota_desde": "2026-11-25T12:48:54Z",
-    "nota_chegou_em": null,
+    "nota_chegou_em": "2026-12-01T00:06:23Z",
     "epss_max": null,
     "poc_qtd": 0,
     "fontes": [
@@ -1039,6 +1039,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-11-27T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+        "publicado": "2026-11-30T18:18:29Z"
       }
     ],
     "prioridade_max": "P2"
@@ -1360,7 +1365,7 @@
     "aguardando_nota_desde": "2026-11-19T16:30:55Z",
     "nota_chegou_em": "2026-11-20T18:39:04Z",
     "epss_max": 0.0501,
-    "poc_qtd": 8,
+    "poc_qtd": 9,
     "fontes": [
       {
         "nome": "NVD",
@@ -1559,6 +1564,49 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124450",
         "publicado": "2026-11-08T14:18:12Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-125160": {
+    "cve": "CVE-2026-125160",
+    "produto": "TYPO3 TYPO3 CMS",
+    "titulo": "TYPO3 CMS Information Disclosure Vulnerability",
+    "cvss": 6.3,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-11-30",
+      "prazo": "2026-12-14",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-11-17T11:17:25Z",
+    "primeira_noticia": "2026-11-30T12:00:00Z",
+    "publicado_nvd": "2026-11-17T11:17:25Z",
+    "exibido_em": "2026-12-01T00:06:23Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0052,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+        "publicado": "2026-11-17T11:17:25Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
+        "publicado": "2026-11-30"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-11-30T12:00:00Z"
       }
     ],
     "prioridade_max": "P2"
@@ -1793,7 +1841,7 @@
     "cve": "CVE-2026-129243",
     "produto": "OSGeo GeoServer",
     "titulo": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-    "cvss": null,
+    "cvss": 8.8,
     "prioridade": "P2",
     "elegivel_por": [
       "zero-day",
@@ -1807,10 +1855,10 @@
     },
     "primeira_vez": "2026-11-25T12:48:54Z",
     "primeira_noticia": "2026-11-25T12:48:54Z",
-    "publicado_nvd": null,
+    "publicado_nvd": "2026-11-30T18:18:30Z",
     "exibido_em": "2026-11-27T19:58:59Z",
     "aguardando_nota_desde": "2026-11-25T12:48:54Z",
-    "nota_chegou_em": null,
+    "nota_chegou_em": "2026-12-01T00:06:23Z",
     "epss_max": null,
     "poc_qtd": 0,
     "fontes": [
@@ -1828,6 +1876,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-11-27T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+        "publicado": "2026-11-30T18:18:30Z"
       }
     ],
     "prioridade_max": "P2"
@@ -1948,7 +2001,7 @@
     "aguardando_nota_desde": "2026-11-23T09:11:56Z",
     "nota_chegou_em": "2026-11-23T14:41:08Z",
     "epss_max": 0.0429,
-    "poc_qtd": 4,
+    "poc_qtd": 5,
     "fontes": [
       {
         "nome": "NVD",
@@ -2284,7 +2337,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.1242,
-    "poc_qtd": 2,
+    "poc_qtd": 3,
     "fontes": [
       {
         "nome": "NVD",
@@ -2645,7 +2698,7 @@
     "exibido_em": "2026-11-26T20:12:03Z",
     "aguardando_nota_desde": "2026-11-26T07:02:34Z",
     "nota_chegou_em": "2026-11-27T19:58:59Z",
-    "epss_max": 0.0546,
+    "epss_max": 0.0548,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -2805,8 +2858,8 @@
     "exibido_em": "2026-11-29T19:16:00Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
-    "poc_qtd": 0,
+    "epss_max": 0.0101,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
@@ -3385,7 +3438,7 @@
     "exibido_em": "2026-11-18T19:24:42Z",
     "aguardando_nota_desde": "2026-11-17T16:11:10Z",
     "nota_chegou_em": "2026-11-18T19:24:42Z",
-    "epss_max": 0.0587,
+    "epss_max": 0.0655,
     "poc_qtd": 5,
     "fontes": [
       {
