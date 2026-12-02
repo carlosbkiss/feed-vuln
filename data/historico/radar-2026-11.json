@@ -683,6 +683,54 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-115560": {
+    "cve": "CVE-2026-115560",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.2,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-19T01:49:53Z",
+    "primeira_noticia": "2026-11-19T01:49:53Z",
+    "publicado_nvd": "2026-11-19T15:17:24Z",
+    "exibido_em": "2026-12-02T09:02:49Z",
+    "aguardando_nota_desde": "2026-11-19T01:49:53Z",
+    "nota_chegou_em": "2026-12-02T09:02:49Z",
+    "epss_max": 0.8658,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/php-critical-vulnerabilities/",
+        "publicado": "2026-11-19T01:49:53Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/php-readies-critical-security-updates-to-patch-another-rce-flaw/",
+        "publicado": "2026-11-19T07:45:17Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/php-8-released/",
+        "publicado": "2026-11-19T14:42:41Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115560",
+        "publicado": "2026-11-19T15:17:24Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
+        "publicado": "2026-11-19T15:18:07Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-115731": {
     "cve": "CVE-2026-115731",
     "produto": "Perforce Puppet Enterprise",
@@ -989,7 +1037,7 @@
     "exibido_em": "2026-11-21T10:39:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0216,
+    "epss_max": 0.0233,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1022,8 +1070,8 @@
     "exibido_em": "2026-11-27T19:58:59Z",
     "aguardando_nota_desde": "2026-11-25T12:48:54Z",
     "nota_chegou_em": "2026-12-01T00:06:23Z",
-    "epss_max": null,
-    "poc_qtd": 0,
+    "epss_max": 0.2124,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "The Hacker News",
@@ -1109,6 +1157,64 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-123007": {
+    "cve": "CVE-2026-123007",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.2,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-18T16:05:50Z",
+    "primeira_noticia": "2026-11-18T16:05:50Z",
+    "publicado_nvd": "2026-11-18T16:18:04Z",
+    "exibido_em": "2026-12-02T09:02:49Z",
+    "aguardando_nota_desde": "2026-11-18T16:05:50Z",
+    "nota_chegou_em": "2026-12-02T09:02:49Z",
+    "epss_max": 0.4613,
+    "poc_qtd": 40,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/nginx-http-2-vulnerabilities/",
+        "publicado": "2026-11-18T16:05:50Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123007",
+        "publicado": "2026-11-18T16:18:04Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
+        "publicado": "2026-11-18T18:31:17Z"
+      },
+      {
+        "nome": "Fortinet PSIRT",
+        "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+        "publicado": "2026-11-20T08:00:00Z"
+      },
+      {
+        "nome": "Cisco PSIRT",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "publicado": "2026-11-20T16:00:00Z"
+      },
+      {
+        "nome": "Palo Alto Security Advisories",
+        "link": "https://security.paloaltonetworks.com/CVE-2026-123633",
+        "publicado": "2026-11-20T23:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/palo-alto-confirms-nginx-rce-vulnerabilities/",
+        "publicado": "2026-11-23T05:40:07Z"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-123039": {
     "cve": "CVE-2026-123039",
@@ -1308,6 +1414,59 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-123633": {
+    "cve": "CVE-2026-123633",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.2,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-18T16:05:50Z",
+    "primeira_noticia": "2026-11-18T16:05:50Z",
+    "publicado_nvd": "2026-11-18T16:18:04Z",
+    "exibido_em": "2026-12-02T09:02:49Z",
+    "aguardando_nota_desde": "2026-11-18T16:05:50Z",
+    "nota_chegou_em": "2026-12-02T09:02:49Z",
+    "epss_max": 0.2245,
+    "poc_qtd": 10,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/nginx-http-2-vulnerabilities/",
+        "publicado": "2026-11-18T16:05:50Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633",
+        "publicado": "2026-11-18T16:18:04Z"
+      },
+      {
+        "nome": "Fortinet PSIRT",
+        "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+        "publicado": "2026-11-20T08:00:00Z"
+      },
+      {
+        "nome": "Cisco PSIRT",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+        "publicado": "2026-11-20T16:00:00Z"
+      },
+      {
+        "nome": "Palo Alto Security Advisories",
+        "link": "https://security.paloaltonetworks.com/CVE-2026-123633",
+        "publicado": "2026-11-20T23:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/palo-alto-confirms-nginx-rce-vulnerabilities/",
+        "publicado": "2026-11-23T05:40:07Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-123710": {
     "cve": "CVE-2026-123710",
     "produto": "",
@@ -1433,7 +1592,7 @@
     "exibido_em": "2026-11-24T14:37:30Z",
     "aguardando_nota_desde": "2026-11-24T13:28:26Z",
     "nota_chegou_em": "2026-11-26T20:12:03Z",
-    "epss_max": 0.0923,
+    "epss_max": 0.2071,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1590,7 +1749,7 @@
     "exibido_em": "2026-12-01T00:06:23Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0052,
+    "epss_max": 0.0112,
     "poc_qtd": null,
     "fontes": [
       {
@@ -1859,7 +2018,7 @@
     "exibido_em": "2026-11-27T19:58:59Z",
     "aguardando_nota_desde": "2026-11-25T12:48:54Z",
     "nota_chegou_em": "2026-12-01T00:06:23Z",
-    "epss_max": null,
+    "epss_max": 0.7119,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1936,7 +2095,7 @@
     "exibido_em": "2026-11-19T02:35:56Z",
     "aguardando_nota_desde": "2026-11-18T17:10:45Z",
     "nota_chegou_em": "2026-11-20T18:39:04Z",
-    "epss_max": 0.4007,
+    "epss_max": 0.5177,
     "poc_qtd": 4,
     "fontes": [
       {
@@ -2549,7 +2708,7 @@
     "exibido_em": "2026-11-24T14:37:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0145,
+    "epss_max": 0.0187,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -2698,7 +2857,7 @@
     "exibido_em": "2026-11-26T20:12:03Z",
     "aguardando_nota_desde": "2026-11-26T07:02:34Z",
     "nota_chegou_em": "2026-11-27T19:58:59Z",
-    "epss_max": 0.0548,
+    "epss_max": 0.0556,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -2858,7 +3017,7 @@
     "exibido_em": "2026-11-29T19:16:00Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0101,
+    "epss_max": 0.0119,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3438,7 +3597,7 @@
     "exibido_em": "2026-11-18T19:24:42Z",
     "aguardando_nota_desde": "2026-11-17T16:11:10Z",
     "nota_chegou_em": "2026-11-18T19:24:42Z",
-    "epss_max": 0.0655,
+    "epss_max": 0.6022,
     "poc_qtd": 5,
     "fontes": [
       {

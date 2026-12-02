@@ -129,8 +129,8 @@
     "exibido_em": "2026-12-01T00:06:23Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0227,
-    "poc_qtd": 1,
+    "epss_max": 0.0598,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -146,6 +146,16 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-11-30T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+        "publicado": "2026-12-01T05:10:24Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/",
+        "publicado": "2026-12-02T07:14:24Z"
       }
     ],
     "prioridade_max": "P0"
