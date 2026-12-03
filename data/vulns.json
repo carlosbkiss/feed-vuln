@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T09:02:49Z",
+  "atualizado": "2026-12-03T13:29:49Z",
   "itens": [
     {
       "cve": "CVE-2026-136716",
@@ -70,13 +70,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0556,
-        "percentil": 0.9302,
-        "data": "2026-12-01"
+        "percentil": 0.9304,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136716.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "kev": {
         "adicionado": "2026-11-27",
@@ -136,7 +136,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -147,7 +147,7 @@
       "epss": {
         "score": 0.2071,
         "percentil": 0.9759,
-        "data": "2026-12-01"
+        "data": "2026-12-02"
       }
     },
     {
@@ -192,14 +192,14 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0187,
-        "percentil": 0.7997,
-        "data": "2026-12-01"
+        "score": 0.0223,
+        "percentil": 0.8331,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-134401.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -298,7 +298,7 @@
       "poc": {
         "qtd": 7,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132165.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "aguardando_nota_desde": "2026-11-24T12:00:00Z",
       "cvss": 9.8,
@@ -307,8 +307,8 @@
       "publicado_nvd": "2026-11-26T01:17:10Z",
       "epss": {
         "score": 0.1398,
-        "percentil": 0.9663,
-        "data": "2026-12-01"
+        "percentil": 0.9664,
+        "data": "2026-12-02"
       },
       "nota_chegou_em": "2026-11-27T19:58:59Z",
       "escalado": true
@@ -381,12 +381,12 @@
       "epss": {
         "score": 0.3332,
         "percentil": 0.984,
-        "data": "2026-12-01"
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133469.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -466,13 +466,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0186,
-        "percentil": 0.7985,
-        "data": "2026-12-01"
+        "percentil": 0.7987,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-134624.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -535,12 +535,12 @@
       "epss": {
         "score": 0.6275,
         "percentil": 0.9921,
-        "data": "2026-12-01"
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133968.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -605,8 +605,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.1242,
-        "percentil": 0.963,
-        "data": "2026-12-01"
+        "percentil": 0.9631,
+        "data": "2026-12-02"
       },
       "cvss": 10.0,
       "cvss_versao": "3.1",
@@ -617,7 +617,7 @@
       "poc": {
         "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133323.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -682,8 +682,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0155,
-        "percentil": 0.7583,
-        "data": "2026-12-01"
+        "percentil": 0.7587,
+        "data": "2026-12-02"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -694,7 +694,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -766,8 +766,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.009,
-        "percentil": 0.6081,
-        "data": "2026-12-01"
+        "percentil": 0.6086,
+        "data": "2026-12-02"
       },
       "cvss": 5.3,
       "cvss_versao": "3.1",
@@ -777,7 +777,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "escalado": true
     },
@@ -877,7 +877,7 @@
       "poc": {
         "qtd": 9,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123890.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "kev": {
         "adicionado": "2026-11-20",
@@ -895,8 +895,8 @@
       "nota_chegou_em": "2026-11-20T18:39:04Z",
       "epss": {
         "score": 0.0493,
-        "percentil": 0.9232,
-        "data": "2026-12-01"
+        "percentil": 0.9233,
+        "data": "2026-12-02"
       }
     },
     {
@@ -986,13 +986,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0424,
-        "percentil": 0.9125,
-        "data": "2026-12-01"
+        "percentil": 0.9127,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 5,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131914.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "cvss": 9.3,
       "cvss_versao": "4.0",
@@ -1090,12 +1090,12 @@
       "epss": {
         "score": 0.5177,
         "percentil": 0.9897,
-        "data": "2026-12-01"
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-129448.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "kev": {
         "adicionado": "2026-11-20",
@@ -1112,100 +1112,6 @@
       "nvd_checado_em": "2026-11-20T18:39:04Z",
       "nota_chegou_em": "2026-11-20T18:39:04Z",
       "escalado": true
-    },
-    {
-      "cve": "CVE-2026-90436",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-90436",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-          "publicado": "2026-11-06T16:18:59Z",
-          "visto_em": "2026-11-18T19:24:42Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Critical Java 17 RCE Vulnerability Puts Servers at Risk as Oracle Releases 11 Security Fixes",
-          "link": "https://cybersecuritynews.com/java-17-rce-vulnerability/",
-          "publicado": "2026-11-17T16:11:10Z",
-          "visto_em": "2026-11-17T18:43:49Z"
-        },
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Apache Axis Unsafe Reflection Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90436",
-          "publicado": "2026-11-18",
-          "visto_em": "2026-11-18T19:24:42Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Atlassian Patches 318 Security Vulnerabilities Across Jira, Confluence, Bitbucket and Other Products",
-          "link": "https://cybersecuritynews.com/atlassian-patches-318-security-vulnerabilities/",
-          "publicado": "2026-11-18T09:43:21Z",
-          "visto_em": "2026-11-18T10:44:49Z"
-        },
-        {
-          "id": "cisa-adv",
-          "nome": "CISA Advisories",
-          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publicado": "2026-11-18T12:00:00Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "CISA Warns Hackers Are Actively Exploiting Four Flaws in Synology, LiteLLM, Apache Axis and REDCap",
-          "link": "https://cybersecuritynews.com/flaws-in-synology-litellm-apache-axis-and-redcap/",
-          "publicado": "2026-11-19T13:06:39Z",
-          "visto_em": "2026-11-19T19:29:36Z"
-        }
-      ],
-      "detectado": "2026-11-17T18:43:49Z",
-      "aguardando_nota_desde": "2026-11-17T16:11:10Z",
-      "elegivel_por": [
-        "zero-day",
-        "CVSS ≥ 9",
-        "KEV"
-      ],
-      "primeira_vez": "2026-11-06T16:18:59Z",
-      "primeira_noticia": "2026-11-17T16:11:10Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-      "ultima_atividade": "2026-11-19T13:06:39Z",
-      "kev": {
-        "adicionado": "2026-11-18",
-        "prazo": "2026-11-21",
-        "ransomware": "Unknown"
-      },
-      "produto": "Apache Axis",
-      "titulo": "Apache Axis Unsafe Reflection Vulnerability",
-      "resumo": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class…",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-06T16:18:59Z",
-      "nvd_checado_em": "2026-11-18T19:24:42Z",
-      "nota_chegou_em": "2026-11-18T19:24:42Z",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "exibido_em": "2026-11-18T19:24:42Z",
-      "prioridade": "P0",
-      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
-      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
-      "epss": {
-        "score": 0.6022,
-        "percentil": 0.9916,
-        "data": "2026-12-01"
-      },
-      "poc": {
-        "qtd": 5,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-90436.json",
-        "checado": "2026-12-02T09:02:49Z"
-      }
     },
     {
       "cve": "CVE-2026-103406",
@@ -1281,14 +1187,14 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0175,
-        "percentil": 0.7855,
-        "data": "2026-12-01"
+        "score": 0.0182,
+        "percentil": 0.7943,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-103406.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -1392,91 +1298,14 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.027,
-        "percentil": 0.8632,
-        "data": "2026-12-01"
+        "percentil": 0.8634,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-76466.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
-    },
-    {
-      "cve": "CVE-2026-90817",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-90817",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-          "publicado": "2026-09-20T13:17:44Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90817",
-          "publicado": "2026-11-18",
-          "visto_em": "2026-11-18T19:24:42Z"
-        },
-        {
-          "id": "cisa-adv",
-          "nome": "CISA Advisories",
-          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publicado": "2026-11-18T12:00:00Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "CISA Warns Hackers Are Actively Exploiting Four Flaws in Synology, LiteLLM, Apache Axis and REDCap",
-          "link": "https://cybersecuritynews.com/flaws-in-synology-litellm-apache-axis-and-redcap/",
-          "publicado": "2026-11-19T13:06:39Z",
-          "visto_em": "2026-11-19T19:29:36Z"
-        }
-      ],
-      "detectado": "2026-11-18T19:24:42Z",
-      "kev": {
-        "adicionado": "2026-11-18",
-        "prazo": "2026-11-21",
-        "ransomware": "Unknown"
-      },
-      "produto": "Vanderbilt University Research Electronic Data Capture (REDCap)",
-      "titulo": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-      "resumo": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that…",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "CVSS ≥ 9",
-        "KEV"
-      ],
-      "primeira_vez": "2026-09-20T13:17:44Z",
-      "primeira_noticia": "2026-11-18T12:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-      "ultima_atividade": "2026-11-19T13:06:39Z",
-      "exibido_em": "2026-11-18T19:24:42Z",
-      "prioridade": "P0",
-      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
-      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
-      "epss": {
-        "score": 0.3758,
-        "percentil": 0.9857,
-        "data": "2026-12-01"
-      },
-      "poc": {
-        "qtd": 7,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-90817.json",
-        "checado": "2026-12-02T09:02:49Z"
-      },
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-09-20T13:17:44Z",
-      "nvd_checado_em": "2026-11-19T02:35:56Z",
-      "escalado": true
     },
     {
       "cve": "CVE-2026-61500",
@@ -1552,92 +1381,15 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0598,
-        "percentil": 0.9346,
-        "data": "2026-12-01"
+        "score": 0.0645,
+        "percentil": 0.9388,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-61500.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
-    },
-    {
-      "cve": "CVE-2024-10441",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2024-10441",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-          "publicado": "2025-03-19T02:15:27Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-10441",
-          "publicado": "2026-11-18",
-          "visto_em": "2026-11-18T19:24:42Z"
-        },
-        {
-          "id": "cisa-adv",
-          "nome": "CISA Advisories",
-          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publicado": "2026-11-18T12:00:00Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "CISA Warns Hackers Are Actively Exploiting Four Flaws in Synology, LiteLLM, Apache Axis and REDCap",
-          "link": "https://cybersecuritynews.com/flaws-in-synology-litellm-apache-axis-and-redcap/",
-          "publicado": "2026-11-19T13:06:39Z",
-          "visto_em": "2026-11-19T19:29:36Z"
-        }
-      ],
-      "detectado": "2026-11-18T19:24:42Z",
-      "kev": {
-        "adicionado": "2026-11-18",
-        "prazo": "2026-11-21",
-        "ransomware": "Known"
-      },
-      "produto": "Synology DiskStation Manager (DSM)",
-      "titulo": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-      "resumo": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "CVSS ≥ 9",
-        "KEV"
-      ],
-      "primeira_vez": "2025-03-19T02:15:27Z",
-      "primeira_noticia": "2026-11-18T12:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-      "ultima_atividade": "2026-11-19T13:06:39Z",
-      "exibido_em": "2026-11-18T19:24:42Z",
-      "prioridade": "P0",
-      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
-      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
-      "epss": {
-        "score": 0.0309,
-        "percentil": 0.8806,
-        "data": "2026-12-01"
-      },
-      "poc": {
-        "qtd": 3,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-10441.json",
-        "checado": "2026-12-02T09:02:49Z"
-      },
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2025-03-19T02:15:27Z",
-      "nvd_checado_em": "2026-11-19T02:35:56Z",
-      "escalado": true
     },
     {
       "cve": "CVE-2023-25915",
@@ -1701,8 +1453,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0294,
-        "percentil": 0.8749,
-        "data": "2026-12-01"
+        "percentil": 0.875,
+        "data": "2026-12-02"
       },
       "cvss": 9.9,
       "cvss_versao": "3.1",
@@ -1713,7 +1465,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -1749,186 +1501,87 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0053,
-        "percentil": 0.4606,
-        "data": "2026-12-01"
+        "percentil": 0.4607,
+        "data": "2026-12-02"
       }
     },
     {
-      "cve": "CVE-2026-123007",
+      "cve": "CVE-2026-126714",
       "fontes": [
         {
           "id": "csn",
           "nome": "Cyber Security News",
-          "titulo": "NGINX HTTP/2 Flaws Could Allow Memory Corruption and Remote Code Execution on Web Servers",
-          "link": "https://cybersecuritynews.com/nginx-http-2-vulnerabilities/",
-          "publicado": "2026-11-18T16:05:50Z",
-          "visto_em": "2026-11-18T18:44:33Z"
+          "titulo": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Urges Users to Update",
+          "link": "https://cybersecuritynews.com/php-8-released/",
+          "publicado": "2026-11-19T14:42:41Z",
+          "visto_em": "2026-11-19T18:38:58Z"
         },
         {
           "id": "nvd",
           "nome": "NVD",
-          "titulo": "CVE-2026-123007",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123007",
-          "publicado": "2026-11-18T16:18:04Z",
-          "visto_em": "2026-12-02T09:02:49Z"
+          "titulo": "CVE-2026-126714",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126714",
+          "publicado": "2026-11-19T15:17:26Z",
+          "visto_em": "2026-12-03T13:29:49Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "New phpAfterShell Attack Bypasses PHP2Shell Fix to Enable Remote Code Execution",
+          "link": "https://cybersecuritynews.com/phpaftershell-rce/",
+          "publicado": "2026-11-19T16:50:33Z",
+          "visto_em": "2026-11-19T18:38:58Z"
         },
         {
           "id": "thn",
           "nome": "The Hacker News",
-          "titulo": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-          "link": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-          "publicado": "2026-11-18T18:31:17Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "fortinet",
-          "nome": "Fortinet PSIRT",
-          "titulo": "NGINX vulnerabilities",
-          "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
-          "publicado": "2026-11-20T08:00:00Z",
-          "visto_em": "2026-11-21T00:49:22Z"
+          "titulo": "phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution",
+          "link": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
+          "publicado": "2026-11-19T16:59:56Z",
+          "visto_em": "2026-11-19T18:38:58Z"
         },
         {
           "id": "cisco",
           "nome": "Cisco PSIRT",
-          "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-          "publicado": "2026-11-20T16:00:00Z",
-          "visto_em": "2026-11-21T00:49:22Z"
-        },
-        {
-          "id": "paloalto",
-          "nome": "Palo Alto Security Advisories",
-          "titulo": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
-          "link": "https://security.paloaltonetworks.com/CVE-2026-123633",
-          "publicado": "2026-11-20T23:00:00Z",
-          "visto_em": "2026-11-21T00:49:22Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Palo Alto Confirms NGINX Vulnerabilities Impact PAN-OS and Releases Workarounds",
-          "link": "https://cybersecuritynews.com/palo-alto-confirms-nginx-rce-vulnerabilities/",
-          "publicado": "2026-11-23T05:40:07Z",
-          "visto_em": "2026-11-23T10:40:13Z"
+          "titulo": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "publicado": "2026-11-23T20:20:00Z",
+          "visto_em": "2026-11-23T22:40:39Z"
         }
       ],
-      "detectado": "2026-11-18T18:44:33Z",
-      "aguardando_nota_desde": "2026-11-18T16:05:50Z",
+      "detectado": "2026-11-19T18:38:58Z",
+      "aguardando_nota_desde": "2026-11-19T14:42:41Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
-      "primeira_vez": "2026-11-18T16:05:50Z",
-      "primeira_noticia": "2026-11-18T16:05:50Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123007",
-      "ultima_atividade": "2026-11-23T05:40:07Z",
+      "primeira_vez": "2026-11-19T14:42:41Z",
+      "primeira_noticia": "2026-11-19T14:42:41Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-126714",
+      "ultima_atividade": "2026-11-23T20:20:00Z",
       "cvss": 9.2,
       "cvss_versao": "4.0",
       "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-18T16:18:04Z",
-      "resumo": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an…",
-      "nvd_checado_em": "2026-12-02T09:02:49Z",
-      "nota_chegou_em": "2026-12-02T09:02:49Z",
-      "exibido_em": "2026-12-02T09:02:49Z",
+      "publicado_nvd": "2026-11-19T15:17:26Z",
+      "resumo": "Partially overwritten session files can lead to remote code execution.\n\nThe files session save handler, which is the default, writes updated session data into the existing session file without first clearing it. If a write is interrupted, the file can…",
+      "nvd_checado_em": "2026-12-03T13:29:49Z",
+      "nota_chegou_em": "2026-12-03T13:29:49Z",
+      "exibido_em": "2026-12-03T13:29:49Z",
       "prioridade": "P1",
       "regra": "CVSS ≥ 9 em borda/acesso",
       "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
       "epss": {
-        "score": 0.4613,
-        "percentil": 0.9884,
-        "data": "2026-12-01"
+        "score": 0.316,
+        "percentil": 0.9832,
+        "data": "2026-12-02"
       },
       "poc": {
-        "qtd": 40,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123007.json",
-        "checado": "2026-12-02T09:02:49Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-123633",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "NGINX HTTP/2 Flaws Could Allow Memory Corruption and Remote Code Execution on Web Servers",
-          "link": "https://cybersecuritynews.com/nginx-http-2-vulnerabilities/",
-          "publicado": "2026-11-18T16:05:50Z",
-          "visto_em": "2026-11-18T18:44:33Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-123633",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633",
-          "publicado": "2026-11-18T16:18:04Z",
-          "visto_em": "2026-12-02T09:02:49Z"
-        },
-        {
-          "id": "fortinet",
-          "nome": "Fortinet PSIRT",
-          "titulo": "NGINX vulnerabilities",
-          "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
-          "publicado": "2026-11-20T08:00:00Z",
-          "visto_em": "2026-11-21T00:49:22Z"
-        },
-        {
-          "id": "cisco",
-          "nome": "Cisco PSIRT",
-          "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-          "publicado": "2026-11-20T16:00:00Z",
-          "visto_em": "2026-11-21T00:49:22Z"
-        },
-        {
-          "id": "paloalto",
-          "nome": "Palo Alto Security Advisories",
-          "titulo": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
-          "link": "https://security.paloaltonetworks.com/CVE-2026-123633",
-          "publicado": "2026-11-20T23:00:00Z",
-          "visto_em": "2026-11-21T00:49:22Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Palo Alto Confirms NGINX Vulnerabilities Impact PAN-OS and Releases Workarounds",
-          "link": "https://cybersecuritynews.com/palo-alto-confirms-nginx-rce-vulnerabilities/",
-          "publicado": "2026-11-23T05:40:07Z",
-          "visto_em": "2026-11-23T10:40:13Z"
-        }
-      ],
-      "detectado": "2026-11-18T18:44:33Z",
-      "aguardando_nota_desde": "2026-11-18T16:05:50Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-18T16:05:50Z",
-      "primeira_noticia": "2026-11-18T16:05:50Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633",
-      "ultima_atividade": "2026-11-23T05:40:07Z",
-      "cvss": 9.2,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-18T16:18:04Z",
-      "resumo": "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on…",
-      "nvd_checado_em": "2026-12-02T09:02:49Z",
-      "nota_chegou_em": "2026-12-02T09:02:49Z",
-      "exibido_em": "2026-12-02T09:02:49Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "epss": {
-        "score": 0.2245,
-        "percentil": 0.9775,
-        "data": "2026-12-01"
-      },
-      "poc": {
-        "qtd": 10,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123633.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "qtd": 6,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-126714.json",
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -1992,19 +1645,58 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.011,
-        "percentil": 0.6664,
-        "data": "2026-12-01"
+        "percentil": 0.6668,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-42884.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "cvss": 6.5,
       "cvss_versao": "3.1",
       "cvss_fonte": "CNA",
       "publicado_nvd": "2025-11-11T01:15:36Z",
       "nvd_checado_em": "2026-11-20T19:07:33Z"
+    },
+    {
+      "cve": "CVE-2026-137330",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-137330",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+          "publicado": "2026-12-02T17:17:25Z",
+          "visto_em": "2026-12-03T13:29:49Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+          "publicado": "2026-12-03T09:33:45Z",
+          "visto_em": "2026-12-03T13:29:49Z"
+        }
+      ],
+      "detectado": "2026-12-03T13:29:49Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-02T17:17:25Z",
+      "resumo": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an…",
+      "nvd_checado_em": "2026-12-03T13:29:49Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-02T17:17:25Z",
+      "primeira_noticia": "2026-12-03T09:33:45Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+      "ultima_atividade": "2026-12-03T09:33:45Z",
+      "exibido_em": "2026-12-03T13:29:49Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
     },
     {
       "cve": "CVE-2026-138223",
@@ -2038,13 +1730,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0119,
-        "percentil": 0.6887,
-        "data": "2026-12-01"
+        "percentil": 0.6891,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138223.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -2079,13 +1771,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0184,
-        "percentil": 0.7958,
-        "data": "2026-12-01"
+        "percentil": 0.7961,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -2120,13 +1812,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0187,
-        "percentil": 0.7999,
-        "data": "2026-12-01"
+        "percentil": 0.8002,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -2161,13 +1853,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0215,
-        "percentil": 0.826,
-        "data": "2026-12-01"
+        "percentil": 0.8262,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -2203,12 +1895,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0105,
-        "percentil": 0.6513,
-        "data": "2026-12-01"
+        "percentil": 0.6517,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2244,12 +1936,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0069,
-        "percentil": 0.5396,
-        "data": "2026-12-01"
+        "percentil": 0.54,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2316,7 +2008,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120705.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "cvss": 8.6,
       "cvss_versao": "3.1",
@@ -2324,9 +2016,9 @@
       "publicado_nvd": "2026-11-30T18:18:29Z",
       "nota_chegou_em": "2026-12-01T00:06:23Z",
       "epss": {
-        "score": 0.2124,
-        "percentil": 0.9765,
-        "data": "2026-12-01"
+        "score": 0.2274,
+        "percentil": 0.9778,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2393,7 +2085,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "cvss": 8.8,
       "cvss_versao": "4.0",
@@ -2403,7 +2095,7 @@
       "epss": {
         "score": 0.7119,
         "percentil": 0.9942,
-        "data": "2026-12-01"
+        "data": "2026-12-02"
       }
     },
     {
@@ -2439,12 +2131,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135797.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0234,
-        "percentil": 0.8406,
-        "data": "2026-12-01"
+        "percentil": 0.8408,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2480,12 +2172,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0094,
-        "percentil": 0.6203,
-        "data": "2026-12-01"
+        "percentil": 0.6208,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2529,12 +2221,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0134,
-        "percentil": 0.7215,
-        "data": "2026-12-01"
+        "percentil": 0.7219,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2570,12 +2262,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-70193.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0157,
-        "percentil": 0.7609,
-        "data": "2026-12-01"
+        "percentil": 0.7612,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2611,12 +2303,12 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120539.json",
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0233,
-        "percentil": 0.8397,
-        "data": "2026-12-01"
+        "percentil": 0.8399,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2652,12 +2344,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0068,
-        "percentil": 0.535,
-        "data": "2026-12-01"
+        "percentil": 0.5354,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2693,12 +2385,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       },
       "epss": {
         "score": 0.0043,
-        "percentil": 0.3896,
-        "data": "2026-12-01"
+        "percentil": 0.3895,
+        "data": "2026-12-02"
       }
     },
     {
@@ -2762,8 +2454,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0097,
-        "percentil": 0.6305,
-        "data": "2026-12-01"
+        "percentil": 0.631,
+        "data": "2026-12-02"
       },
       "cvss": 5.3,
       "cvss_versao": "3.1",
@@ -2773,7 +2465,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-02T09:02:49Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -2837,8 +2529,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0113,
-        "percentil": 0.6727,
-        "data": "2026-12-01"
+        "percentil": 0.6731,
+        "data": "2026-12-02"
       },
       "cvss": 5.9,
       "cvss_versao": "3.1",
@@ -2848,118 +2540,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-11-28T18:58:19Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-14492",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-14492",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-14492",
-          "publicado": "2026-11-19T10:17:28Z",
-          "visto_em": "2026-11-19T10:39:29Z"
-        }
-      ],
-      "detectado": "2026-11-19T10:39:29Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-19T10:17:28Z",
-      "resumo": "The WP Duplicate – WordPress Migration Plugin plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.1.11 via the save_single_batch_file function. This is due to a PHP type-juggling authentication bypass via loose…",
-      "nvd_checado_em": "2026-11-20T19:07:33Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-19T10:17:28Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-14492",
-      "ultima_atividade": "2026-11-19T10:17:28Z",
-      "exibido_em": "2026-11-19T10:39:29Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "poc": {
-        "qtd": 1,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14492.json",
-        "checado": "2026-11-28T18:58:19Z"
-      },
-      "epss": {
-        "score": 0.0177,
-        "percentil": 0.7885,
-        "data": "2026-12-01"
-      }
-    },
-    {
-      "cve": "CVE-2026-115560",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "PHP Security Team Warns of Critical Vulnerabilities, Urges Users to Prepare for November 19 Updates",
-          "link": "https://cybersecuritynews.com/php-critical-vulnerabilities/",
-          "publicado": "2026-11-19T01:49:53Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "securityweek",
-          "nome": "SecurityWeek",
-          "titulo": "PHP Readies Critical Security Updates to Patch Another RCE Flaw",
-          "link": "https://www.securityweek.com/php-readies-critical-security-updates-to-patch-another-rce-flaw/",
-          "publicado": "2026-11-19T07:45:17Z",
-          "visto_em": "2026-11-19T10:39:29Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Urges Users to Update",
-          "link": "https://cybersecuritynews.com/php-8-released/",
-          "publicado": "2026-11-19T14:42:41Z",
-          "visto_em": "2026-11-19T18:38:58Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-115560",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-115560",
-          "publicado": "2026-11-19T15:17:24Z",
-          "visto_em": "2026-12-02T09:02:49Z"
-        },
-        {
-          "id": "thn",
-          "nome": "The Hacker News",
-          "titulo": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
-          "link": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-          "publicado": "2026-11-19T15:18:07Z",
-          "visto_em": "2026-11-19T18:38:58Z"
-        }
-      ],
-      "detectado": "2026-11-19T02:35:56Z",
-      "aguardando_nota_desde": "2026-11-19T01:49:53Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-19T01:49:53Z",
-      "primeira_noticia": "2026-11-19T01:49:53Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-115560",
-      "ultima_atividade": "2026-11-19T15:18:07Z",
-      "cvss": 9.2,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-19T15:17:24Z",
-      "resumo": "Session serializer mismatch can lead to remote code execution.\n\nSession upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the…",
-      "nvd_checado_em": "2026-12-02T09:02:49Z",
-      "nota_chegou_em": "2026-12-02T09:02:49Z",
-      "exibido_em": "2026-12-02T09:02:49Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.8658,
-        "percentil": 0.9974,
-        "data": "2026-12-01"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -3028,13 +2609,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0106,
-        "percentil": 0.6536,
-        "data": "2026-12-01"
+        "percentil": 0.654,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-11-28T18:58:19Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -3094,85 +2675,15 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0112,
-        "percentil": 0.6706,
-        "data": "2026-12-01"
-      }
-    },
-    {
-      "cve": "CVE-2026-40217",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-40217",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-          "publicado": "2026-04-10T14:16:36Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-40217",
-          "publicado": "2026-11-18",
-          "visto_em": "2026-11-18T19:24:42Z"
-        },
-        {
-          "id": "cisa-adv",
-          "nome": "CISA Advisories",
-          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publicado": "2026-11-18T12:00:00Z",
-          "visto_em": "2026-11-19T02:35:56Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "CISA Warns Hackers Are Actively Exploiting Four Flaws in Synology, LiteLLM, Apache Axis and REDCap",
-          "link": "https://cybersecuritynews.com/flaws-in-synology-litellm-apache-axis-and-redcap/",
-          "publicado": "2026-11-19T13:06:39Z",
-          "visto_em": "2026-11-19T19:29:36Z"
-        }
-      ],
-      "detectado": "2026-11-18T19:24:42Z",
-      "kev": {
-        "adicionado": "2026-11-18",
-        "prazo": "2026-12-02",
-        "ransomware": "Unknown"
-      },
-      "produto": "BerriAI LiteLLM",
-      "titulo": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-      "resumo": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-04-10T14:16:36Z",
-      "primeira_noticia": "2026-11-18T12:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-      "ultima_atividade": "2026-11-19T13:06:39Z",
-      "exibido_em": "2026-11-18T19:24:42Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.8312,
-        "percentil": 0.9968,
-        "data": "2026-12-01"
+        "score": 0.0086,
+        "percentil": 0.5955,
+        "data": "2026-12-02"
       },
       "poc": {
-        "qtd": 2,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-40217.json",
-        "checado": "2026-11-28T03:19:44Z"
-      },
-      "cvss": 8.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-04-10T14:16:36Z",
-      "nvd_checado_em": "2026-11-19T02:35:56Z"
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-03T13:29:49Z"
+      }
     },
     {
       "cve": "CVE-2025-41450",
@@ -3240,13 +2751,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0509,
-        "percentil": 0.9254,
-        "data": "2026-12-01"
+        "percentil": 0.9255,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-41450.json",
-        "checado": "2026-11-27T19:58:59Z"
+        "checado": "2026-12-03T13:29:49Z"
       }
     },
     {
@@ -3315,8 +2826,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0218,
-        "percentil": 0.8291,
-        "data": "2026-12-01"
+        "percentil": 0.8293,
+        "data": "2026-12-02"
       },
       "poc": {
         "qtd": 0,
@@ -3403,24 +2914,6 @@
       "titulo": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
       "link": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
       "publicado": "2026-11-19T19:21:06Z"
-    },
-    {
-      "fonte": "SecurityWeek",
-      "titulo": "Critical Apache Roller, Axis Vulnerabilities Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-apache-roller-axis-vulnerabilities-exploited-in-attacks/",
-      "publicado": "2026-11-19T12:13:24Z"
-    },
-    {
-      "fonte": "Cyber Security News",
-      "titulo": "OX Security Launches OX Radar and Response Center to Show Companies Which Cyber Threats Actually Affect Them",
-      "link": "https://cybersecuritynews.com/ox-security-ox-radar-response-center/",
-      "publicado": "2026-11-18T14:30:20Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "Apache warns of Roller RCE vulnerability exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-      "publicado": "2026-11-18T10:35:05Z"
     }
   ]
 }
