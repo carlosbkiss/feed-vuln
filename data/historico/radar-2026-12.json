@@ -16,7 +16,7 @@
     "exibido_em": "2026-12-04T08:44:12Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0139,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -37,11 +37,12 @@
     "produto": "",
     "titulo": "",
     "cvss": 9.8,
-    "prioridade": "P2",
+    "prioridade": "P0",
     "elegivel_por": [
+      "zero-day",
       "CVSS ≥ 9"
     ],
-    "zero_day": false,
+    "zero_day": true,
     "kev": null,
     "primeira_vez": "2026-12-02T17:17:25Z",
     "primeira_noticia": "2026-12-03T09:33:45Z",
@@ -49,7 +50,7 @@
     "exibido_em": "2026-12-03T13:29:49Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0103,
+    "epss_max": 0.0191,
     "poc_qtd": 3,
     "fontes": [
       {
@@ -61,9 +62,58 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
         "publicado": "2026-12-03T09:33:45Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/",
+        "publicado": "2026-12-04T11:30:05Z"
       }
     ],
-    "prioridade_max": "P2"
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-139934": {
+    "cve": "CVE-2026-139934",
+    "produto": "Microsoft Azure API Management (APIM)",
+    "titulo": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-04",
+      "prazo": "2026-12-07",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-03T16:00:00Z",
+    "primeira_noticia": "2026-12-03T16:00:00Z",
+    "publicado_nvd": "2026-12-04T00:19:11Z",
+    "exibido_em": "2026-12-04T19:44:04Z",
+    "aguardando_nota_desde": "2026-12-03T16:00:00Z",
+    "nota_chegou_em": "2026-12-04T19:44:04Z",
+    "epss_max": 0.015,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+        "publicado": "2026-12-03T16:00:00Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+        "publicado": "2026-12-04"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+        "publicado": "2026-12-04T00:19:11Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-143966": {
     "cve": "CVE-2026-143966",
@@ -82,7 +132,7 @@
     "exibido_em": "2026-12-04T08:44:12Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0086,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -92,6 +142,112 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-145025": {
+    "cve": "CVE-2026-145025",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.6,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-04T17:19:26Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-04T17:19:26Z",
+    "exibido_em": "2026-12-04T19:44:04Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025",
+        "publicado": "2026-12-04T17:19:26Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-80325": {
+    "cve": "CVE-2026-80325",
+    "produto": "Ping Identity PingIDM",
+    "titulo": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "cvss": 9.3,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-04",
+      "prazo": "2026-12-07",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-02T21:18:17Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-02T21:18:17Z",
+    "exibido_em": "2026-12-04T19:44:04Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.007,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+        "publicado": "2026-12-02T21:18:17Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
+        "publicado": "2026-12-04"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-80326": {
+    "cve": "CVE-2026-80326",
+    "produto": "Ping Identity PingIDM",
+    "titulo": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+    "cvss": 9.3,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-04",
+      "prazo": "2026-12-07",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-02T21:18:17Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-02T21:18:17Z",
+    "exibido_em": "2026-12-04T19:44:04Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.006,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+        "publicado": "2026-12-02T21:18:17Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+        "publicado": "2026-12-04"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-87887": {
     "cve": "CVE-2026-87887",
@@ -115,7 +271,7 @@
     "exibido_em": "2026-12-04T08:44:12Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0184,
     "poc_qtd": 0,
     "fontes": [
       {

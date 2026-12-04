@@ -2276,7 +2276,7 @@
     "exibido_em": "2026-11-24T18:36:51Z",
     "aguardando_nota_desde": "2026-11-24T12:00:00Z",
     "nota_chegou_em": "2026-11-27T19:58:59Z",
-    "epss_max": 0.1454,
+    "epss_max": 0.1495,
     "poc_qtd": 7,
     "fontes": [
       {
@@ -2344,7 +2344,7 @@
     "exibido_em": "2026-11-24T18:36:51Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0106,
+    "epss_max": 0.0112,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2641,7 +2641,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.3332,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
