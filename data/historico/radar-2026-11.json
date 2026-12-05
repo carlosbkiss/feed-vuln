@@ -1613,6 +1613,39 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-123912": {
+    "cve": "CVE-2026-123912",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.3,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-11-24T14:11:04Z",
+    "primeira_noticia": "2026-11-24T14:11:04Z",
+    "publicado_nvd": "2026-11-26T11:17:01Z",
+    "exibido_em": "2026-12-05T19:17:21Z",
+    "aguardando_nota_desde": "2026-11-24T14:11:04Z",
+    "nota_chegou_em": "2026-12-05T19:17:21Z",
+    "epss_max": 0.0052,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities/",
+        "publicado": "2026-11-24T14:11:04Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
+        "publicado": "2026-11-26T11:17:01Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-124194": {
     "cve": "CVE-2026-124194",
     "produto": "Microsoft Office",

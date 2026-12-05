@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05T02:55:23Z",
+  "atualizado": "2026-12-05T19:17:21Z",
   "itens": [
     {
       "cve": "CVE-2026-139934",
@@ -35,6 +35,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-04T12:00:00Z",
           "visto_em": "2026-12-05T02:55:23Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+          "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+          "publicado": "2026-12-05T06:30:10Z",
+          "visto_em": "2026-12-05T19:17:21Z"
         }
       ],
       "detectado": "2026-12-04T08:44:12Z",
@@ -47,7 +55,7 @@
       "primeira_vez": "2026-12-03T16:00:00Z",
       "primeira_noticia": "2026-12-03T16:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "ultima_atividade": "2026-12-04T12:00:00Z",
+      "ultima_atividade": "2026-12-05T06:30:10Z",
       "kev": {
         "adicionado": "2026-12-04",
         "prazo": "2026-12-07",
@@ -105,6 +113,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-04T12:00:00Z",
           "visto_em": "2026-12-05T02:55:23Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "publicado": "2026-12-05T05:51:09Z",
+          "visto_em": "2026-12-05T19:17:21Z"
         }
       ],
       "detectado": "2026-12-04T19:44:04Z",
@@ -120,7 +136,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-02T21:18:17Z",
-      "nvd_checado_em": "2026-12-05T02:55:23Z",
+      "nvd_checado_em": "2026-12-05T19:17:21Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -131,7 +147,7 @@
       "primeira_vez": "2026-12-02T21:18:17Z",
       "primeira_noticia": "2026-12-04T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "ultima_atividade": "2026-12-04T12:00:00Z",
+      "ultima_atividade": "2026-12-05T05:51:09Z",
       "exibido_em": "2026-12-04T19:44:04Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -270,7 +286,7 @@
       "poc": {
         "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137330.json",
-        "checado": "2026-12-04T08:44:12Z"
+        "checado": "2026-12-05T19:17:21Z"
       },
       "zero_day": true,
       "zero_day_motivo": "Cyber Security News: exploração ativa relatada",
@@ -1454,6 +1470,57 @@
       }
     },
     {
+      "cve": "CVE-2026-123912",
+      "fontes": [
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Critical VMware ESX Flaws Let Remote Attackers Execute Malicious Code on Virtualization Hosts",
+          "link": "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities/",
+          "publicado": "2026-11-24T14:11:04Z",
+          "visto_em": "2026-11-24T14:37:30Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-123912",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
+          "publicado": "2026-11-26T11:17:01Z",
+          "visto_em": "2026-12-05T19:17:21Z"
+        }
+      ],
+      "detectado": "2026-11-24T14:37:30Z",
+      "aguardando_nota_desde": "2026-11-24T14:11:04Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-11-24T14:11:04Z",
+      "primeira_noticia": "2026-11-24T14:11:04Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123912",
+      "ultima_atividade": "2026-11-26T11:17:01Z",
+      "cvss": 9.3,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-11-26T11:17:01Z",
+      "resumo": "VMware ESXi, Workstation, and Fusion contain an out-of-bounds write vulnerability in the XHCI USB controller. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.3.\nAffected…",
+      "nvd_checado_em": "2026-12-05T19:17:21Z",
+      "nota_chegou_em": "2026-12-05T19:17:21Z",
+      "exibido_em": "2026-12-05T19:17:21Z",
+      "prioridade": "P1",
+      "regra": "CVSS ≥ 9 em borda/acesso",
+      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
+      "epss": {
+        "score": 0.0052,
+        "percentil": 0.4593,
+        "data": "2026-12-04"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-05T19:17:21Z"
+      }
+    },
+    {
       "cve": "CVE-2026-145025",
       "fontes": [
         {
@@ -1530,7 +1597,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-04T08:44:12Z"
+        "checado": "2026-12-05T19:17:21Z"
       },
       "epss": {
         "score": 0.0139,
@@ -1571,7 +1638,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-04T08:44:12Z"
+        "checado": "2026-12-05T19:17:21Z"
       },
       "epss": {
         "score": 0.0086,
@@ -1646,7 +1713,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-04T08:44:12Z"
+        "checado": "2026-12-05T19:17:21Z"
       },
       "epss": {
         "score": 0.0184,
@@ -2227,47 +2294,6 @@
       }
     },
     {
-      "cve": "CVE-2026-120539",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-120539",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120539",
-          "publicado": "2026-11-21T06:16:33Z",
-          "visto_em": "2026-11-21T10:39:10Z"
-        }
-      ],
-      "detectado": "2026-11-21T10:39:10Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-21T06:16:33Z",
-      "resumo": "The Restrictions for BuddyPress plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.5.4 This is due to the plugin splicing the attacker-controlled request URI into a PHP expression inside a double-quoted string…",
-      "nvd_checado_em": "2026-11-23T14:41:08Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-21T06:16:33Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120539",
-      "ultima_atividade": "2026-11-21T06:16:33Z",
-      "exibido_em": "2026-11-21T10:39:10Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "poc": {
-        "qtd": 2,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120539.json",
-        "checado": "2026-12-04T19:44:04Z"
-      },
-      "epss": {
-        "score": 0.0233,
-        "percentil": 0.8406,
-        "data": "2026-12-04"
-      }
-    },
-    {
       "cve": "CVE-2026-133324",
       "fontes": [
         {
@@ -2706,7 +2732,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-04T08:44:12Z"
+        "checado": "2026-12-05T19:17:21Z"
       }
     }
   ],

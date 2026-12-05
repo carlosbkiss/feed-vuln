@@ -116,6 +116,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-04T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+        "publicado": "2026-12-05T06:30:10Z"
       }
     ],
     "prioridade_max": "P0"
@@ -216,6 +221,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-04T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "publicado": "2026-12-05T05:51:09Z"
       }
     ],
     "prioridade_max": "P0"
