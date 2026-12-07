@@ -16,7 +16,7 @@
     "exibido_em": "2026-12-04T08:44:12Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0139,
+    "epss_max": 0.015,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -94,7 +94,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": "2026-12-03T16:00:00Z",
     "nota_chegou_em": "2026-12-04T19:44:04Z",
-    "epss_max": 0.015,
+    "epss_max": 0.0283,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -170,7 +170,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0078,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -204,7 +204,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.007,
+    "epss_max": 0.0306,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -253,7 +253,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.006,
+    "epss_max": 0.0253,
     "poc_qtd": 0,
     "fontes": [
       {

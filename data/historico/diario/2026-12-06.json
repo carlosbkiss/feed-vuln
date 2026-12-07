@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-06",
-  "foto_em": "2026-12-06T19:17:34Z",
+  "foto_em": "2026-12-07T02:34:30Z",
   "metricas": {
     "janela_dias": 7,
     "elegiveis": 42,
@@ -12,8 +12,8 @@
     "epss_alto": 8,
     "novos_7d": 12,
     "radar_dias": 14,
-    "fora_do_escopo": 35,
-    "artigos": 337,
+    "fora_do_escopo": 42,
+    "artigos": 339,
     "artigos_com_cve": 65,
     "keyword_rn004": 57,
     "keyword_rn004_util": 6,
@@ -30,7 +30,7 @@
     "kev_com_noticia_antes": 6,
     "kev_cobertura_pct": 1.0,
     "sem_cve_exploracao": 13,
-    "fontes_ok": 13,
+    "fontes_ok": 12,
     "fontes_total": 13
   },
   "fontes": [
@@ -50,7 +50,7 @@
       "id": "csn",
       "nome": "Cyber Security News",
       "grupo": "noticias",
-      "estado": "ok",
+      "estado": "erro",
       "papel": "mais do mesmo",
       "artigos": 58,
       "cves_elegiveis": 3,
@@ -64,7 +64,7 @@
       "grupo": "noticias",
       "estado": "ok",
       "papel": "sem retorno",
-      "artigos": 62,
+      "artigos": 64,
       "cves_elegiveis": 0,
       "primeira": 0,
       "exclusivas": 0,
@@ -215,8 +215,10 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
-  "falhas_por_fonte": {},
+  "rodadas": 2,
+  "falhas_por_fonte": {
+    "Cyber Security News": 1
+  },
   "p0": [
     "CVE-2026-139934",
     "CVE-2026-80325",
