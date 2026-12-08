@@ -1,4 +1,174 @@
 {
+  "CVE-2026-118158": {
+    "cve": "CVE-2026-118158",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T16:00:00Z",
+    "primeira_noticia": "2026-12-08T16:00:00Z",
+    "publicado_nvd": "2026-12-08T18:18:48Z",
+    "exibido_em": "2026-12-08T22:25:57Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
+        "publicado": "2026-12-08T16:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
+        "publicado": "2026-12-08T18:18:48Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
+        "publicado": "2026-12-08T18:27:15Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
+  "CVE-2026-120171": {
+    "cve": "CVE-2026-120171",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T02:18:38Z",
+    "primeira_noticia": "2026-12-08T14:19:01Z",
+    "publicado_nvd": "2026-12-08T02:18:38Z",
+    "exibido_em": "2026-12-08T22:25:57Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.004,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+        "publicado": "2026-12-08T02:18:38Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/sap-released-security-updates/",
+        "publicado": "2026-12-08T14:19:01Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-120172": {
+    "cve": "CVE-2026-120172",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T02:18:38Z",
+    "primeira_noticia": "2026-12-08T14:19:01Z",
+    "publicado_nvd": "2026-12-08T02:18:38Z",
+    "exibido_em": "2026-12-08T22:25:57Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0108,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
+        "publicado": "2026-12-08T02:18:38Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/sap-released-security-updates/",
+        "publicado": "2026-12-08T14:19:01Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-122851": {
+    "cve": "CVE-2026-122851",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T16:00:00Z",
+    "primeira_noticia": "2026-12-08T16:00:00Z",
+    "publicado_nvd": "2026-12-08T18:19:45Z",
+    "exibido_em": "2026-12-08T22:25:57Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122851",
+        "publicado": "2026-12-08T16:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
+        "publicado": "2026-12-08T18:19:45Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-132573": {
+    "cve": "CVE-2026-132573",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.3,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T16:00:00Z",
+    "primeira_noticia": "2026-12-08T16:00:00Z",
+    "publicado_nvd": "2026-12-08T18:22:04Z",
+    "exibido_em": "2026-12-08T22:25:57Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
+        "publicado": "2026-12-08T16:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573",
+        "publicado": "2026-12-08T18:22:04Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-133300": {
     "cve": "CVE-2026-133300",
     "produto": "",
@@ -32,6 +202,54 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-136858": {
+    "cve": "CVE-2026-136858",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-02T22:18:30Z",
+    "primeira_noticia": "2026-12-03T06:44:42Z",
+    "publicado_nvd": "2026-12-02T22:18:30Z",
+    "exibido_em": "2026-12-08T22:25:57Z",
+    "aguardando_nota_desde": "2026-12-03T06:44:42Z",
+    "nota_chegou_em": "2026-12-08T22:25:57Z",
+    "epss_max": 0.0166,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+        "publicado": "2026-12-02T22:18:30Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "publicado": "2026-12-03T06:44:42Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+        "publicado": "2026-12-04T10:51:24Z"
+      },
+      {
+        "nome": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "publicado": "2026-12-04T19:18:19Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+        "publicado": "2026-12-05T11:52:13Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-137330": {
     "cve": "CVE-2026-137330",
     "produto": "",
@@ -50,7 +268,7 @@
     "exibido_em": "2026-12-03T13:29:49Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0191,
+    "epss_max": 0.0234,
     "poc_qtd": 3,
     "fontes": [
       {
@@ -94,7 +312,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": "2026-12-03T16:00:00Z",
     "nota_chegou_em": "2026-12-04T19:44:04Z",
-    "epss_max": 0.0283,
+    "epss_max": 0.0404,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -214,7 +432,7 @@
     "exibido_em": "2026-12-08T00:32:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0306,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -236,6 +454,11 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
         "publicado": "2026-12-07T19:17:39Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "publicado": "2026-12-08T06:10:57Z"
       }
     ],
     "prioridade_max": "P0"
@@ -263,7 +486,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0306,
+    "epss_max": 0.3244,
     "poc_qtd": 0,
     "fontes": [
       {
