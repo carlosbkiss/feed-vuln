@@ -121,6 +121,16 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
         "publicado": "2026-12-05T06:30:10Z"
+      },
+      {
+        "nome": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+        "publicado": "2026-12-07T09:34:17Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+        "publicado": "2026-12-07T11:03:36Z"
       }
     ],
     "prioridade_max": "P0"
@@ -180,6 +190,55 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-145693": {
+    "cve": "CVE-2026-145693",
+    "produto": "Microsoft Exchange Server",
+    "titulo": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "cvss": 9.3,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-07",
+      "prazo": "2026-12-10",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-07T00:00:00Z",
+    "primeira_noticia": "2026-12-07T06:16:21Z",
+    "publicado_nvd": "2026-12-07T19:17:39Z",
+    "exibido_em": "2026-12-08T00:32:30Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693",
+        "publicado": "2026-12-07"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "publicado": "2026-12-07T06:16:21Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "publicado": "2026-12-07T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+        "publicado": "2026-12-07T19:17:39Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-80325": {
     "cve": "CVE-2026-80325",

@@ -1593,7 +1593,7 @@
     "aguardando_nota_desde": "2026-11-24T13:28:26Z",
     "nota_chegou_em": "2026-11-26T20:12:03Z",
     "epss_max": 0.2071,
-    "poc_qtd": 2,
+    "poc_qtd": 3,
     "fontes": [
       {
         "nome": "The Hacker News",
@@ -2939,7 +2939,7 @@
     "aguardando_nota_desde": "2026-11-26T07:02:34Z",
     "nota_chegou_em": "2026-11-27T19:58:59Z",
     "epss_max": 0.0556,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
