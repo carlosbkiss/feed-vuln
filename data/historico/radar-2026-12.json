@@ -269,7 +269,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0234,
-    "poc_qtd": 3,
+    "poc_qtd": 4,
     "fontes": [
       {
         "nome": "NVD",
@@ -433,7 +433,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0306,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -459,6 +459,11 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
         "publicado": "2026-12-08T06:10:57Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
+        "publicado": "2026-12-09T05:15:30Z"
       }
     ],
     "prioridade_max": "P0"
@@ -487,7 +492,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.3244,
-    "poc_qtd": 0,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
