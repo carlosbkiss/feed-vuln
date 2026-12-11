@@ -1,4 +1,110 @@
 {
+  "CVE-2026-0342": {
+    "cve": "CVE-2026-0342",
+    "produto": "Palo Alto Networks PAN-OS",
+    "titulo": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+    "cvss": 8.3,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-10",
+      "prazo": "2026-12-24",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-09T22:20:00Z",
+    "primeira_noticia": "2026-12-09T22:20:00Z",
+    "publicado_nvd": "2026-12-09T23:17:06Z",
+    "exibido_em": "2026-12-11T04:26:07Z",
+    "aguardando_nota_desde": "2026-12-09T22:20:00Z",
+    "nota_chegou_em": "2026-12-11T04:26:07Z",
+    "epss_max": 0.0043,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "Palo Alto Security Advisories",
+        "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+        "publicado": "2026-12-09T22:20:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+        "publicado": "2026-12-09T23:17:06Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342",
+        "publicado": "2026-12-10"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+        "publicado": "2026-12-10T18:18:28Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-105519": {
+    "cve": "CVE-2026-105519",
+    "produto": "Microsoft Windows",
+    "titulo": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+    "cvss": 8.1,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-10",
+      "prazo": "2026-12-13",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-10T00:00:00Z",
+    "primeira_noticia": "2026-12-10T12:00:00Z",
+    "publicado_nvd": "2026-12-10T20:17:48Z",
+    "exibido_em": "2026-12-11T04:26:07Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519",
+        "publicado": "2026-12-10"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+        "publicado": "2026-12-10T16:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+        "publicado": "2026-12-10T20:17:48Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
+        "publicado": "2026-12-11T02:10:51Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-118158": {
     "cve": "CVE-2026-118158",
     "produto": "",
@@ -158,8 +264,8 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
-    "poc_qtd": 0,
+    "epss_max": 0.0238,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -180,6 +286,21 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
         "publicado": "2026-12-09T20:23:35Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "publicado": "2026-12-10T06:20:08Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+        "publicado": "2026-12-10T07:40:54Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+        "publicado": "2026-12-11T03:12:08Z"
       }
     ],
     "prioridade_max": "P0"
@@ -234,7 +355,7 @@
     "exibido_em": "2026-12-04T08:44:12Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.015,
+    "epss_max": 0.0449,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -252,15 +373,21 @@
   },
   "CVE-2026-136858": {
     "cve": "CVE-2026-136858",
-    "produto": "",
-    "titulo": "",
+    "produto": "JetBrains TeamCity",
+    "titulo": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
     "cvss": 9.1,
-    "prioridade": "P1",
+    "prioridade": "P0",
     "elegivel_por": [
-      "CVSS ≥ 9"
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
     ],
-    "zero_day": false,
-    "kev": null,
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-10",
+      "prazo": "2026-12-13",
+      "ransomware": "Unknown"
+    },
     "primeira_vez": "2026-12-02T22:18:30Z",
     "primeira_noticia": "2026-12-03T06:44:42Z",
     "publicado_nvd": "2026-12-02T22:18:30Z",
@@ -294,9 +421,19 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
         "publicado": "2026-12-05T11:52:13Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858",
+        "publicado": "2026-12-10"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-10T12:00:00Z"
       }
     ],
-    "prioridade_max": "P1"
+    "prioridade_max": "P0"
   },
   "CVE-2026-137330": {
     "cve": "CVE-2026-137330",
@@ -416,7 +553,7 @@
     "kev": {
       "adicionado": "2026-12-09",
       "prazo": "2026-12-12",
-      "ransomware": "Unknown"
+      "ransomware": "Known"
     },
     "primeira_vez": "2026-12-08T16:00:00Z",
     "primeira_noticia": "2026-12-08T16:00:00Z",
@@ -424,8 +561,8 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
-    "epss_max": 0.0918,
-    "poc_qtd": 36,
+    "epss_max": 0.9906,
+    "poc_qtd": 134,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -486,6 +623,26 @@
         "nome": "Dark Reading",
         "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
         "publicado": "2026-12-09T22:52:05Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+        "publicado": "2026-12-10T14:00:57Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
+        "publicado": "2026-12-11T02:10:51Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+        "publicado": "2026-12-11T03:12:08Z"
       }
     ],
     "prioridade_max": "P0"
@@ -540,7 +697,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0249,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -557,6 +714,16 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
         "publicado": "2026-12-09T15:56:15Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "publicado": "2026-12-10T06:25:53Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+        "publicado": "2026-12-11T03:12:08Z"
       }
     ],
     "prioridade_max": "P0"
@@ -613,7 +780,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0306,
-    "poc_qtd": 2,
+    "poc_qtd": 4,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -644,6 +811,11 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
         "publicado": "2026-12-09T05:15:30Z"
+      },
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+        "publicado": "2026-12-10T16:00:00Z"
       }
     ],
     "prioridade_max": "P0"
@@ -671,8 +843,8 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
-    "poc_qtd": 0,
+    "epss_max": 0.0436,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -688,9 +860,101 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
         "publicado": "2026-12-09T15:56:16Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+        "publicado": "2026-12-11T03:12:08Z"
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-147577": {
+    "cve": "CVE-2026-147577",
+    "produto": "Fortinet FortiAnalyzer and FortiManager",
+    "titulo": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-10",
+      "prazo": "2026-12-13",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-09T22:17:53Z",
+    "primeira_noticia": "2026-12-10T11:32:54Z",
+    "publicado_nvd": "2026-12-09T22:17:53Z",
+    "exibido_em": "2026-12-11T04:26:07Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0099,
+    "poc_qtd": 2,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+        "publicado": "2026-12-09T22:17:53Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577",
+        "publicado": "2026-12-10"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+        "publicado": "2026-12-10T11:32:54Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
+        "nome": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "publicado": "2026-12-10T17:14:11Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+        "publicado": "2026-12-10T18:44:25Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-149307": {
+    "cve": "CVE-2026-149307",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-10T15:18:22Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-10T15:18:22Z",
+    "exibido_em": "2026-12-11T04:26:07Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307",
+        "publicado": "2026-12-10T15:18:22Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-80325": {
     "cve": "CVE-2026-80325",

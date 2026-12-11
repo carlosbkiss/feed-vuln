@@ -21,7 +21,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0016,
+    "epss_max": 0.0041,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -38,6 +38,16 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-09T12:00:00Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+        "publicado": "2026-12-10T14:28:05Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/",
+        "publicado": "2026-12-11T03:12:08Z"
       }
     ],
     "prioridade_max": "P2"
