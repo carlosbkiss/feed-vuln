@@ -3109,6 +3109,55 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-140097": {
+    "cve": "CVE-2026-140097",
+    "produto": "Vite Vite",
+    "titulo": "Vite Improper Encoding or Escaping of Output Vulnerability",
+    "cvss": 9.1,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-11",
+      "prazo": "2026-12-14",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-11-30T23:17:24Z",
+    "primeira_noticia": "2026-12-11T12:00:00Z",
+    "publicado_nvd": "2026-11-30T23:17:24Z",
+    "exibido_em": "2026-12-12T04:13:54Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0233,
+    "poc_qtd": 2,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+        "publicado": "2026-11-30T23:17:24Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097",
+        "publicado": "2026-12-11"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "publicado": "2026-12-11T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "publicado": "2026-12-11T16:41:37Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-14492": {
     "cve": "CVE-2026-14492",
     "produto": "",
@@ -3260,7 +3309,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0147,
+    "epss_max": 0.0159,
     "poc_qtd": 1,
     "fontes": [
       {

@@ -21,7 +21,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": "2026-12-09T22:20:00Z",
     "nota_chegou_em": "2026-12-11T04:26:07Z",
-    "epss_max": 0.0043,
+    "epss_max": 0.0161,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -48,6 +48,11 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
         "publicado": "2026-12-10T18:18:28Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+        "publicado": "2026-12-11T10:42:05Z"
       }
     ],
     "prioridade_max": "P0"
@@ -74,7 +79,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0948,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -85,6 +90,11 @@
       {
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
         "publicado": "2026-12-10T12:00:00Z"
       },
       {
@@ -101,6 +111,11 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/microsoft-out-of-band-iis-security-update/",
         "publicado": "2026-12-11T02:10:51Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "publicado": "2026-12-11T05:03:54Z"
       }
     ],
     "prioridade_max": "P1"
@@ -264,7 +279,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0238,
+    "epss_max": 0.0997,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -394,7 +409,7 @@
     "exibido_em": "2026-12-08T22:25:57Z",
     "aguardando_nota_desde": "2026-12-03T06:44:42Z",
     "nota_chegou_em": "2026-12-08T22:25:57Z",
-    "epss_max": 0.0166,
+    "epss_max": 0.1079,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -561,7 +576,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
-    "epss_max": 0.9906,
+    "epss_max": 0.9999,
     "poc_qtd": 134,
     "fontes": [
       {
@@ -630,6 +645,11 @@
         "publicado": "2026-12-10T12:00:00Z"
       },
       {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
         "publicado": "2026-12-10T14:00:57Z"
@@ -671,6 +691,34 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966",
         "publicado": "2026-12-03T14:19:13Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-144346": {
+    "cve": "CVE-2026-144346",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-11T09:17:43Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-11T09:17:43Z",
+    "exibido_em": "2026-12-12T04:13:54Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0145,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
+        "publicado": "2026-12-11T09:17:43Z"
       }
     ],
     "prioridade_max": "P2"
@@ -779,7 +827,7 @@
     "exibido_em": "2026-12-08T00:32:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0306,
+    "epss_max": 0.2379,
     "poc_qtd": 4,
     "fontes": [
       {
@@ -843,7 +891,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0436,
+    "epss_max": 0.1246,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -892,7 +940,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0099,
+    "epss_max": 0.04,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -945,7 +993,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0332,
     "poc_qtd": 0,
     "fontes": [
       {
