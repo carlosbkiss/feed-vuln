@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12T04:13:54Z",
+  "atualizado": "2026-12-13T02:58:26Z",
   "itens": [
     {
       "cve": "CVE-2026-0342",
@@ -85,13 +85,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0161,
-        "percentil": 0.7716,
-        "data": "2026-12-11"
+        "percentil": 0.7719,
+        "data": "2026-12-12"
       },
       "poc": {
-        "qtd": 1,
+        "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-0342.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -177,13 +177,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.04,
-        "percentil": 0.9105,
-        "data": "2026-12-11"
+        "percentil": 0.9106,
+        "data": "2026-12-12"
       },
       "poc": {
-        "qtd": 2,
+        "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147577.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -277,12 +277,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131530.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0997,
         "percentil": 0.9585,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       }
     },
     {
@@ -360,12 +360,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0249,
-        "percentil": 0.8543,
-        "data": "2026-12-11"
+        "percentil": 0.8545,
+        "data": "2026-12-12"
       }
     },
     {
@@ -436,12 +436,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145717.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.1246,
         "percentil": 0.9645,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       }
     },
     {
@@ -618,12 +618,12 @@
       "epss": {
         "score": 0.9999,
         "percentil": 0.9999,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       },
       "poc": {
-        "qtd": 134,
+        "qtd": 194,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -716,14 +716,14 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "poc": {
-        "qtd": 4,
+        "qtd": 6,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145693.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.2379,
-        "percentil": 0.9794,
-        "data": "2026-12-11"
+        "percentil": 0.9795,
+        "data": "2026-12-12"
       }
     },
     {
@@ -820,12 +820,12 @@
       "epss": {
         "score": 0.0973,
         "percentil": 0.9577,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -913,12 +913,12 @@
       "epss": {
         "score": 0.1079,
         "percentil": 0.9608,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136858.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "kev": {
         "adicionado": "2026-12-10",
@@ -999,12 +999,12 @@
       "epss": {
         "score": 0.3244,
         "percentil": 0.9843,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       },
       "poc": {
-        "qtd": 1,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -1066,13 +1066,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0253,
-        "percentil": 0.8567,
-        "data": "2026-12-11"
+        "percentil": 0.8569,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -1124,13 +1124,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0234,
-        "percentil": 0.8445,
-        "data": "2026-12-11"
+        "percentil": 0.8447,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137330.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "zero_day": true,
       "zero_day_motivo": "Cyber Security News: exploração ativa relatada",
@@ -1202,9 +1202,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0233,
-        "percentil": 0.8436,
-        "data": "2026-12-11"
+        "score": 0.0462,
+        "percentil": 0.9214,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 2,
@@ -1288,12 +1288,12 @@
       "epss": {
         "score": 0.5532,
         "percentil": 0.991,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       },
       "poc": {
-        "qtd": 4,
+        "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-61500.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -1385,14 +1385,14 @@
       "regra": "explorado em plataforma corporativa",
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "poc": {
-        "qtd": 1,
+        "qtd": 18,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105519.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
-        "score": 0.0948,
-        "percentil": 0.9568,
-        "data": "2026-12-11"
+        "score": 0.5547,
+        "percentil": 0.991,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1444,12 +1444,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0554,
-        "percentil": 0.9321,
-        "data": "2026-12-11"
+        "percentil": 0.9322,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1493,12 +1493,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0102,
-        "percentil": 0.6501,
-        "data": "2026-12-11"
+        "percentil": 0.6502,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1519,7 +1519,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-11T09:17:43Z",
       "resumo": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form…",
-      "nvd_checado_em": "2026-12-12T04:13:54Z",
+      "nvd_checado_em": "2026-12-13T02:58:26Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -1533,8 +1533,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0145,
-        "percentil": 0.7465,
-        "data": "2026-12-11"
+        "percentil": 0.7467,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
@@ -1560,7 +1560,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-10T15:18:22Z",
       "resumo": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument…",
-      "nvd_checado_em": "2026-12-12T04:13:54Z",
+      "nvd_checado_em": "2026-12-13T02:58:26Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -1575,12 +1575,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0332,
-        "percentil": 0.8921,
-        "data": "2026-12-11"
+        "percentil": 0.8922,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1624,12 +1624,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.01,
-        "percentil": 0.6427,
-        "data": "2026-12-11"
+        "percentil": 0.6429,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1672,13 +1672,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.006,
-        "percentil": 0.503,
-        "data": "2026-12-11"
+        "percentil": 0.5029,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -1721,13 +1721,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0108,
-        "percentil": 0.667,
-        "data": "2026-12-11"
+        "percentil": 0.6671,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -1763,12 +1763,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0078,
         "percentil": 0.5762,
-        "data": "2026-12-11"
+        "data": "2026-12-12"
       }
     },
     {
@@ -1812,12 +1812,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0449,
-        "percentil": 0.9194,
-        "data": "2026-12-11"
+        "percentil": 0.9195,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1853,12 +1853,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0086,
-        "percentil": 0.6002,
-        "data": "2026-12-11"
+        "percentil": 0.6003,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1928,12 +1928,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       },
       "epss": {
         "score": 0.0483,
-        "percentil": 0.9242,
-        "data": "2026-12-11"
+        "percentil": 0.9243,
+        "data": "2026-12-12"
       }
     },
     {
@@ -1968,13 +1968,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0119,
-        "percentil": 0.6947,
-        "data": "2026-12-11"
+        "percentil": 0.6948,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138223.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -2009,13 +2009,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0184,
-        "percentil": 0.8004,
-        "data": "2026-12-11"
+        "percentil": 0.8006,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -2050,54 +2050,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0187,
-        "percentil": 0.8044,
-        "data": "2026-12-11"
+        "percentil": 0.8047,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-138005",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-138005",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005",
-          "publicado": "2026-11-28T10:17:00Z",
-          "visto_em": "2026-11-28T18:58:19Z"
-        }
-      ],
-      "detectado": "2026-11-28T18:58:19Z",
-      "cvss": 10.0,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-28T10:17:00Z",
-      "resumo": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri…",
-      "nvd_checado_em": "2026-11-29T19:16:00Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-28T10:17:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005",
-      "ultima_atividade": "2026-11-28T10:17:00Z",
-      "exibido_em": "2026-11-28T18:58:19Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0215,
-        "percentil": 0.83,
-        "data": "2026-12-11"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -2166,13 +2125,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0159,
-        "percentil": 0.7682,
-        "data": "2026-12-11"
+        "percentil": 0.7685,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23871.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -2233,13 +2192,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0092,
-        "percentil": 0.6192,
-        "data": "2026-12-11"
+        "percentil": 0.6193,
+        "data": "2026-12-12"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     },
     {
@@ -2315,14 +2274,14 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0036,
-        "percentil": 0.3176,
-        "data": "2026-12-11"
+        "score": 0.0066,
+        "percentil": 0.535,
+        "data": "2026-12-12"
       },
       "poc": {
-        "qtd": 2,
+        "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-52910.json",
-        "checado": "2026-12-11T04:26:07Z"
+        "checado": "2026-12-13T02:58:26Z"
       }
     }
   ],

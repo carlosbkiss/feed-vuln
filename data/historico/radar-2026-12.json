@@ -22,7 +22,7 @@
     "aguardando_nota_desde": "2026-12-09T22:20:00Z",
     "nota_chegou_em": "2026-12-11T04:26:07Z",
     "epss_max": 0.0161,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "Palo Alto Security Advisories",
@@ -79,8 +79,8 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0948,
-    "poc_qtd": 1,
+    "epss_max": 0.5547,
+    "poc_qtd": 18,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -577,7 +577,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
     "epss_max": 0.9999,
-    "poc_qtd": 134,
+    "poc_qtd": 194,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -828,7 +828,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.2379,
-    "poc_qtd": 4,
+    "poc_qtd": 6,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -941,7 +941,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.04,
-    "poc_qtd": 2,
+    "poc_qtd": 4,
     "fontes": [
       {
         "nome": "NVD",
@@ -1028,7 +1028,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.3244,
-    "poc_qtd": 1,
+    "poc_qtd": 0,
     "fontes": [
       {
         "nome": "NVD",

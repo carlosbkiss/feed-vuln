@@ -1,23 +1,23 @@
 {
   "dia": "2026-12-12",
-  "foto_em": "2026-12-12T04:13:54Z",
+  "foto_em": "2026-12-13T02:58:26Z",
   "metricas": {
     "janela_dias": 7,
-    "elegiveis": 33,
+    "elegiveis": 32,
     "explorados": 19,
     "p0": 14,
     "p1": 3,
-    "p2": 16,
-    "com_poc": 15,
+    "p2": 15,
+    "com_poc": 14,
     "epss_alto": 9,
-    "novos_7d": 21,
+    "novos_7d": 20,
     "radar_dias": 14,
     "fora_do_escopo": 32,
-    "artigos": 1916,
-    "artigos_com_cve": 1647,
-    "keyword_rn004": 99,
-    "keyword_rn004_util": 27,
-    "keyword_precisao": 0.273,
+    "artigos": 1904,
+    "artigos_com_cve": 1639,
+    "keyword_rn004": 94,
+    "keyword_rn004_util": 24,
+    "keyword_precisao": 0.255,
     "antecipacao_nvd_mediana_h": 1.0,
     "antes_da_nvd_pct": 0.52,
     "antecipacao_nvd_n": 25,
@@ -40,11 +40,11 @@
       "grupo": "noticias",
       "estado": "ok",
       "papel": "mais do mesmo",
-      "artigos": 57,
-      "cves_elegiveis": 9,
+      "artigos": 55,
+      "cves_elegiveis": 8,
       "primeira": 0,
       "exclusivas": 0,
-      "atraso_mediano_h": 24.8
+      "atraso_mediano_h": 20.4
     },
     {
       "id": "csn",
@@ -52,8 +52,8 @@
       "grupo": "noticias",
       "estado": "erro",
       "papel": "amplia cobertura",
-      "artigos": 50,
-      "cves_elegiveis": 13,
+      "artigos": 45,
+      "cves_elegiveis": 11,
       "primeira": 0,
       "exclusivas": 2,
       "atraso_mediano_h": 51.2
@@ -64,7 +64,7 @@
       "grupo": "noticias",
       "estado": "ok",
       "papel": "mais do mesmo",
-      "artigos": 71,
+      "artigos": 70,
       "cves_elegiveis": 3,
       "primeira": 0,
       "exclusivas": 0,
@@ -128,7 +128,7 @@
       "cves_elegiveis": 12,
       "primeira": 0,
       "exclusivas": 0,
-      "atraso_mediano_h": 16.9
+      "atraso_mediano_h": 13.7
     },
     {
       "id": "ctir",
@@ -148,7 +148,7 @@
       "grupo": "fabricante",
       "estado": "ok",
       "papel": "antecipa",
-      "artigos": 1560,
+      "artigos": 1556,
       "cves_elegiveis": 6,
       "primeira": 5,
       "exclusivas": 2,
@@ -215,10 +215,10 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
+  "rodadas": 2,
   "falhas_por_fonte": {
-    "Cyber Security News": 1,
-    "Cybernews": 1
+    "Cyber Security News": 2,
+    "Cybernews": 2
   },
   "p0": [
     "CVE-2026-0342",
