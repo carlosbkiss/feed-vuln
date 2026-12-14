@@ -3133,7 +3133,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0462,
-    "poc_qtd": 2,
+    "poc_qtd": 4,
     "fontes": [
       {
         "nome": "NVD",

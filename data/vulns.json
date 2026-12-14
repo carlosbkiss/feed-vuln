@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T02:58:26Z",
+  "atualizado": "2026-12-14T02:29:18Z",
   "itens": [
     {
       "cve": "CVE-2026-0342",
@@ -85,8 +85,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0161,
-        "percentil": 0.7719,
-        "data": "2026-12-12"
+        "percentil": 0.772,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 2,
@@ -177,8 +177,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.04,
-        "percentil": 0.9106,
-        "data": "2026-12-12"
+        "percentil": 0.9107,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 4,
@@ -282,7 +282,7 @@
       "epss": {
         "score": 0.0997,
         "percentil": 0.9585,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -365,7 +365,7 @@
       "epss": {
         "score": 0.0249,
         "percentil": 0.8545,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -441,7 +441,7 @@
       "epss": {
         "score": 0.1246,
         "percentil": 0.9645,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -618,7 +618,7 @@
       "epss": {
         "score": 0.9999,
         "percentil": 0.9999,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 194,
@@ -723,7 +723,7 @@
       "epss": {
         "score": 0.2379,
         "percentil": 0.9795,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -820,7 +820,7 @@
       "epss": {
         "score": 0.0973,
         "percentil": 0.9577,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 0,
@@ -913,7 +913,7 @@
       "epss": {
         "score": 0.1079,
         "percentil": 0.9608,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 1,
@@ -999,7 +999,7 @@
       "epss": {
         "score": 0.3244,
         "percentil": 0.9843,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 0,
@@ -1066,8 +1066,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0253,
-        "percentil": 0.8569,
-        "data": "2026-12-12"
+        "percentil": 0.857,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 0,
@@ -1124,8 +1124,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0234,
-        "percentil": 0.8447,
-        "data": "2026-12-12"
+        "percentil": 0.8448,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 4,
@@ -1202,14 +1202,14 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0462,
-        "percentil": 0.9214,
-        "data": "2026-12-12"
+        "score": 0.0426,
+        "percentil": 0.9157,
+        "data": "2026-12-13"
       },
       "poc": {
-        "qtd": 2,
+        "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140097.json",
-        "checado": "2026-12-12T04:13:54Z"
+        "checado": "2026-12-14T02:29:18Z"
       }
     },
     {
@@ -1288,7 +1288,7 @@
       "epss": {
         "score": 0.5532,
         "percentil": 0.991,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 3,
@@ -1392,7 +1392,7 @@
       "epss": {
         "score": 0.5547,
         "percentil": 0.991,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1449,7 +1449,7 @@
       "epss": {
         "score": 0.0554,
         "percentil": 0.9322,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1498,7 +1498,7 @@
       "epss": {
         "score": 0.0102,
         "percentil": 0.6502,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1519,7 +1519,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-11T09:17:43Z",
       "resumo": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form…",
-      "nvd_checado_em": "2026-12-13T02:58:26Z",
+      "nvd_checado_em": "2026-12-14T02:29:18Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -1532,14 +1532,14 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
-        "score": 0.0145,
-        "percentil": 0.7467,
-        "data": "2026-12-12"
+        "score": 0.0191,
+        "percentil": 0.8082,
+        "data": "2026-12-13"
       },
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-12T04:13:54Z"
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-144346.json",
+        "checado": "2026-12-14T02:29:18Z"
       }
     },
     {
@@ -1579,8 +1579,8 @@
       },
       "epss": {
         "score": 0.0332,
-        "percentil": 0.8922,
-        "data": "2026-12-12"
+        "percentil": 0.8923,
+        "data": "2026-12-13"
       }
     },
     {
@@ -1629,7 +1629,7 @@
       "epss": {
         "score": 0.01,
         "percentil": 0.6429,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1672,8 +1672,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.006,
-        "percentil": 0.5029,
-        "data": "2026-12-12"
+        "percentil": 0.5025,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 0,
@@ -1721,8 +1721,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0108,
-        "percentil": 0.6671,
-        "data": "2026-12-12"
+        "percentil": 0.6672,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 0,
@@ -1768,7 +1768,7 @@
       "epss": {
         "score": 0.0078,
         "percentil": 0.5762,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1817,7 +1817,7 @@
       "epss": {
         "score": 0.0449,
         "percentil": 0.9195,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1858,7 +1858,7 @@
       "epss": {
         "score": 0.0086,
         "percentil": 0.6003,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     },
     {
@@ -1932,131 +1932,8 @@
       },
       "epss": {
         "score": 0.0483,
-        "percentil": 0.9243,
-        "data": "2026-12-12"
-      }
-    },
-    {
-      "cve": "CVE-2026-138223",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-138223",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
-          "publicado": "2026-11-29T13:17:04Z",
-          "visto_em": "2026-11-29T19:16:00Z"
-        }
-      ],
-      "detectado": "2026-11-29T19:16:00Z",
-      "cvss": 10.0,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-29T13:17:04Z",
-      "resumo": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper…",
-      "nvd_checado_em": "2026-12-02T09:02:49Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-29T13:17:04Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
-      "ultima_atividade": "2026-11-29T13:17:04Z",
-      "exibido_em": "2026-11-29T19:16:00Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0119,
-        "percentil": 0.6948,
-        "data": "2026-12-12"
-      },
-      "poc": {
-        "qtd": 1,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138223.json",
-        "checado": "2026-12-13T02:58:26Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-138201",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-138201",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138201",
-          "publicado": "2026-11-29T07:17:59Z",
-          "visto_em": "2026-11-29T19:16:00Z"
-        }
-      ],
-      "detectado": "2026-11-29T19:16:00Z",
-      "cvss": 9.9,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-29T07:17:59Z",
-      "resumo": "A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown function of the file /etc/services/DEVICE.TIME.php of the component NTP Time Service. Such manipulation of the argument server leads to os command injection. It is possible…",
-      "nvd_checado_em": "2026-11-29T19:16:00Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-29T07:17:59Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138201",
-      "ultima_atividade": "2026-11-29T07:17:59Z",
-      "exibido_em": "2026-11-29T19:16:00Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0184,
-        "percentil": 0.8006,
-        "data": "2026-12-12"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-13T02:58:26Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-138199",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-138199",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
-          "publicado": "2026-11-29T06:17:52Z",
-          "visto_em": "2026-11-29T19:16:00Z"
-        }
-      ],
-      "detectado": "2026-11-29T19:16:00Z",
-      "cvss": 9.9,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-11-29T06:17:52Z",
-      "resumo": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack…",
-      "nvd_checado_em": "2026-11-29T19:16:00Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-11-29T06:17:52Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
-      "ultima_atividade": "2026-11-29T06:17:52Z",
-      "exibido_em": "2026-11-29T19:16:00Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0187,
-        "percentil": 0.8047,
-        "data": "2026-12-12"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-13T02:58:26Z"
+        "percentil": 0.9244,
+        "data": "2026-12-13"
       }
     },
     {
@@ -2126,7 +2003,7 @@
       "epss": {
         "score": 0.0159,
         "percentil": 0.7685,
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 1,
@@ -2192,8 +2069,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0092,
-        "percentil": 0.6193,
-        "data": "2026-12-12"
+        "percentil": 0.6194,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 0,
@@ -2275,8 +2152,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0066,
-        "percentil": 0.535,
-        "data": "2026-12-12"
+        "percentil": 0.5347,
+        "data": "2026-12-13"
       },
       "poc": {
         "qtd": 4,

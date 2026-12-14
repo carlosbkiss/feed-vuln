@@ -712,8 +712,8 @@
     "exibido_em": "2026-12-12T04:13:54Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0145,
-    "poc_qtd": 0,
+    "epss_max": 0.0191,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
