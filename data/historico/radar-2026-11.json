@@ -3133,7 +3133,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0462,
-    "poc_qtd": 4,
+    "poc_qtd": 5,
     "fontes": [
       {
         "nome": "NVD",
@@ -3154,6 +3154,16 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
         "publicado": "2026-12-11T16:41:37Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "publicado": "2026-12-14T07:57:25Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+        "publicado": "2026-12-14T13:30:05Z"
       }
     ],
     "prioridade_max": "P0"
