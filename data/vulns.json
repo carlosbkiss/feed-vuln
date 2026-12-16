@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-15T08:41:49Z",
+  "atualizado": "2026-12-16T05:02:52Z",
   "itens": [
     {
       "cve": "CVE-2026-0342",
@@ -85,8 +85,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0161,
-        "percentil": 0.772,
-        "data": "2026-12-14"
+        "percentil": 0.7713,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 2,
@@ -177,8 +177,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.04,
-        "percentil": 0.9107,
-        "data": "2026-12-14"
+        "percentil": 0.9099,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 4,
@@ -281,8 +281,8 @@
       },
       "epss": {
         "score": 0.0997,
-        "percentil": 0.9585,
-        "data": "2026-12-14"
+        "percentil": 0.9579,
+        "data": "2026-12-15"
       }
     },
     {
@@ -363,9 +363,9 @@
         "checado": "2026-12-15T08:41:49Z"
       },
       "epss": {
-        "score": 0.0249,
-        "percentil": 0.8545,
-        "data": "2026-12-14"
+        "score": 0.051,
+        "percentil": 0.9272,
+        "data": "2026-12-15"
       }
     },
     {
@@ -440,8 +440,8 @@
       },
       "epss": {
         "score": 0.1246,
-        "percentil": 0.9645,
-        "data": "2026-12-14"
+        "percentil": 0.9639,
+        "data": "2026-12-15"
       }
     },
     {
@@ -590,6 +590,30 @@
           "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
           "publicado": "2026-12-14T10:03:00Z",
           "visto_em": "2026-12-15T08:41:49Z"
+        },
+        {
+          "id": "bleeping",
+          "nome": "BleepingComputer",
+          "titulo": "Hackers automate NemesIIS exploitation with self-spreading malware",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+          "publicado": "2026-12-15T08:55:30Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+          "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+          "publicado": "2026-12-15T09:27:30Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+          "link": "https://cybersecuritynews.com/trend-micro-data-breach/",
+          "publicado": "2026-12-15T15:38:40Z",
+          "visto_em": "2026-12-16T05:02:52Z"
         }
       ],
       "detectado": "2026-12-08T22:25:57Z",
@@ -602,7 +626,7 @@
       "primeira_vez": "2026-12-08T16:00:00Z",
       "primeira_noticia": "2026-12-08T16:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "ultima_atividade": "2026-12-14T10:03:00Z",
+      "ultima_atividade": "2026-12-15T15:38:40Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "kev": {
@@ -626,12 +650,80 @@
       "epss": {
         "score": 0.9999,
         "percentil": 0.9999,
-        "data": "2026-12-14"
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 235,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json",
         "checado": "2026-12-15T08:41:49Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-142119",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-142119",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+          "publicado": "2026-12-07T09:18:45Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119",
+          "publicado": "2026-12-15",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-15T12:00:00Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "kev": {
+        "adicionado": "2026-12-15",
+        "prazo": "2026-12-18",
+        "ransomware": "Unknown"
+      },
+      "produto": "ONLYOFFICE Workspace",
+      "titulo": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "resumo": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote…",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-07T09:18:45Z",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-07T09:18:45Z",
+      "primeira_noticia": "2026-12-15T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "ultima_atividade": "2026-12-15T12:00:00Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0586,
+        "percentil": 0.935,
+        "data": "2026-12-15"
+      },
+      "poc": {
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142119.json",
+        "checado": "2026-12-16T05:02:52Z"
       }
     },
     {
@@ -730,8 +822,8 @@
       },
       "epss": {
         "score": 0.2379,
-        "percentil": 0.9795,
-        "data": "2026-12-14"
+        "percentil": 0.9791,
+        "data": "2026-12-15"
       }
     },
     {
@@ -826,9 +918,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0973,
-        "percentil": 0.9577,
-        "data": "2026-12-14"
+        "score": 0.1168,
+        "percentil": 0.9623,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 0,
@@ -919,9 +1011,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.1079,
-        "percentil": 0.9609,
-        "data": "2026-12-14"
+        "score": 0.685,
+        "percentil": 0.9936,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 1,
@@ -1006,8 +1098,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.3244,
-        "percentil": 0.9843,
-        "data": "2026-12-14"
+        "percentil": 0.984,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 0,
@@ -1074,8 +1166,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0253,
-        "percentil": 0.857,
-        "data": "2026-12-14"
+        "percentil": 0.8563,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 0,
@@ -1132,8 +1224,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0234,
-        "percentil": 0.8448,
-        "data": "2026-12-14"
+        "percentil": 0.8441,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 4,
@@ -1226,14 +1318,90 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0426,
-        "percentil": 0.9157,
-        "data": "2026-12-14"
+        "score": 0.0478,
+        "percentil": 0.9229,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 5,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140097.json",
         "checado": "2026-12-15T08:41:49Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-123903",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+          "publicado": "2026-11-26T11:17:00Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903",
+          "publicado": "2026-12-15",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-15T12:00:00Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks",
+          "link": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
+          "publicado": "2026-12-16T02:26:49Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "kev": {
+        "adicionado": "2026-12-15",
+        "prazo": "2026-12-18",
+        "ransomware": "Unknown"
+      },
+      "produto": "Broadcom VMware vCenter Server",
+      "titulo": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "resumo": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged…",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-11-26T11:17:00Z",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-11-26T11:17:00Z",
+      "primeira_noticia": "2026-12-15T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "ultima_atividade": "2026-12-16T02:26:49Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.2071,
+        "percentil": 0.9764,
+        "data": "2026-12-15"
+      },
+      "poc": {
+        "qtd": 2,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
+        "checado": "2026-12-16T05:02:52Z"
       }
     },
     {
@@ -1294,6 +1462,14 @@
           "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
           "publicado": "2026-12-11T05:03:54Z",
           "visto_em": "2026-12-12T04:13:54Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+          "link": "https://cybersecuritynews.com/trend-micro-data-breach/",
+          "publicado": "2026-12-15T15:38:40Z",
+          "visto_em": "2026-12-16T05:02:52Z"
         }
       ],
       "detectado": "2026-12-11T04:26:07Z",
@@ -1319,7 +1495,7 @@
       "primeira_vez": "2026-12-10T00:00:00Z",
       "primeira_noticia": "2026-12-10T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "ultima_atividade": "2026-12-11T05:03:54Z",
+      "ultima_atividade": "2026-12-15T15:38:40Z",
       "exibido_em": "2026-12-11T04:26:07Z",
       "prioridade": "P1",
       "regra": "explorado em plataforma corporativa",
@@ -1330,9 +1506,9 @@
         "checado": "2026-12-15T08:41:49Z"
       },
       "epss": {
-        "score": 0.5547,
-        "percentil": 0.991,
-        "data": "2026-12-14"
+        "score": 0.8794,
+        "percentil": 0.9977,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1388,8 +1564,8 @@
       },
       "epss": {
         "score": 0.0554,
-        "percentil": 0.9323,
-        "data": "2026-12-14"
+        "percentil": 0.9316,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1437,8 +1613,548 @@
       },
       "epss": {
         "score": 0.0102,
-        "percentil": 0.6503,
-        "data": "2026-12-14"
+        "percentil": 0.65,
+        "data": "2026-12-15"
+      }
+    },
+    {
+      "cve": "CVE-2026-152952",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-152952",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
+          "publicado": "2026-12-15T22:20:10Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.6,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:20:10Z",
+      "resumo": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool callers to make authenticated requests by supplying an unvalidated attachment_id to confluence_download_attachment. Attackers can use ../ sequences to read…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:20:10Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
+      "ultima_atividade": "2026-12-15T22:20:10Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127506",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127506",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
+          "publicado": "2026-12-15T22:19:24Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:24Z",
+      "resumo": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:24Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
+      "ultima_atividade": "2026-12-15T22:19:24Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127507",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127507",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507",
+          "publicado": "2026-12-15T22:19:24Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:24Z",
+      "resumo": "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:24Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127507",
+      "ultima_atividade": "2026-12-15T22:19:24Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127468",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127468",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127468",
+          "publicado": "2026-12-15T22:19:19Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:19Z",
+      "resumo": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:19Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127468",
+      "ultima_atividade": "2026-12-15T22:19:19Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127470",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127470",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
+          "publicado": "2026-12-15T22:19:19Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:19Z",
+      "resumo": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:19Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
+      "ultima_atividade": "2026-12-15T22:19:19Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127463",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127463",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127463",
+          "publicado": "2026-12-15T22:19:18Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:18Z",
+      "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:18Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127463",
+      "ultima_atividade": "2026-12-15T22:19:18Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127454",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127454",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127454",
+          "publicado": "2026-12-15T22:19:17Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:17Z",
+      "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:17Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127454",
+      "ultima_atividade": "2026-12-15T22:19:17Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127457",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127457",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457",
+          "publicado": "2026-12-15T22:19:17Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:17Z",
+      "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:17Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457",
+      "ultima_atividade": "2026-12-15T22:19:17Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127448",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127448",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127448",
+          "publicado": "2026-12-15T22:19:16Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:16Z",
+      "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:16Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127448",
+      "ultima_atividade": "2026-12-15T22:19:16Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127451",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127451",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127451",
+          "publicado": "2026-12-15T22:19:16Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:16Z",
+      "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:16Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127451",
+      "ultima_atividade": "2026-12-15T22:19:16Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127434",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127434",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
+          "publicado": "2026-12-15T22:19:14Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.6,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:14Z",
+      "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:14Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
+      "ultima_atividade": "2026-12-15T22:19:14Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127436",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127436",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436",
+          "publicado": "2026-12-15T22:19:14Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.0,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:14Z",
+      "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:14Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436",
+      "ultima_atividade": "2026-12-15T22:19:14Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127438",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127438",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127438",
+          "publicado": "2026-12-15T22:19:14Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:14Z",
+      "resumo": "Vulnerability in the Oracle Managed File Transfer product of Oracle Fusion Middleware (component: MFT Runtime Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:14Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127438",
+      "ultima_atividade": "2026-12-15T22:19:14Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-127430",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-127430",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
+          "publicado": "2026-12-15T22:19:13Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T22:19:13Z",
+      "resumo": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T22:19:13Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
+      "ultima_atividade": "2026-12-15T22:19:13Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-152603",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-152603",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152603",
+          "publicado": "2026-12-15T18:18:15Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T18:18:15Z",
+      "resumo": "A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the function pigwidgeoncgi_main of the file /htdocs/webinc/wand.php of the component WAND Protocol Handler. The manipulation of the argument service results in os command…",
+      "nvd_checado_em": "2026-12-16T05:02:52Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T18:18:15Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-152603",
+      "ultima_atividade": "2026-12-15T18:18:15Z",
+      "exibido_em": "2026-12-16T05:02:52Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T05:02:52Z"
       }
     },
     {
@@ -1475,6 +2191,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-15T08:41:49Z"
+      },
+      "epss": {
+        "score": 0.0427,
+        "percentil": 0.9151,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1509,8 +2230,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0191,
-        "percentil": 0.8082,
-        "data": "2026-12-14"
+        "percentil": 0.8075,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 1,
@@ -1555,8 +2276,8 @@
       },
       "epss": {
         "score": 0.0332,
-        "percentil": 0.8923,
-        "data": "2026-12-14"
+        "percentil": 0.8915,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1604,8 +2325,8 @@
       },
       "epss": {
         "score": 0.01,
-        "percentil": 0.643,
-        "data": "2026-12-14"
+        "percentil": 0.6425,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1648,8 +2369,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.006,
-        "percentil": 0.5025,
-        "data": "2026-12-14"
+        "percentil": 0.502,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 0,
@@ -1697,8 +2418,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0108,
-        "percentil": 0.6672,
-        "data": "2026-12-14"
+        "percentil": 0.6669,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 0,
@@ -1743,8 +2464,8 @@
       },
       "epss": {
         "score": 0.0078,
-        "percentil": 0.5762,
-        "data": "2026-12-14"
+        "percentil": 0.5759,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1792,8 +2513,8 @@
       },
       "epss": {
         "score": 0.0449,
-        "percentil": 0.9196,
-        "data": "2026-12-14"
+        "percentil": 0.9188,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1833,8 +2554,8 @@
       },
       "epss": {
         "score": 0.0086,
-        "percentil": 0.6004,
-        "data": "2026-12-14"
+        "percentil": 0.6,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1908,8 +2629,8 @@
       },
       "epss": {
         "score": 0.0483,
-        "percentil": 0.9244,
-        "data": "2026-12-14"
+        "percentil": 0.9236,
+        "data": "2026-12-15"
       }
     },
     {
@@ -1977,9 +2698,9 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0159,
-        "percentil": 0.7686,
-        "data": "2026-12-14"
+        "score": 0.0266,
+        "percentil": 0.8641,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 1,
@@ -2061,8 +2782,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0066,
-        "percentil": 0.5347,
-        "data": "2026-12-14"
+        "percentil": 0.5342,
+        "data": "2026-12-15"
       },
       "poc": {
         "qtd": 4,
@@ -2072,6 +2793,18 @@
     }
   ],
   "sem_cve": [
+    {
+      "fonte": "Cyber Security News",
+      "titulo": "Oracle VirtualBox 7.2.24 Released With Fixes for Security Issues",
+      "link": "https://cybersecuritynews.com/virtualbox-7-2-24-update/",
+      "publicado": "2026-12-15T15:58:30Z"
+    },
+    {
+      "fonte": "Cybernews",
+      "titulo": "Apple knew? Researcher reveals zero-day vulnerability affecting iOS apps",
+      "link": "https://cybernews.com/security/apple-zero-day-vulnerability-ios-apps/",
+      "publicado": "2026-12-15T13:41:20Z"
+    },
     {
       "fonte": "The Hacker News",
       "titulo": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
@@ -2191,12 +2924,6 @@
       "titulo": "Hackers exploit new Acronis Backup vulnerability in the wild",
       "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "publicado": "2026-12-04T07:37:14Z"
-    },
-    {
-      "fonte": "SecurityWeek",
-      "titulo": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-      "publicado": "2026-12-01T13:27:50Z"
     }
   ]
 }

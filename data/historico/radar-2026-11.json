@@ -1576,39 +1576,49 @@
   },
   "CVE-2026-123903": {
     "cve": "CVE-2026-123903",
-    "produto": "",
-    "titulo": "",
+    "produto": "Broadcom VMware vCenter Server",
+    "titulo": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
     "cvss": 9.8,
     "prioridade": "P0",
     "elegivel_por": [
       "zero-day",
-      "CVSS ≥ 9"
+      "CVSS ≥ 9",
+      "KEV"
     ],
     "zero_day": true,
-    "kev": null,
-    "primeira_vez": "2026-11-24T13:28:26Z",
-    "primeira_noticia": "2026-11-24T13:28:26Z",
+    "kev": {
+      "adicionado": "2026-12-15",
+      "prazo": "2026-12-18",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-11-26T11:17:00Z",
+    "primeira_noticia": "2026-12-15T12:00:00Z",
     "publicado_nvd": "2026-11-26T11:17:00Z",
-    "exibido_em": "2026-11-24T14:37:30Z",
-    "aguardando_nota_desde": "2026-11-24T13:28:26Z",
-    "nota_chegou_em": "2026-11-26T20:12:03Z",
+    "exibido_em": "2026-12-16T05:02:52Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
     "epss_max": 0.2071,
-    "poc_qtd": 3,
+    "poc_qtd": 2,
     "fontes": [
-      {
-        "nome": "The Hacker News",
-        "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-        "publicado": "2026-11-24T13:28:26Z"
-      },
-      {
-        "nome": "Cyber Security News",
-        "link": "https://cybersecuritynews.com/vmware-esx-host-vulnerabilities/",
-        "publicado": "2026-11-24T14:11:04Z"
-      },
       {
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
         "publicado": "2026-11-26T11:17:00Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903",
+        "publicado": "2026-12-15"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-15T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
+        "publicado": "2026-12-16T02:26:49Z"
       }
     ],
     "prioridade_max": "P0"
@@ -3132,7 +3142,7 @@
     "exibido_em": "2026-12-12T04:13:54Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0462,
+    "epss_max": 0.0478,
     "poc_qtd": 5,
     "fontes": [
       {
@@ -3319,7 +3329,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0159,
+    "epss_max": 0.0266,
     "poc_qtd": 1,
     "fontes": [
       {
