@@ -994,31 +994,52 @@
   },
   "CVE-2026-120017": {
     "cve": "CVE-2026-120017",
-    "produto": "",
-    "titulo": "",
+    "produto": "SAP NetWeaver AS ABAP and ABAP Platform",
+    "titulo": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
     "cvss": 10.0,
-    "prioridade": "P2",
+    "prioridade": "P0",
     "elegivel_por": [
-      "CVSS ≥ 9"
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
     ],
-    "zero_day": false,
-    "kev": null,
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
     "primeira_vez": "2026-11-10T01:17:16Z",
-    "primeira_noticia": null,
+    "primeira_noticia": "2026-12-16T10:24:02Z",
     "publicado_nvd": "2026-11-10T01:17:16Z",
-    "exibido_em": "2026-11-10T04:38:14Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0041,
+    "epss_max": 0.0044,
     "poc_qtd": 0,
     "fontes": [
       {
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
         "publicado": "2026-11-10T01:17:16Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017",
+        "publicado": "2026-12-16"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "publicado": "2026-12-16T10:24:02Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+        "publicado": "2026-12-16T11:18:31Z"
       }
     ],
-    "prioridade_max": "P2"
+    "prioridade_max": "P0"
   },
   "CVE-2026-120539": {
     "cve": "CVE-2026-120539",
@@ -1597,7 +1618,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.2071,
+    "epss_max": 0.8524,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1619,6 +1640,11 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/vmware-vcenter-vulnerability-cve-2026-123903/",
         "publicado": "2026-12-16T02:26:49Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+        "publicado": "2026-12-16T05:46:48Z"
       }
     ],
     "prioridade_max": "P0"
@@ -3142,8 +3168,8 @@
     "exibido_em": "2026-12-12T04:13:54Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0478,
-    "poc_qtd": 5,
+    "epss_max": 0.5638,
+    "poc_qtd": 7,
     "fontes": [
       {
         "nome": "NVD",

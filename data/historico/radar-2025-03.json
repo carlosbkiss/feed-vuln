@@ -47,5 +47,44 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2025-29927": {
+    "cve": "CVE-2025-29927",
+    "produto": "Vercel Next.js",
+    "titulo": "Vercel Next.js Improper Authorization Vulnerability",
+    "cvss": 9.1,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2025-03-21T15:15:42Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2025-03-21T15:15:42Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.9922,
+    "poc_qtd": 140,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+        "publicado": "2025-03-21T15:15:42Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
   }
 }

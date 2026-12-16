@@ -56,5 +56,88 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-58072": {
+    "cve": "CVE-2026-58072",
+    "produto": "Veeam Service Provider Console",
+    "titulo": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "cvss": 9.0,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-08-04T17:16:56Z",
+    "primeira_noticia": "2026-12-05T11:04:59Z",
+    "publicado_nvd": "2026-08-04T17:16:56Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0047,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+        "publicado": "2026-08-04T17:16:56Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "publicado": "2026-12-05T11:04:59Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58072",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-58073": {
+    "cve": "CVE-2026-58073",
+    "produto": "Veeam Service Provider Console",
+    "titulo": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "cvss": 9.5,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-08-04T17:16:56Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-08-04T17:16:56Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0032,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+        "publicado": "2026-08-04T17:16:56Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58073",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
   }
 }

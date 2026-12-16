@@ -1,0 +1,41 @@
+{
+  "CVE-2024-3157": {
+    "cve": "CVE-2024-3157",
+    "produto": "Google Chromium",
+    "titulo": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "cvss": 9.6,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-30",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2024-04-10T19:15:49Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2024-04-10T19:15:49Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0086,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+        "publicado": "2024-04-10T19:15:49Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
+  }
+}

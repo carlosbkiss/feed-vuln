@@ -1,0 +1,40 @@
+{
+  "CVE-2022-26771": {
+    "cve": "CVE-2022-26771",
+    "produto": "Apple Multiple Products",
+    "titulo": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "cvss": 7.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2022-05-26T20:15:09Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2022-05-26T20:15:09Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.011,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+        "publicado": "2022-05-26T20:15:09Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  }
+}

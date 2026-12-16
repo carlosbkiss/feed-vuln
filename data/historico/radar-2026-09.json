@@ -1,4 +1,43 @@
 {
+  "CVE-2026-86934": {
+    "cve": "CVE-2026-86934",
+    "produto": "Claris FileMaker Server",
+    "titulo": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "cvss": 9.1,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-09-23T18:17:09Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-09-23T18:17:09Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0032,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+        "publicado": "2026-09-23T18:17:09Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-86934",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-90817": {
     "cve": "CVE-2026-90817",
     "produto": "Vanderbilt University Research Electronic Data Capture (REDCap)",

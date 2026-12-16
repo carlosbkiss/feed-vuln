@@ -1,4 +1,334 @@
 {
+  "CVE-2022-0342": {
+    "cve": "CVE-2022-0342",
+    "produto": "Zyxel Multiple Firewalls",
+    "titulo": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.9487,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2023-45648": {
+    "cve": "CVE-2023-45648",
+    "produto": "Apache Tomcat",
+    "titulo": "Apache Tomcat Improper Input Validation Vulnerability",
+    "cvss": null,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0588,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-45648",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
+  "CVE-2024-25608": {
+    "cve": "CVE-2024-25608",
+    "produto": "Liferay Portal and DXP",
+    "titulo": "Liferay Portal and DXP Open Redirect Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-30",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0097,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-25608",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2024-37152": {
+    "cve": "CVE-2024-37152",
+    "produto": "Argo Project Argo CD",
+    "titulo": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "cvss": null,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0235,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-37152",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2024-38474": {
+    "cve": "CVE-2024-38474",
+    "produto": "Apache HTTP Server",
+    "titulo": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0246,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2025-4123": {
+    "cve": "CVE-2025-4123",
+    "produto": "Grafana Grafana",
+    "titulo": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-30",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.974,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4123",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2025-4388": {
+    "cve": "CVE-2025-4388",
+    "produto": "Liferay Portal and DXP",
+    "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0389,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4388",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2025-4576": {
+    "cve": "CVE-2025-4576",
+    "produto": "Liferay Portal and DXP",
+    "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0065,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4576",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2025-46337": {
+    "cve": "CVE-2025-46337",
+    "produto": "ADOdb ADOdb",
+    "titulo": "ADOdb SQL Injection Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0077,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-46337",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2025-54249": {
+    "cve": "CVE-2025-54249",
+    "produto": "Adobe Experience Manager",
+    "titulo": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-30",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0225,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-54249",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-0342": {
     "cve": "CVE-2026-0342",
     "produto": "Palo Alto Networks PAN-OS",
@@ -21,7 +351,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": "2026-12-09T22:20:00Z",
     "nota_chegou_em": "2026-12-11T04:26:07Z",
-    "epss_max": 0.0161,
+    "epss_max": 0.0432,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -79,8 +409,8 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.8794,
-    "poc_qtd": 19,
+    "epss_max": 0.9576,
+    "poc_qtd": 20,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -279,7 +609,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0051,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -307,7 +637,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0044,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -335,7 +665,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0028,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -363,7 +693,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0081,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -391,7 +721,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0081,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -419,7 +749,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0074,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -447,7 +777,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0074,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -475,7 +805,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0078,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -503,7 +833,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0074,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -531,7 +861,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0081,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -559,7 +889,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0064,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -587,7 +917,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0079,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -615,7 +945,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0092,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -625,6 +955,55 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-131524": {
+    "cve": "CVE-2026-131524",
+    "produto": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "titulo": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "cvss": 10.0,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": "2026-12-16T16:00:00Z",
+    "publicado_nvd": "2026-12-16T17:17:53Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524",
+        "publicado": "2026-12-16"
+      },
+      {
+        "nome": "Cisco PSIRT",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+        "publicado": "2026-12-16T16:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+        "publicado": "2026-12-16T17:17:53Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "publicado": "2026-12-16T18:49:03Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-131530": {
     "cve": "CVE-2026-131530",
@@ -649,7 +1028,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0997,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -945,7 +1324,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0586,
+    "epss_max": 0.2646,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -962,6 +1341,50 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-15T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-142383": {
+    "cve": "CVE-2026-142383",
+    "produto": "Fortinet FortiWeb",
+    "titulo": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-09T22:17:45Z",
+    "primeira_noticia": "2026-12-16T14:22:28Z",
+    "publicado_nvd": "2026-12-09T22:17:45Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0247,
+    "poc_qtd": 5,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+        "publicado": "2026-12-09T22:17:45Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142383",
+        "publicado": "2026-12-16"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+        "publicado": "2026-12-16T14:22:28Z"
       }
     ],
     "prioridade_max": "P0"
@@ -990,7 +1413,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
     "epss_max": 0.9999,
-    "poc_qtd": 235,
+    "poc_qtd": 254,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -1260,7 +1683,7 @@
     "exibido_em": "2026-12-08T00:32:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.2379,
+    "epss_max": 0.3028,
     "poc_qtd": 6,
     "fontes": [
       {
@@ -1482,7 +1905,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0184,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1510,13 +1933,74 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0055,
     "poc_qtd": 0,
     "fontes": [
       {
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
         "publicado": "2026-12-15T22:20:10Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-41225": {
+    "cve": "CVE-2026-41225",
+    "produto": "F5 BIG-IP",
+    "titulo": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "cvss": null,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0037,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225",
+        "publicado": "2026-12-16"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-73689": {
+    "cve": "CVE-2026-73689",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.3,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-16T15:18:10Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-16T15:18:10Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689",
+        "publicado": "2026-12-16T15:18:10Z"
       }
     ],
     "prioridade_max": "P2"
@@ -1544,7 +2028,7 @@
     "exibido_em": "2026-12-04T19:44:04Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.3244,
+    "epss_max": 0.3715,
     "poc_qtd": 0,
     "fontes": [
       {
