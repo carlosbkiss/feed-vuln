@@ -1013,7 +1013,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0944,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1143,6 +1143,50 @@
       }
     ],
     "prioridade_max": "P1"
+  },
+  "CVE-2026-133146": {
+    "cve": "CVE-2026-133146",
+    "produto": "Ping Identity PingAM",
+    "titulo": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "cvss": 9.5,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-17",
+      "prazo": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-17T00:00:00Z",
+    "primeira_noticia": "2026-12-17T12:00:00Z",
+    "publicado_nvd": "2026-12-17T16:18:20Z",
+    "exibido_em": "2026-12-17T21:16:30Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146",
+        "publicado": "2026-12-17"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-17T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+        "publicado": "2026-12-17T16:18:20Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-133300": {
     "cve": "CVE-2026-133300",
@@ -1274,6 +1318,62 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-137380": {
+    "cve": "CVE-2026-137380",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T19:18:15Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-17T19:18:15Z",
+    "exibido_em": "2026-12-17T21:16:30Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137380",
+        "publicado": "2026-12-17T19:18:15Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-137661": {
+    "cve": "CVE-2026-137661",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T19:18:15Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-17T19:18:15Z",
+    "exibido_em": "2026-12-17T21:16:30Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137661",
+        "publicado": "2026-12-17T19:18:15Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-139934": {
     "cve": "CVE-2026-139934",
     "produto": "Microsoft Azure API Management (APIM)",
@@ -1337,6 +1437,39 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-141275": {
+    "cve": "CVE-2026-141275",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T16:17:29Z",
+    "primeira_noticia": "2026-12-08T16:17:29Z",
+    "publicado_nvd": "2026-12-08T16:17:57Z",
+    "exibido_em": "2026-12-17T21:16:30Z",
+    "aguardando_nota_desde": "2026-12-08T16:17:29Z",
+    "nota_chegou_em": "2026-12-17T21:16:30Z",
+    "epss_max": 0.0435,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
+        "publicado": "2026-12-08T16:17:29Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275",
+        "publicado": "2026-12-08T16:17:57Z"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-142119": {
     "cve": "CVE-2026-142119",
@@ -1406,7 +1539,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0479,
-    "poc_qtd": 5,
+    "poc_qtd": 7,
     "fontes": [
       {
         "nome": "NVD",
@@ -1460,7 +1593,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
     "epss_max": 0.9999,
-    "poc_qtd": 254,
+    "poc_qtd": 261,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -1731,7 +1864,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.3028,
-    "poc_qtd": 6,
+    "poc_qtd": 7,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1912,7 +2045,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.04,
-    "poc_qtd": 4,
+    "poc_qtd": 5,
     "fontes": [
       {
         "nome": "NVD",
@@ -2003,6 +2136,50 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-151754": {
+    "cve": "CVE-2026-151754",
+    "produto": "Barracuda Networks Email Security Gateway (ESG)",
+    "titulo": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-17",
+      "prazo": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-16T21:22:07Z",
+    "primeira_noticia": "2026-12-17T12:00:00Z",
+    "publicado_nvd": "2026-12-16T21:22:07Z",
+    "exibido_em": "2026-12-17T21:16:30Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0115,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+        "publicado": "2026-12-16T21:22:07Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754",
+        "publicado": "2026-12-17"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-17T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-152603": {
     "cve": "CVE-2026-152603",
     "produto": "",
@@ -2055,6 +2232,49 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
         "publicado": "2026-12-15T22:20:10Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-154269": {
+    "cve": "CVE-2026-154269",
+    "produto": "Drupal Core",
+    "titulo": "Drupal Core Missing Authorization Vulnerability",
+    "cvss": 5.3,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-17",
+      "prazo": "2026-12-20",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-17T00:00:00Z",
+    "primeira_noticia": "2026-12-17T12:00:00Z",
+    "publicado_nvd": "2026-12-17T21:18:06Z",
+    "exibido_em": "2026-12-17T21:16:30Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269",
+        "publicado": "2026-12-17"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-17T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+        "publicado": "2026-12-17T21:18:06Z"
       }
     ],
     "prioridade_max": "P2"
