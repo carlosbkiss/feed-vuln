@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T20:18:35Z",
+  "atualizado": "2026-12-17T01:47:21Z",
   "itens": [
     {
       "cve": "CVE-2026-131524",
@@ -11,6 +11,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         },
         {
           "id": "cisco",
@@ -59,7 +67,7 @@
         "KEV"
       ],
       "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": "2026-12-16T16:00:00Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
       "ultima_atividade": "2026-12-16T18:49:03Z",
       "exibido_em": "2026-12-16T20:18:35Z",
@@ -69,98 +77,6 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131524.json",
-        "checado": "2026-12-16T20:18:35Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-41225",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "F5 BIG-IP",
-      "titulo": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "resumo": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P0",
-      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
-      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
-      "epss": {
-        "score": 0.0037,
-        "percentil": 0.324,
-        "data": "2026-12-16"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-16T20:18:35Z"
-      }
-    },
-    {
-      "cve": "CVE-2024-37152",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Argo Project Argo CD Improper Authentication Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-37152",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "Argo Project Argo CD",
-      "titulo": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "resumo": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P0",
-      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
-      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
-      "epss": {
-        "score": 0.0235,
-        "percentil": 0.845,
-        "data": "2026-12-16"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
         "checado": "2026-12-16T20:18:35Z"
       }
     },
@@ -369,6 +285,14 @@
           "visto_em": "2026-12-16T20:18:35Z"
         },
         {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
           "id": "securityweek",
           "nome": "SecurityWeek",
           "titulo": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -399,7 +323,7 @@
         "KEV"
       ],
       "primeira_vez": "2026-12-09T22:17:45Z",
-      "primeira_noticia": "2026-12-16T14:22:28Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
       "ultima_atividade": "2026-12-16T14:22:28Z",
       "exibido_em": "2026-12-16T20:18:35Z",
@@ -1616,6 +1540,14 @@
           "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
           "publicado": "2026-12-16T11:18:31Z",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1642,7 +1574,7 @@
       "primeira_vez": "2026-11-10T01:17:16Z",
       "primeira_noticia": "2026-12-16T10:24:02Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "ultima_atividade": "2026-12-16T11:18:31Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1676,6 +1608,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-86934",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1700,9 +1640,9 @@
         "KEV"
       ],
       "primeira_vez": "2026-09-23T18:17:09Z",
-      "primeira_noticia": null,
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1744,6 +1684,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58072",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1770,7 +1718,7 @@
       "primeira_vez": "2026-08-04T17:16:56Z",
       "primeira_noticia": "2026-12-05T11:04:59Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1804,6 +1752,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58073",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1828,9 +1784,9 @@
         "KEV"
       ],
       "primeira_vez": "2026-08-04T17:16:56Z",
-      "primeira_noticia": null,
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1844,6 +1800,143 @@
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json",
         "checado": "2026-12-16T20:18:35Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-41225",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+          "publicado": "2026-05-13T16:16:44Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "F5 BIG-IP",
+      "titulo": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "resumo": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-05-13T16:16:44Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0037,
+        "percentil": 0.324,
+        "data": "2026-12-16"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T20:18:35Z"
+      },
+      "cvss": 9.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-05-13T16:16:44Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z"
+    },
+    {
+      "cve": "CVE-2025-46337",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2025-46337",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+          "publicado": "2025-05-01T18:15:57Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "ADOdb SQL Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-46337",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "ADOdb ADOdb",
+      "titulo": "ADOdb SQL Injection Vulnerability",
+      "resumo": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2025-05-01T18:15:57Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0077,
+        "percentil": 0.574,
+        "data": "2026-12-16"
+      },
+      "cvss": 10.0,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2025-05-01T18:15:57Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "escalado": true,
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-17T01:47:21Z"
       }
     },
     {
@@ -1864,6 +1957,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1888,9 +1989,9 @@
         "KEV"
       ],
       "primeira_vez": "2025-03-21T15:15:42Z",
-      "primeira_noticia": null,
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1905,6 +2006,142 @@
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29927.json",
         "checado": "2026-12-16T20:18:35Z"
       }
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2024-38474",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+          "publicado": "2024-07-01T19:15:04Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "Apache HTTP Server",
+      "titulo": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "resumo": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the…",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2024-07-01T19:15:04Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0246,
+        "percentil": 0.852,
+        "data": "2026-12-16"
+      },
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2024-07-01T19:15:04Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "escalado": true,
+      "poc": {
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-38474.json",
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2024-37152",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+          "publicado": "2024-06-06T16:15:13Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Argo Project Argo CD Improper Authentication Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-37152",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "Argo Project Argo CD",
+      "titulo": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "resumo": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2024-06-06T16:15:13Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0235,
+        "percentil": 0.845,
+        "data": "2026-12-16"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T20:18:35Z"
+      },
+      "cvss": 7.5,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2024-06-06T16:15:13Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z"
     },
     {
       "cve": "CVE-2024-3157",
@@ -1924,6 +2161,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1948,9 +2193,9 @@
         "KEV"
       ],
       "primeira_vez": "2024-04-10T19:15:49Z",
-      "primeira_noticia": null,
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1967,15 +2212,31 @@
       }
     },
     {
-      "cve": "CVE-2023-45648",
+      "cve": "CVE-2022-0342",
       "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2022-0342",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+          "publicado": "2022-03-28T13:15:07Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
         {
           "id": "kev",
           "nome": "CISA KEV",
-          "titulo": "Apache Tomcat Improper Input Validation Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-45648",
+          "titulo": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1984,32 +2245,39 @@
         "prazo": "2026-12-19",
         "ransomware": "Unknown"
       },
-      "produto": "Apache Tomcat",
-      "titulo": "Apache Tomcat Improper Input Validation Vulnerability",
-      "resumo": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple…",
+      "produto": "Zyxel Multiple Firewalls",
+      "titulo": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "resumo": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to…",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
         "zero-day",
+        "CVSS ≥ 9",
         "KEV"
       ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "primeira_vez": "2022-03-28T13:15:07Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P1",
-      "regra": "explorado em plataforma corporativa",
-      "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0588,
-        "percentil": 0.9354,
+        "score": 0.9487,
+        "percentil": 0.9986,
         "data": "2026-12-16"
       },
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2022-03-28T13:15:07Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "escalado": true,
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-16T20:18:35Z"
+        "checado": "2026-12-17T01:47:21Z"
       }
     },
     {
@@ -2226,6 +2494,174 @@
       }
     },
     {
+      "cve": "CVE-2026-145705",
+      "fontes": [
+        {
+          "id": "msrc",
+          "nome": "Microsoft Security Update Guide",
+          "titulo": "CVE-2026-145705 HTTP.sys Information Disclosure Vulnerability",
+          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+          "publicado": "2026-12-08T16:00:00Z",
+          "visto_em": "2026-12-08T22:25:57Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-145705",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+          "publicado": "2026-12-08T18:24:07Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "bleeping",
+          "nome": "BleepingComputer",
+          "titulo": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+          "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+          "publicado": "2026-12-09T15:52:58Z",
+          "visto_em": "2026-12-10T01:31:31Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+          "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+          "publicado": "2026-12-11T13:37:18Z",
+          "visto_em": "2026-12-12T04:13:54Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+          "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+          "publicado": "2026-12-14T10:03:00Z",
+          "visto_em": "2026-12-15T08:41:49Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Microsoft Windows Out-of-bounds Read Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-08T22:25:57Z",
+      "aguardando_nota_desde": "2026-12-08T16:00:00Z",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-08T16:00:00Z",
+      "primeira_noticia": "2026-12-08T16:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "Microsoft Windows",
+      "titulo": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "resumo": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "cvss": 7.5,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-08T18:24:07Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "nota_chegou_em": "2026-12-17T01:47:21Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "exibido_em": "2026-12-17T01:47:21Z",
+      "prioridade": "P1",
+      "regra": "explorado em plataforma corporativa",
+      "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
+      "epss": {
+        "score": 0.7691,
+        "percentil": 0.9956,
+        "data": "2026-12-16"
+      },
+      "poc": {
+        "qtd": 16,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json",
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
+      "cve": "CVE-2023-45648",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2023-45648",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+          "publicado": "2023-10-10T19:15:09Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Apache Tomcat Improper Input Validation Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-45648",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "Apache Tomcat",
+      "titulo": "Apache Tomcat Improper Input Validation Vulnerability",
+      "resumo": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple…",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2023-10-10T19:15:09Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P1",
+      "regra": "explorado em plataforma corporativa",
+      "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
+      "epss": {
+        "score": 0.0588,
+        "percentil": 0.9354,
+        "data": "2026-12-16"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-16T20:18:35Z"
+      },
+      "cvss": 5.3,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2023-10-10T19:15:09Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z"
+    },
+    {
       "cve": "CVE-2026-73689",
       "fontes": [
         {
@@ -2243,7 +2679,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-16T15:18:10Z",
       "resumo": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2254,334 +2690,11 @@
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P2",
       "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
-    },
-    {
-      "cve": "CVE-2025-54249",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-54249",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-30",
-        "ransomware": "Unknown"
-      },
-      "produto": "Adobe Experience Manager",
-      "titulo": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "resumo": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.0225,
-        "percentil": 0.8377,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2025-4576",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4576",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "Liferay Portal and DXP",
-      "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "resumo": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a…",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.0065,
-        "percentil": 0.5267,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2025-4123",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4123",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-30",
-        "ransomware": "Unknown"
-      },
-      "produto": "Grafana Grafana",
-      "titulo": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "resumo": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s…",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.974,
-        "percentil": 0.999,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2025-4388",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4388",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "Liferay Portal and DXP",
-      "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "resumo": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.0389,
-        "percentil": 0.9075,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2025-46337",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "ADOdb SQL Injection Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-46337",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "ADOdb ADOdb",
-      "titulo": "ADOdb SQL Injection Vulnerability",
-      "resumo": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.0077,
-        "percentil": 0.574,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2024-38474",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "Apache HTTP Server",
-      "titulo": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "resumo": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the…",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.0246,
-        "percentil": 0.852,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2024-25608",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Liferay Portal and DXP Open Redirect Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-25608",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-30",
-        "ransomware": "Unknown"
-      },
-      "produto": "Liferay Portal and DXP",
-      "titulo": "Liferay Portal and DXP Open Redirect Vulnerability",
-      "resumo": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.0097,
-        "percentil": 0.635,
-        "data": "2026-12-16"
-      }
-    },
-    {
-      "cve": "CVE-2022-0342",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342",
-          "publicado": "2026-12-16",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "kev": {
-        "adicionado": "2026-12-16",
-        "prazo": "2026-12-19",
-        "ransomware": "Unknown"
-      },
-      "produto": "Zyxel Multiple Firewalls",
-      "titulo": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "resumo": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to…",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-16T00:00:00Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "epss": {
-        "score": 0.9487,
-        "percentil": 0.9986,
-        "data": "2026-12-16"
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-17T01:47:21Z"
       }
     },
     {
@@ -2602,7 +2715,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:20:10Z",
       "resumo": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool callers to make authenticated requests by supplying an unvalidated attachment_id to confluence_download_attachment. Attackers can use ../ sequences to read…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2643,7 +2756,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:24Z",
       "resumo": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2766,7 +2879,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:19Z",
       "resumo": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2889,7 +3002,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:17Z",
       "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3012,7 +3125,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:14Z",
       "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3053,7 +3166,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:14Z",
       "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3135,7 +3248,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:13Z",
       "resumo": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
-      "nvd_checado_em": "2026-12-16T20:18:35Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3601,6 +3714,52 @@
       }
     },
     {
+      "cve": "CVE-2026-137330",
+      "fontes": [
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+          "publicado": "2026-12-03T09:33:45Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Critical vBulletin2Shell Flaw Lets Hackers Execute Server Commands Without Login",
+          "link": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/",
+          "publicado": "2026-12-04T11:30:05Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-17T01:47:21Z",
+      "zero_day": true,
+      "zero_day_motivo": "Cyber Security News: exploração ativa relatada",
+      "aguardando_nota_desde": "2026-12-03T09:33:45Z",
+      "elegivel_por": [
+        "zero-day"
+      ],
+      "primeira_vez": "2026-12-03T09:33:45Z",
+      "primeira_noticia": "2026-12-03T09:33:45Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+      "ultima_atividade": "2026-12-04T11:30:05Z",
+      "exibido_em": "2026-12-17T01:47:21Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0234,
+        "percentil": 0.8445,
+        "data": "2026-12-16"
+      },
+      "poc": {
+        "qtd": 4,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137330.json",
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
       "cve": "CVE-2026-87887",
       "fontes": [
         {
@@ -3834,6 +3993,341 @@
       }
     },
     {
+      "cve": "CVE-2025-54249",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2025-54249",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+          "publicado": "2025-09-09T17:15:58Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-54249",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-30",
+        "ransomware": "Unknown"
+      },
+      "produto": "Adobe Experience Manager",
+      "titulo": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "resumo": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2025-09-09T17:15:58Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0225,
+        "percentil": 0.8377,
+        "data": "2026-12-16"
+      },
+      "cvss": 6.5,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2025-09-09T17:15:58Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
+      "cve": "CVE-2025-4576",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2025-4576",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+          "publicado": "2025-08-08T16:15:27Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4576",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "Liferay Portal and DXP",
+      "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "resumo": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a…",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2025-08-08T16:15:27Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0065,
+        "percentil": 0.5267,
+        "data": "2026-12-16"
+      },
+      "cvss": 6.9,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2025-08-08T16:15:27Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
+      "cve": "CVE-2025-4123",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2025-4123",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+          "publicado": "2025-05-22T08:15:52Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4123",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-30",
+        "ransomware": "Unknown"
+      },
+      "produto": "Grafana Grafana",
+      "titulo": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "resumo": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s…",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2025-05-22T08:15:52Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.974,
+        "percentil": 0.999,
+        "data": "2026-12-16"
+      },
+      "cvss": 7.6,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2025-05-22T08:15:52Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "poc": {
+        "qtd": 6,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-4123.json",
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
+      "cve": "CVE-2025-4388",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2025-4388",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+          "publicado": "2025-05-06T18:15:39Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4388",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-19",
+        "ransomware": "Unknown"
+      },
+      "produto": "Liferay Portal and DXP",
+      "titulo": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "resumo": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2025-05-06T18:15:39Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0389,
+        "percentil": 0.9075,
+        "data": "2026-12-16"
+      },
+      "cvss": 6.9,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2025-05-06T18:15:39Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
+      "cve": "CVE-2024-25608",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2024-25608",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+          "publicado": "2024-02-20T10:15:08Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Liferay Portal and DXP Open Redirect Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-25608",
+          "publicado": "2026-12-16",
+          "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "kev": {
+        "adicionado": "2026-12-16",
+        "prazo": "2026-12-30",
+        "ransomware": "Unknown"
+      },
+      "produto": "Liferay Portal and DXP",
+      "titulo": "Liferay Portal and DXP Open Redirect Vulnerability",
+      "resumo": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2024-02-20T10:15:08Z",
+      "primeira_noticia": "2026-12-16T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "exibido_em": "2026-12-16T20:18:35Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0097,
+        "percentil": 0.635,
+        "data": "2026-12-16"
+      },
+      "cvss": 6.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2024-02-20T10:15:08Z",
+      "nvd_checado_em": "2026-12-17T01:47:21Z",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-17T01:47:21Z"
+      }
+    },
+    {
       "cve": "CVE-2022-32793",
       "fontes": [
         {
@@ -3851,6 +4345,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -3874,9 +4376,9 @@
         "KEV"
       ],
       "primeira_vez": "2022-08-24T20:15:08Z",
-      "primeira_noticia": null,
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
@@ -3910,6 +4412,14 @@
           "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771",
           "publicado": "2026-12-16",
           "visto_em": "2026-12-16T20:18:35Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-16T12:00:00Z",
+          "visto_em": "2026-12-17T01:47:21Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -3933,9 +4443,9 @@
         "KEV"
       ],
       "primeira_vez": "2022-05-26T20:15:09Z",
-      "primeira_noticia": null,
+      "primeira_noticia": "2026-12-16T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "ultima_atividade": "2026-12-16T00:00:00Z",
+      "ultima_atividade": "2026-12-16T12:00:00Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",

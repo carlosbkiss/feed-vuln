@@ -1,0 +1,46 @@
+{
+  "CVE-2024-38474": {
+    "cve": "CVE-2024-38474",
+    "produto": "Apache HTTP Server",
+    "titulo": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2024-07-01T19:15:04Z",
+    "primeira_noticia": "2026-12-16T12:00:00Z",
+    "publicado_nvd": "2024-07-01T19:15:04Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0246,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+        "publicado": "2024-07-01T19:15:04Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474",
+        "publicado": "2026-12-16"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-16T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  }
+}

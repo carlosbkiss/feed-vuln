@@ -974,7 +974,7 @@
       "ransomware": "Unknown"
     },
     "primeira_vez": "2026-12-16T00:00:00Z",
-    "primeira_noticia": "2026-12-16T16:00:00Z",
+    "primeira_noticia": "2026-12-16T12:00:00Z",
     "publicado_nvd": "2026-12-16T17:17:53Z",
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
@@ -986,6 +986,11 @@
         "nome": "CISA KEV",
         "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524",
         "publicado": "2026-12-16"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-16T12:00:00Z"
       },
       {
         "nome": "Cisco PSIRT",
@@ -1202,28 +1207,22 @@
     "cve": "CVE-2026-137330",
     "produto": "",
     "titulo": "",
-    "cvss": 9.8,
-    "prioridade": "P0",
+    "cvss": null,
+    "prioridade": "P2",
     "elegivel_por": [
-      "zero-day",
-      "CVSS ≥ 9"
+      "zero-day"
     ],
     "zero_day": true,
     "kev": null,
-    "primeira_vez": "2026-12-02T17:17:25Z",
+    "primeira_vez": "2026-12-03T09:33:45Z",
     "primeira_noticia": "2026-12-03T09:33:45Z",
-    "publicado_nvd": "2026-12-02T17:17:25Z",
-    "exibido_em": "2026-12-03T13:29:49Z",
-    "aguardando_nota_desde": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-17T01:47:21Z",
+    "aguardando_nota_desde": "2026-12-03T09:33:45Z",
     "nota_chegou_em": null,
     "epss_max": 0.0234,
     "poc_qtd": 4,
     "fontes": [
-      {
-        "nome": "NVD",
-        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-        "publicado": "2026-12-02T17:17:25Z"
-      },
       {
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
@@ -1363,7 +1362,7 @@
       "ransomware": "Unknown"
     },
     "primeira_vez": "2026-12-09T22:17:45Z",
-    "primeira_noticia": "2026-12-16T14:22:28Z",
+    "primeira_noticia": "2026-12-16T12:00:00Z",
     "publicado_nvd": "2026-12-09T22:17:45Z",
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
@@ -1380,6 +1379,11 @@
         "nome": "CISA KEV",
         "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142383",
         "publicado": "2026-12-16"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-16T12:00:00Z"
       },
       {
         "nome": "SecurityWeek",
@@ -1724,6 +1728,69 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-145705": {
+    "cve": "CVE-2026-145705",
+    "produto": "Microsoft Windows",
+    "titulo": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "cvss": 7.5,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-08T16:00:00Z",
+    "primeira_noticia": "2026-12-08T16:00:00Z",
+    "publicado_nvd": "2026-12-08T18:24:07Z",
+    "exibido_em": "2026-12-17T01:47:21Z",
+    "aguardando_nota_desde": "2026-12-08T16:00:00Z",
+    "nota_chegou_em": "2026-12-17T01:47:21Z",
+    "epss_max": 0.7691,
+    "poc_qtd": 16,
+    "fontes": [
+      {
+        "nome": "Microsoft Security Update Guide",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+        "publicado": "2026-12-08T16:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+        "publicado": "2026-12-08T18:24:07Z"
+      },
+      {
+        "nome": "BleepingComputer",
+        "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+        "publicado": "2026-12-09T15:52:58Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "publicado": "2026-12-11T13:37:18Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+        "publicado": "2026-12-14T10:03:00Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705",
+        "publicado": "2026-12-16"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-16T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-145717": {
     "cve": "CVE-2026-145717",
     "produto": "F5 BIG-IP APM",
@@ -1995,7 +2062,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": null,
-    "poc_qtd": null,
+    "poc_qtd": 0,
     "fontes": [
       {
         "nome": "NVD",

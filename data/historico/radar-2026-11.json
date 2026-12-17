@@ -1037,6 +1037,11 @@
         "nome": "SecurityWeek",
         "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
         "publicado": "2026-12-16T11:18:31Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-16T12:00:00Z"
       }
     ],
     "prioridade_max": "P0"

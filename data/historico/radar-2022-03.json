@@ -1,0 +1,46 @@
+{
+  "CVE-2022-0342": {
+    "cve": "CVE-2022-0342",
+    "produto": "Zyxel Multiple Firewalls",
+    "titulo": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-16",
+      "prazo": "2026-12-19",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2022-03-28T13:15:07Z",
+    "primeira_noticia": "2026-12-16T12:00:00Z",
+    "publicado_nvd": "2022-03-28T13:15:07Z",
+    "exibido_em": "2026-12-16T20:18:35Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.9487,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+        "publicado": "2022-03-28T13:15:07Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342",
+        "publicado": "2026-12-16"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-16T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  }
+}
