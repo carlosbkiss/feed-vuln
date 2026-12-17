@@ -21,7 +21,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.974,
+    "epss_max": 0.9881,
     "poc_qtd": 6,
     "fontes": [
       {
@@ -112,7 +112,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0389,
+    "epss_max": 0.1656,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -156,7 +156,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0077,
+    "epss_max": 0.0137,
     "poc_qtd": 0,
     "fontes": [
       {

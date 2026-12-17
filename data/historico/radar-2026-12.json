@@ -409,7 +409,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.9576,
+    "epss_max": 0.9857,
     "poc_qtd": 20,
     "fontes": [
       {
@@ -591,6 +591,39 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-126124": {
+    "cve": "CVE-2026-126124",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T16:17:29Z",
+    "primeira_noticia": "2026-12-08T16:17:29Z",
+    "publicado_nvd": "2026-12-08T16:17:56Z",
+    "exibido_em": "2026-12-17T17:14:00Z",
+    "aguardando_nota_desde": "2026-12-08T16:17:29Z",
+    "nota_chegou_em": "2026-12-17T17:14:00Z",
+    "epss_max": 0.0386,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
+        "publicado": "2026-12-08T16:17:29Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
+        "publicado": "2026-12-08T16:17:56Z"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-127430": {
     "cve": "CVE-2026-127430",
@@ -945,8 +978,8 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0092,
-    "poc_qtd": 0,
+    "epss_max": 0.015,
+    "poc_qtd": 10,
     "fontes": [
       {
         "nome": "NVD",
@@ -979,7 +1012,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0944,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -1006,6 +1039,11 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
         "publicado": "2026-12-16T18:49:03Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+        "publicado": "2026-12-17T10:37:49Z"
       }
     ],
     "prioridade_max": "P0"
@@ -1032,7 +1070,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0997,
+    "epss_max": 0.1018,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1323,7 +1361,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.2646,
+    "epss_max": 0.2841,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -1367,7 +1405,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0247,
+    "epss_max": 0.0479,
     "poc_qtd": 5,
     "fontes": [
       {
@@ -1389,6 +1427,11 @@
         "nome": "SecurityWeek",
         "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
         "publicado": "2026-12-16T14:22:28Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "publicado": "2026-12-17T05:16:22Z"
       }
     ],
     "prioridade_max": "P0"
@@ -1787,6 +1830,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-16T12:00:00Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+        "publicado": "2026-12-17T11:53:15Z"
       }
     ],
     "prioridade_max": "P1"
@@ -2011,6 +2059,62 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-154729": {
+    "cve": "CVE-2026-154729",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T15:25:48Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-17T15:25:48Z",
+    "exibido_em": "2026-12-17T17:14:00Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0095,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154729",
+        "publicado": "2026-12-17T15:25:48Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-154890": {
+    "cve": "CVE-2026-154890",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.9,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T15:26:11Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-17T15:26:11Z",
+    "exibido_em": "2026-12-17T17:14:00Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0058,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154890",
+        "publicado": "2026-12-17T15:26:11Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-41225": {
     "cve": "CVE-2026-41225",
     "produto": "F5 BIG-IP",
@@ -2061,7 +2165,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0087,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2187,7 +2291,7 @@
     "exibido_em": "2026-12-04T08:44:12Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0483,
+    "epss_max": 0.0485,
     "poc_qtd": 0,
     "fontes": [
       {
