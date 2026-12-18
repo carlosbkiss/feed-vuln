@@ -409,7 +409,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.9857,
+    "epss_max": 0.9918,
     "poc_qtd": 20,
     "fontes": [
       {
@@ -492,6 +492,105 @@
       }
     ],
     "prioridade_max": "P1"
+  },
+  "CVE-2026-120161": {
+    "cve": "CVE-2026-120161",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T02:18:36Z",
+    "primeira_noticia": "2026-12-08T14:19:01Z",
+    "publicado_nvd": "2026-12-08T02:18:36Z",
+    "exibido_em": "2026-12-18T16:47:37Z",
+    "aguardando_nota_desde": "2026-12-08T14:19:01Z",
+    "nota_chegou_em": "2026-12-18T16:47:37Z",
+    "epss_max": 0.0073,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
+        "publicado": "2026-12-08T02:18:36Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/sap-released-security-updates/",
+        "publicado": "2026-12-08T14:19:01Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-120164": {
+    "cve": "CVE-2026-120164",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T07:17:38Z",
+    "primeira_noticia": "2026-12-08T14:19:01Z",
+    "publicado_nvd": "2026-12-08T07:17:38Z",
+    "exibido_em": "2026-12-18T16:47:37Z",
+    "aguardando_nota_desde": "2026-12-08T14:19:01Z",
+    "nota_chegou_em": "2026-12-18T16:47:37Z",
+    "epss_max": 0.0124,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
+        "publicado": "2026-12-08T07:17:38Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/sap-released-security-updates/",
+        "publicado": "2026-12-08T14:19:01Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-120166": {
+    "cve": "CVE-2026-120166",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.6,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T02:18:37Z",
+    "primeira_noticia": "2026-12-08T14:19:01Z",
+    "publicado_nvd": "2026-12-08T02:18:37Z",
+    "exibido_em": "2026-12-18T16:47:37Z",
+    "aguardando_nota_desde": "2026-12-08T14:19:01Z",
+    "nota_chegou_em": "2026-12-18T16:47:37Z",
+    "epss_max": 0.0095,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
+        "publicado": "2026-12-08T02:18:37Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/sap-released-security-updates/",
+        "publicado": "2026-12-08T14:19:01Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-120171": {
     "cve": "CVE-2026-120171",
@@ -978,7 +1077,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.015,
+    "epss_max": 0.0648,
     "poc_qtd": 10,
     "fontes": [
       {
@@ -1012,7 +1111,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0944,
+    "epss_max": 0.0985,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1167,7 +1266,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0085,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1184,6 +1283,11 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
         "publicado": "2026-12-17T16:18:20Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "publicado": "2026-12-18T08:56:08Z"
       }
     ],
     "prioridade_max": "P0"
@@ -1335,7 +1439,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0061,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1363,7 +1467,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0066,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1373,6 +1477,40 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-138442": {
+    "cve": "CVE-2026-138442",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.3,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9"
+    ],
+    "zero_day": true,
+    "kev": null,
+    "primeira_vez": "2026-12-17T20:18:10Z",
+    "primeira_noticia": "2026-12-18T05:21:43Z",
+    "publicado_nvd": "2026-12-17T20:18:10Z",
+    "exibido_em": "2026-12-18T16:47:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0062,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "publicado": "2026-12-17T20:18:10Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "publicado": "2026-12-18T05:21:43Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-139934": {
     "cve": "CVE-2026-139934",
@@ -1538,7 +1676,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0479,
+    "epss_max": 0.5813,
     "poc_qtd": 7,
     "fontes": [
       {
@@ -1926,8 +2064,8 @@
     "exibido_em": "2026-12-17T01:47:21Z",
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-17T01:47:21Z",
-    "epss_max": 0.7691,
-    "poc_qtd": 16,
+    "epss_max": 0.7904,
+    "poc_qtd": 17,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -2159,7 +2297,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0115,
+    "epss_max": 0.023,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2176,6 +2314,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-17T12:00:00Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+        "publicado": "2026-12-18T09:12:30Z"
       }
     ],
     "prioridade_max": "P0"
@@ -2258,7 +2401,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.006,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -2275,6 +2418,39 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
         "publicado": "2026-12-17T21:18:06Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+        "publicado": "2026-12-18T11:04:15Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-154329": {
+    "cve": "CVE-2026-154329",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.9,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-16T21:22:25Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-16T21:22:25Z",
+    "exibido_em": "2026-12-18T16:47:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0077,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
+        "publicado": "2026-12-16T21:22:25Z"
       }
     ],
     "prioridade_max": "P2"
