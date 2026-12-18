@@ -1078,7 +1078,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0648,
-    "poc_qtd": 10,
+    "poc_qtd": 13,
     "fontes": [
       {
         "nome": "NVD",
@@ -1247,7 +1247,7 @@
     "cve": "CVE-2026-133146",
     "produto": "Ping Identity PingAM",
     "titulo": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-    "cvss": 9.5,
+    "cvss": 9.8,
     "prioridade": "P0",
     "elegivel_por": [
       "zero-day",
@@ -1288,6 +1288,11 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
         "publicado": "2026-12-18T08:56:08Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+        "publicado": "2026-12-18T09:36:40Z"
       }
     ],
     "prioridade_max": "P0"
@@ -1508,6 +1513,11 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
         "publicado": "2026-12-18T05:21:43Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
+        "publicado": "2026-12-18T09:28:13Z"
       }
     ],
     "prioridade_max": "P0"
@@ -2159,6 +2169,228 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-146857": {
+    "cve": "CVE-2026-146857",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab SQL Injection Vulnerability",
+    "cvss": 7.2,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T16:18:00Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+        "publicado": "2026-12-18T16:18:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-146859": {
+    "cve": "CVE-2026-146859",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+    "cvss": 7.2,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T16:18:00Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+        "publicado": "2026-12-18T16:18:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-146868": {
+    "cve": "CVE-2026-146868",
+    "produto": "Mitel MiCollab and MiVoice",
+    "titulo": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "cvss": 9.9,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T15:18:20Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+        "publicado": "2026-12-18T15:18:20Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-146879": {
+    "cve": "CVE-2026-146879",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "cvss": 6.5,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T16:18:00Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+        "publicado": "2026-12-18T16:18:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-146888": {
+    "cve": "CVE-2026-146888",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+    "cvss": 9.0,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T16:18:01Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+        "publicado": "2026-12-18T16:18:01Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "publicado": "2026-12-18T17:44:35Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-147577": {
     "cve": "CVE-2026-147577",
     "produto": "Fortinet FortiAnalyzer and FortiManager",
@@ -2319,9 +2551,100 @@
         "nome": "SecurityWeek",
         "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
         "publicado": "2026-12-18T09:12:30Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+        "publicado": "2026-12-18T09:36:40Z"
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-152070": {
+    "cve": "CVE-2026-152070",
+    "produto": "Acronis Acronis Backup",
+    "titulo": "Acronis Backup Improper Authorization Vulnerability",
+    "cvss": 8.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-17T15:24:42Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-17T15:24:42Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0014,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+        "publicado": "2026-12-17T15:24:42Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-152079": {
+    "cve": "CVE-2026-152079",
+    "produto": "Acronis Acronis Backup",
+    "titulo": "Acronis Backup OS Command Injection Vulnerability",
+    "cvss": 8.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-17T15:24:44Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-17T15:24:44Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0082,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+        "publicado": "2026-12-17T15:24:44Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-152603": {
     "cve": "CVE-2026-152603",
@@ -2420,6 +2743,11 @@
         "publicado": "2026-12-17T21:18:06Z"
       },
       {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+        "publicado": "2026-12-18T09:36:40Z"
+      },
+      {
         "nome": "SecurityWeek",
         "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
         "publicado": "2026-12-18T11:04:15Z"
@@ -2507,6 +2835,135 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154890",
         "publicado": "2026-12-17T15:26:11Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-155111": {
+    "cve": "CVE-2026-155111",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "cvss": 8.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T16:18:15Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+        "publicado": "2026-12-18T16:18:15Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-155112": {
+    "cve": "CVE-2026-155112",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+    "cvss": 8.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T16:18:15Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+        "publicado": "2026-12-18T16:18:15Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-155117": {
+    "cve": "CVE-2026-155117",
+    "produto": "Mitel MiCollab",
+    "titulo": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "cvss": 7.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-18",
+      "prazo": "2026-12-21",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T00:00:00Z",
+    "primeira_noticia": "2026-12-18T12:00:00Z",
+    "publicado_nvd": "2026-12-18T15:18:32Z",
+    "exibido_em": "2026-12-18T21:09:37Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117",
+        "publicado": "2026-12-18"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+        "publicado": "2026-12-18T15:18:32Z"
       }
     ],
     "prioridade_max": "P2"

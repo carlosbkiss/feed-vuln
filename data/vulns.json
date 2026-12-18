@@ -1,6 +1,140 @@
 {
-  "atualizado": "2026-12-18T16:47:37Z",
+  "atualizado": "2026-12-18T21:09:37Z",
   "itens": [
+    {
+      "cve": "CVE-2026-146888",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-146888",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+          "publicado": "2026-12-18T16:18:01Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "publicado": "2026-12-18T17:44:35Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resumo": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "cvss": 9.0,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T16:18:01Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "ultima_atividade": "2026-12-18T17:44:35Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-146868",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+          "publicado": "2026-12-18T15:18:20Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab and MiVoice",
+      "titulo": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "resumo": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially…",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T15:18:20Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "ultima_atividade": "2026-12-18T15:18:20Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
     {
       "cve": "CVE-2026-138442",
       "fontes": [
@@ -19,6 +153,14 @@
           "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
           "publicado": "2026-12-18T05:21:43Z",
           "visto_em": "2026-12-18T16:47:37Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+          "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
+          "publicado": "2026-12-18T09:28:13Z",
+          "visto_em": "2026-12-18T21:09:37Z"
         }
       ],
       "detectado": "2026-12-18T16:47:37Z",
@@ -37,7 +179,7 @@
       "primeira_vez": "2026-12-17T20:18:10Z",
       "primeira_noticia": "2026-12-18T05:21:43Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "ultima_atividade": "2026-12-18T05:21:43Z",
+      "ultima_atividade": "2026-12-18T09:28:13Z",
       "exibido_em": "2026-12-18T16:47:37Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -87,6 +229,14 @@
           "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
           "publicado": "2026-12-18T08:56:08Z",
           "visto_em": "2026-12-18T16:47:37Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+          "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+          "publicado": "2026-12-18T09:36:40Z",
+          "visto_em": "2026-12-18T21:09:37Z"
         }
       ],
       "detectado": "2026-12-17T21:16:30Z",
@@ -98,11 +248,11 @@
       "produto": "Ping Identity PingAM",
       "titulo": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "resumo": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened…",
-      "cvss": 9.5,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-17T16:18:20Z",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -113,7 +263,7 @@
       "primeira_vez": "2026-12-17T00:00:00Z",
       "primeira_noticia": "2026-12-17T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "ultima_atividade": "2026-12-18T08:56:08Z",
+      "ultima_atividade": "2026-12-18T09:36:40Z",
       "exibido_em": "2026-12-17T21:16:30Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -163,6 +313,14 @@
           "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
           "publicado": "2026-12-18T09:12:30Z",
           "visto_em": "2026-12-18T16:47:37Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+          "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+          "publicado": "2026-12-18T09:36:40Z",
+          "visto_em": "2026-12-18T21:09:37Z"
         }
       ],
       "detectado": "2026-12-17T21:16:30Z",
@@ -178,7 +336,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-16T21:22:07Z",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -189,7 +347,7 @@
       "primeira_vez": "2026-12-16T21:22:07Z",
       "primeira_noticia": "2026-12-17T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "ultima_atividade": "2026-12-18T09:12:30Z",
+      "ultima_atividade": "2026-12-18T09:36:40Z",
       "exibido_em": "2026-12-17T21:16:30Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -1103,7 +1261,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142119.json",
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       }
     },
     {
@@ -1728,7 +1886,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       }
     },
     {
@@ -2668,7 +2826,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       }
     },
     {
@@ -3005,6 +3163,378 @@
       "nvd_checado_em": "2026-12-17T01:47:21Z"
     },
     {
+      "cve": "CVE-2026-146857",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab SQL Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-146857",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+          "publicado": "2026-12-18T16:18:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab SQL Injection Vulnerability",
+      "resumo": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input…",
+      "cvss": 7.2,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T16:18:00Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "ultima_atividade": "2026-12-18T16:18:00Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-146859",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+          "publicado": "2026-12-18T16:18:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resumo": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the…",
+      "cvss": 7.2,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T16:18:00Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "ultima_atividade": "2026-12-18T16:18:00Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-146879",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+          "publicado": "2026-12-18T16:18:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "resumo": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded…",
+      "cvss": 6.5,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T16:18:00Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "ultima_atividade": "2026-12-18T16:18:00Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-155111",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+          "publicado": "2026-12-18T16:18:15Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "resumo": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure…",
+      "cvss": 8.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T16:18:15Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "ultima_atividade": "2026-12-18T16:18:15Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-155112",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+          "publicado": "2026-12-18T16:18:15Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab OS Command Injection Vulnerability",
+      "resumo": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter…",
+      "cvss": 8.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T16:18:15Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "ultima_atividade": "2026-12-18T16:18:15Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Mitel MiCollab Untrusted Search Path Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-155117",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+          "publicado": "2026-12-18T15:18:32Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2026-12-21",
+        "ransomware": "Unknown"
+      },
+      "produto": "Mitel MiCollab",
+      "titulo": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "resumo": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally…",
+      "cvss": 7.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-18T15:18:32Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-18T00:00:00Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "ultima_atividade": "2026-12-18T15:18:32Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
       "cve": "CVE-2026-137380",
       "fontes": [
         {
@@ -3022,7 +3552,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-17T19:18:15Z",
       "resumo": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3124,7 +3654,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       }
     },
     {
@@ -3165,7 +3695,141 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-152079",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+          "publicado": "2026-12-17T15:24:44Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Acronis Backup OS Command Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2027-01-01",
+        "ransomware": "Unknown"
+      },
+      "produto": "Acronis Acronis Backup",
+      "titulo": "Acronis Backup OS Command Injection Vulnerability",
+      "resumo": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "cvss": 8.8,
+      "cvss_versao": "3.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-17T15:24:44Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-17T15:24:44Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "ultima_atividade": "2026-12-18T12:00:00Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0082,
+        "percentil": 0.5901,
+        "data": "2026-12-18"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-152070",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+          "publicado": "2026-12-17T15:24:42Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Acronis Backup Improper Authorization Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+          "publicado": "2026-12-18",
+          "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-18T12:00:00Z",
+          "visto_em": "2026-12-18T21:09:37Z"
+        }
+      ],
+      "detectado": "2026-12-18T21:09:37Z",
+      "kev": {
+        "adicionado": "2026-12-18",
+        "prazo": "2027-01-01",
+        "ransomware": "Unknown"
+      },
+      "produto": "Acronis Acronis Backup",
+      "titulo": "Acronis Backup Improper Authorization Vulnerability",
+      "resumo": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "cvss": 8.8,
+      "cvss_versao": "3.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-17T15:24:42Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-17T15:24:42Z",
+      "primeira_noticia": "2026-12-18T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "ultima_atividade": "2026-12-18T12:00:00Z",
+      "exibido_em": "2026-12-18T21:09:37Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0014,
+        "percentil": 0.0342,
+        "data": "2026-12-18"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T21:09:37Z"
       }
     },
     {
@@ -3194,6 +3858,14 @@
           "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
           "publicado": "2026-12-17T21:18:06Z",
           "visto_em": "2026-12-17T21:16:30Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+          "link": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+          "publicado": "2026-12-18T09:36:40Z",
+          "visto_em": "2026-12-18T21:09:37Z"
         },
         {
           "id": "securityweek",
@@ -3261,7 +3933,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-16T21:22:25Z",
       "resumo": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3358,7 +4030,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0055,
@@ -3384,7 +4056,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:24Z",
       "resumo": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3399,7 +4071,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0079,
@@ -3438,9 +4110,9 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "poc": {
-        "qtd": 10,
+        "qtd": 13,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127507.json",
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0648,
@@ -3481,7 +4153,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0081,
@@ -3507,7 +4179,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:19Z",
       "resumo": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3522,7 +4194,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0064,
@@ -3563,7 +4235,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0074,
@@ -3604,7 +4276,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0074,
@@ -3630,7 +4302,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:17Z",
       "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3645,7 +4317,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0078,
@@ -3686,7 +4358,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0081,
@@ -3727,7 +4399,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0074,
@@ -3753,7 +4425,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:14Z",
       "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3768,7 +4440,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0044,
@@ -3794,7 +4466,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:14Z",
       "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3809,7 +4481,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0028,
@@ -3850,7 +4522,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0081,
@@ -3876,7 +4548,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:13Z",
       "resumo": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
+      "nvd_checado_em": "2026-12-18T21:09:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3891,7 +4563,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0051,
@@ -3932,7 +4604,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-17T17:14:00Z"
+        "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
         "score": 0.0184,
@@ -4361,47 +5033,6 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T16:47:37Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-145025",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-145025",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025",
-          "publicado": "2026-12-04T17:19:26Z",
-          "visto_em": "2026-12-04T19:44:04Z"
-        }
-      ],
-      "detectado": "2026-12-04T19:44:04Z",
-      "cvss": 9.6,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-04T17:19:26Z",
-      "resumo": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker…",
-      "nvd_checado_em": "2026-12-04T19:44:04Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-04T17:19:26Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025",
-      "ultima_atividade": "2026-12-04T17:19:26Z",
-      "exibido_em": "2026-12-04T19:44:04Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-17T21:16:30Z"
-      },
-      "epss": {
-        "score": 0.0078,
-        "percentil": 0.5773,
-        "data": "2026-12-18"
       }
     },
     {
