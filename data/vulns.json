@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T21:16:30Z",
+  "atualizado": "2026-12-18T00:46:36Z",
   "itens": [
     {
       "cve": "CVE-2026-133146",
@@ -105,7 +105,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-16T21:22:07Z",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -1700,6 +1700,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-16T12:00:00Z",
           "visto_em": "2026-12-17T01:47:21Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
+          "link": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+          "publicado": "2026-12-17T15:51:06Z",
+          "visto_em": "2026-12-18T00:46:36Z"
         }
       ],
       "detectado": "2026-12-16T20:18:35Z",
@@ -1726,7 +1734,7 @@
       "primeira_vez": "2026-11-10T01:17:16Z",
       "primeira_noticia": "2026-12-16T10:24:02Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "ultima_atividade": "2026-12-16T12:00:00Z",
+      "ultima_atividade": "2026-12-17T15:51:06Z",
       "exibido_em": "2026-12-16T20:18:35Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -2941,7 +2949,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-17T19:18:15Z",
       "resumo": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2952,7 +2960,12 @@
       "exibido_em": "2026-12-17T21:16:30Z",
       "prioridade": "P2",
       "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T00:46:36Z"
+      }
     },
     {
       "cve": "CVE-2026-137661",
@@ -2983,7 +2996,12 @@
       "exibido_em": "2026-12-17T21:16:30Z",
       "prioridade": "P2",
       "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-18T00:46:36Z"
+      }
     },
     {
       "cve": "CVE-2026-154890",
@@ -3122,7 +3140,12 @@
       "exibido_em": "2026-12-17T21:16:30Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir."
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "poc": {
+        "qtd": 2,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json",
+        "checado": "2026-12-18T00:46:36Z"
+      }
     },
     {
       "cve": "CVE-2026-73689",
@@ -3142,7 +3165,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-16T15:18:10Z",
       "resumo": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3224,7 +3247,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:24Z",
       "resumo": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3347,7 +3370,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:19Z",
       "resumo": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3470,7 +3493,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:17Z",
       "resumo": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3593,7 +3616,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:14Z",
       "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3634,7 +3657,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:14Z",
       "resumo": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3716,7 +3739,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-15T22:19:13Z",
       "resumo": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with…",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
+      "nvd_checado_em": "2026-12-18T00:46:36Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -4088,81 +4111,6 @@
       "epss": {
         "score": 0.0078,
         "percentil": 0.5768,
-        "data": "2026-12-17"
-      }
-    },
-    {
-      "cve": "CVE-2026-87887",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
-          "publicado": "2026-12-03",
-          "visto_em": "2026-12-04T08:44:12Z"
-        },
-        {
-          "id": "cisa-adv",
-          "nome": "CISA Advisories",
-          "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-          "publicado": "2026-12-03T12:00:00Z",
-          "visto_em": "2026-12-04T08:44:12Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-87887",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-          "publicado": "2026-12-03T15:17:16Z",
-          "visto_em": "2026-12-04T08:44:12Z"
-        },
-        {
-          "id": "thn",
-          "nome": "The Hacker News",
-          "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-          "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-          "publicado": "2026-12-04T04:19:14Z",
-          "visto_em": "2026-12-04T08:44:12Z"
-        }
-      ],
-      "detectado": "2026-12-04T08:44:12Z",
-      "kev": {
-        "adicionado": "2026-12-03",
-        "prazo": "2026-12-17",
-        "ransomware": "Unknown"
-      },
-      "produto": "Acronis Acronis Backup",
-      "titulo": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "resumo": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "cvss": 7.5,
-      "cvss_versao": "3.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-03T15:17:16Z",
-      "nvd_checado_em": "2026-12-04T08:44:12Z",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-03T00:00:00Z",
-      "primeira_noticia": "2026-12-03T12:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-      "ultima_atividade": "2026-12-04T04:19:14Z",
-      "exibido_em": "2026-12-04T08:44:12Z",
-      "prioridade": "P2",
-      "regra": "explorado fora das listas",
-      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-17T21:16:30Z"
-      },
-      "epss": {
-        "score": 0.0485,
-        "percentil": 0.9243,
         "data": "2026-12-17"
       }
     },
@@ -4790,7 +4738,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-16T20:18:35Z"
+        "checado": "2026-12-18T00:46:36Z"
       }
     }
   ],
