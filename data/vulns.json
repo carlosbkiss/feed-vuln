@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T15:54:58Z",
+  "atualizado": "2026-12-19T23:53:37Z",
   "itens": [
     {
       "cve": "CVE-2026-146888",
@@ -69,7 +69,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0307,
@@ -137,7 +137,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0209,
@@ -202,7 +202,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -262,7 +262,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-17T16:18:20Z",
-      "nvd_checado_em": "2026-12-19T15:54:58Z",
+      "nvd_checado_em": "2026-12-19T23:53:37Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -1271,7 +1271,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142119.json",
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -1650,7 +1650,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -2091,7 +2091,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -2228,7 +2228,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-38474.json",
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -2432,7 +2432,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -2590,7 +2590,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -2854,9 +2854,9 @@
         "data": "2026-12-19"
       },
       "poc": {
-        "qtd": 17,
+        "qtd": 18,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json",
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -2944,7 +2944,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-18T21:18:27Z",
       "resumo": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile…",
-      "nvd_checado_em": "2026-12-19T15:54:58Z",
+      "nvd_checado_em": "2026-12-19T23:53:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2985,7 +2985,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-18T21:18:27Z",
       "resumo": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON…",
-      "nvd_checado_em": "2026-12-19T15:54:58Z",
+      "nvd_checado_em": "2026-12-19T23:53:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3067,7 +3067,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0165,
@@ -3134,7 +3134,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.034,
@@ -3201,7 +3201,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0157,
@@ -3268,7 +3268,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0164,
@@ -3335,7 +3335,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0321,
@@ -3402,7 +3402,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.006,
@@ -3428,7 +3428,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-17T19:18:15Z",
       "resumo": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
-      "nvd_checado_em": "2026-12-19T15:54:58Z",
+      "nvd_checado_em": "2026-12-19T23:53:37Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3530,7 +3530,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -3571,7 +3571,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -3638,7 +3638,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -3705,7 +3705,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -3829,7 +3829,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -3865,7 +3865,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0087,
@@ -3906,7 +3906,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0055,
@@ -3947,7 +3947,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0079,
@@ -3988,7 +3988,7 @@
       "poc": {
         "qtd": 13,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127507.json",
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0731,
@@ -4029,7 +4029,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4070,7 +4070,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0064,
@@ -4111,7 +4111,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4152,7 +4152,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4193,7 +4193,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0078,
@@ -4234,7 +4234,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4275,7 +4275,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4316,7 +4316,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0044,
@@ -4357,7 +4357,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0028,
@@ -4398,7 +4398,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4439,7 +4439,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0051,
@@ -4480,7 +4480,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T21:09:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       },
       "epss": {
         "score": 0.0184,
@@ -4661,6 +4661,60 @@
       }
     },
     {
+      "cve": "CVE-2026-135353",
+      "fontes": [
+        {
+          "id": "msrc",
+          "nome": "Microsoft Security Update Guide",
+          "titulo": "CVE-2026-135353 Windows OLE Remote Code Execution Vulnerability",
+          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353",
+          "publicado": "2026-12-08T16:00:00Z",
+          "visto_em": "2026-12-08T22:25:57Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-135353",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
+          "publicado": "2026-12-08T18:22:35Z",
+          "visto_em": "2026-12-19T23:53:37Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+          "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
+          "publicado": "2026-12-09T05:15:30Z",
+          "visto_em": "2026-12-09T07:41:58Z"
+        }
+      ],
+      "detectado": "2026-12-08T22:25:57Z",
+      "aguardando_nota_desde": "2026-12-08T16:00:00Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-08T16:00:00Z",
+      "primeira_noticia": "2026-12-08T16:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
+      "ultima_atividade": "2026-12-09T05:15:30Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-08T18:22:35Z",
+      "resumo": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+      "nvd_checado_em": "2026-12-19T23:53:37Z",
+      "nota_chegou_em": "2026-12-19T23:53:37Z",
+      "exibido_em": "2026-12-19T23:53:37Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "epss": {
+        "score": 0.0559,
+        "percentil": 0.9327,
+        "data": "2026-12-19"
+      }
+    },
+    {
       "cve": "CVE-2026-120164",
       "fontes": [
         {
@@ -4708,7 +4762,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -4857,7 +4911,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {
@@ -4908,7 +4962,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-19T23:53:37Z"
       }
     },
     {

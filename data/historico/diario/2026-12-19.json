@@ -1,30 +1,30 @@
 {
   "dia": "2026-12-19",
-  "foto_em": "2026-12-19T15:54:58Z",
+  "foto_em": "2026-12-19T23:53:37Z",
   "metricas": {
     "janela_dias": 7,
-    "elegiveis": 86,
+    "elegiveis": 87,
     "explorados": 50,
     "p0": 29,
     "p1": 7,
-    "p2": 50,
+    "p2": 51,
     "com_poc": 24,
     "epss_alto": 21,
     "novos_7d": 65,
     "radar_dias": 14,
-    "fora_do_escopo": 25,
+    "fora_do_escopo": 22,
     "artigos": 827,
     "artigos_com_cve": 583,
     "keyword_rn004": 97,
     "keyword_rn004_util": 15,
     "keyword_precisao": 0.155,
     "antecipacao_nvd_mediana_h": -12.0,
-    "antes_da_nvd_pct": 0.4,
-    "antecipacao_nvd_n": 60,
+    "antes_da_nvd_pct": 0.41,
+    "antecipacao_nvd_n": 61,
     "antecipacao_kev_mediana_dias": 0,
-    "antes_da_nota_n": 9,
-    "antes_da_nota_mediana_h": 216.9,
-    "aguardando_nota": 0,
+    "antes_da_nota_n": 10,
+    "antes_da_nota_mediana_h": 219.0,
+    "aguardando_nota": 1,
     "kev_semana": 37,
     "kev_relevantes": 21,
     "kev_com_noticia_antes": 37,
@@ -215,9 +215,9 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
+  "rodadas": 3,
   "falhas_por_fonte": {
-    "Cybernews": 1
+    "Cybernews": 3
   },
   "p0": [
     "CVE-2026-146888",
