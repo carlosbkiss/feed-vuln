@@ -351,7 +351,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": "2026-12-09T22:20:00Z",
     "nota_chegou_em": "2026-12-11T04:26:07Z",
-    "epss_max": 0.0432,
+    "epss_max": 0.0434,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1077,7 +1077,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0648,
+    "epss_max": 0.0731,
     "poc_qtd": 13,
     "fontes": [
       {
@@ -1266,7 +1266,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0085,
+    "epss_max": 0.0239,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1444,7 +1444,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0061,
+    "epss_max": 0.0081,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1472,7 +1472,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0066,
+    "epss_max": 0.0099,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1501,7 +1501,7 @@
     "exibido_em": "2026-12-18T16:47:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0062,
+    "epss_max": 0.0158,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1642,7 +1642,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.2841,
+    "epss_max": 0.3244,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -1686,7 +1686,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.5813,
+    "epss_max": 0.7592,
     "poc_qtd": 8,
     "fontes": [
       {
@@ -2074,7 +2074,7 @@
     "exibido_em": "2026-12-17T01:47:21Z",
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-17T01:47:21Z",
-    "epss_max": 0.7904,
+    "epss_max": 0.8079,
     "poc_qtd": 17,
     "fontes": [
       {
@@ -2143,7 +2143,7 @@
     "exibido_em": "2026-12-10T01:31:31Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.1246,
+    "epss_max": 0.1386,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -2191,7 +2191,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0165,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2234,7 +2234,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.034,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2278,7 +2278,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0209,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2321,7 +2321,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0157,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2365,7 +2365,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0307,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2414,7 +2414,7 @@
     "exibido_em": "2026-12-11T04:26:07Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.04,
+    "epss_max": 0.1061,
     "poc_qtd": 4,
     "fontes": [
       {
@@ -2529,7 +2529,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.023,
+    "epss_max": 0.0278,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2582,7 +2582,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0014,
+    "epss_max": 0.008,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2625,7 +2625,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0082,
+    "epss_max": 0.035,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2724,7 +2724,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.006,
+    "epss_max": 0.0158,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -2772,7 +2772,7 @@
     "exibido_em": "2026-12-18T16:47:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0077,
+    "epss_max": 0.0104,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2800,7 +2800,7 @@
     "exibido_em": "2026-12-17T17:14:00Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0095,
+    "epss_max": 0.0105,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2828,7 +2828,7 @@
     "exibido_em": "2026-12-17T17:14:00Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0058,
+    "epss_max": 0.0069,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2861,7 +2861,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0164,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2904,7 +2904,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0321,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2947,7 +2947,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.006,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2985,7 +2985,7 @@
     "exibido_em": "2026-12-19T00:31:41Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0072,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3013,7 +3013,7 @@
     "exibido_em": "2026-12-19T00:31:41Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.023,
     "poc_qtd": 0,
     "fontes": [
       {

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T00:31:41Z",
+  "atualizado": "2026-12-19T15:54:58Z",
   "itens": [
     {
       "cve": "CVE-2026-146888",
@@ -70,6 +70,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.0307,
+        "percentil": 0.8833,
+        "data": "2026-12-19"
       }
     },
     {
@@ -133,6 +138,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.0209,
+        "percentil": 0.8267,
+        "data": "2026-12-19"
       }
     },
     {
@@ -185,9 +195,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0062,
-        "percentil": 0.5159,
-        "data": "2026-12-18"
+        "score": 0.0158,
+        "percentil": 0.7689,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -252,7 +262,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-17T16:18:20Z",
-      "nvd_checado_em": "2026-12-19T00:31:41Z",
+      "nvd_checado_em": "2026-12-19T15:54:58Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -274,9 +284,9 @@
         "checado": "2026-12-19T00:31:41Z"
       },
       "epss": {
-        "score": 0.0085,
-        "percentil": 0.6,
-        "data": "2026-12-18"
+        "score": 0.0239,
+        "percentil": 0.8484,
+        "data": "2026-12-19"
       }
     },
     {
@@ -336,7 +346,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-16T21:22:07Z",
-      "nvd_checado_em": "2026-12-19T00:31:41Z",
+      "nvd_checado_em": "2026-12-19T15:54:58Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -353,9 +363,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.023,
-        "percentil": 0.8418,
-        "data": "2026-12-18"
+        "score": 0.0278,
+        "percentil": 0.8714,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -452,7 +462,7 @@
       "epss": {
         "score": 0.0985,
         "percentil": 0.9578,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       }
     },
     {
@@ -538,9 +548,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0432,
-        "percentil": 0.9164,
-        "data": "2026-12-18"
+        "score": 0.0434,
+        "percentil": 0.9168,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 2,
@@ -630,9 +640,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.04,
-        "percentil": 0.9105,
-        "data": "2026-12-18"
+        "score": 0.1061,
+        "percentil": 0.9601,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 4,
@@ -714,9 +724,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.5813,
-        "percentil": 0.9913,
-        "data": "2026-12-18"
+        "score": 0.7592,
+        "percentil": 0.9954,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 8,
@@ -819,8 +829,8 @@
       },
       "epss": {
         "score": 0.1018,
-        "percentil": 0.9588,
-        "data": "2026-12-18"
+        "percentil": 0.9589,
+        "data": "2026-12-19"
       }
     },
     {
@@ -902,8 +912,8 @@
       },
       "epss": {
         "score": 0.051,
-        "percentil": 0.9276,
-        "data": "2026-12-18"
+        "percentil": 0.9277,
+        "data": "2026-12-19"
       }
     },
     {
@@ -977,9 +987,9 @@
         "checado": "2026-12-19T00:31:41Z"
       },
       "epss": {
-        "score": 0.1246,
-        "percentil": 0.9641,
-        "data": "2026-12-18"
+        "score": 0.1386,
+        "percentil": 0.9671,
+        "data": "2026-12-19"
       }
     },
     {
@@ -1186,9 +1196,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.9981,
+        "score": 0.9984,
         "percentil": 0.9996,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 268,
@@ -1254,9 +1264,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.2841,
-        "percentil": 0.9821,
-        "data": "2026-12-18"
+        "score": 0.3244,
+        "percentil": 0.9841,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 1,
@@ -1361,7 +1371,7 @@
       "epss": {
         "score": 0.3028,
         "percentil": 0.983,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       }
     },
     {
@@ -1449,7 +1459,7 @@
       "epss": {
         "score": 0.685,
         "percentil": 0.9936,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 1,
@@ -1551,7 +1561,7 @@
       "epss": {
         "score": 0.5948,
         "percentil": 0.9916,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 7,
@@ -1635,7 +1645,7 @@
       "epss": {
         "score": 0.8556,
         "percentil": 0.9973,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 2,
@@ -1725,9 +1735,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0108,
-        "percentil": 0.6684,
-        "data": "2026-12-18"
+        "score": 0.013,
+        "percentil": 0.7205,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -1794,8 +1804,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.1048,
-        "percentil": 0.9597,
-        "data": "2026-12-18"
+        "percentil": 0.9598,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -1870,8 +1880,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0144,
-        "percentil": 0.7467,
-        "data": "2026-12-18"
+        "percentil": 0.7469,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -1938,8 +1948,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0163,
-        "percentil": 0.7752,
-        "data": "2026-12-18"
+        "percentil": 0.7754,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 1,
@@ -2001,8 +2011,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0086,
-        "percentil": 0.6033,
-        "data": "2026-12-18"
+        "percentil": 0.6029,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -2069,8 +2079,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.016,
-        "percentil": 0.7713,
-        "data": "2026-12-18"
+        "percentil": 0.7714,
+        "data": "2026-12-19"
       },
       "cvss": 10.0,
       "cvss_versao": "3.1",
@@ -2144,7 +2154,7 @@
       "epss": {
         "score": 0.9948,
         "percentil": 0.9994,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 140,
@@ -2206,8 +2216,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0445,
-        "percentil": 0.9186,
-        "data": "2026-12-18"
+        "percentil": 0.9187,
+        "data": "2026-12-19"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -2273,9 +2283,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.1999,
-        "percentil": 0.9756,
-        "data": "2026-12-18"
+        "score": 0.2001,
+        "percentil": 0.9757,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -2346,9 +2356,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0185,
-        "percentil": 0.8023,
-        "data": "2026-12-18"
+        "score": 0.0189,
+        "percentil": 0.8071,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -2409,9 +2419,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.9983,
+        "score": 0.9978,
         "percentil": 0.9996,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -2529,7 +2539,7 @@
       "epss": {
         "score": 0.9918,
         "percentil": 0.9993,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       }
     },
     {
@@ -2574,8 +2584,8 @@
       "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
       "epss": {
         "score": 0.0386,
-        "percentil": 0.9071,
-        "data": "2026-12-18"
+        "percentil": 0.9072,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -2625,8 +2635,8 @@
       "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
       "epss": {
         "score": 0.0435,
-        "percentil": 0.9168,
-        "data": "2026-12-18"
+        "percentil": 0.9169,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 1,
@@ -2687,8 +2697,8 @@
       },
       "epss": {
         "score": 0.0554,
-        "percentil": 0.932,
-        "data": "2026-12-18"
+        "percentil": 0.9321,
+        "data": "2026-12-19"
       }
     },
     {
@@ -2736,8 +2746,8 @@
       },
       "epss": {
         "score": 0.0102,
-        "percentil": 0.6517,
-        "data": "2026-12-18"
+        "percentil": 0.6516,
+        "data": "2026-12-19"
       }
     },
     {
@@ -2839,9 +2849,9 @@
       "regra": "explorado em plataforma corporativa",
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
-        "score": 0.7904,
-        "percentil": 0.9961,
-        "data": "2026-12-18"
+        "score": 0.8079,
+        "percentil": 0.9964,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 17,
@@ -2903,7 +2913,7 @@
       "epss": {
         "score": 0.2781,
         "percentil": 0.9818,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -2934,7 +2944,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-18T21:18:27Z",
       "resumo": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile…",
-      "nvd_checado_em": "2026-12-19T00:31:41Z",
+      "nvd_checado_em": "2026-12-19T15:54:58Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2950,6 +2960,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-19T00:31:41Z"
+      },
+      "epss": {
+        "score": 0.0072,
+        "percentil": 0.5556,
+        "data": "2026-12-19"
       }
     },
     {
@@ -2970,7 +2985,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-18T21:18:27Z",
       "resumo": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON…",
-      "nvd_checado_em": "2026-12-19T00:31:41Z",
+      "nvd_checado_em": "2026-12-19T15:54:58Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2986,6 +3001,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-19T00:31:41Z"
+      },
+      "epss": {
+        "score": 0.023,
+        "percentil": 0.8421,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3048,6 +3068,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.0165,
+        "percentil": 0.7782,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3110,6 +3135,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.034,
+        "percentil": 0.8948,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3172,6 +3202,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.0157,
+        "percentil": 0.7674,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3234,6 +3269,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.0164,
+        "percentil": 0.7773,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3296,6 +3336,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.0321,
+        "percentil": 0.8886,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3358,6 +3403,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-18T21:09:37Z"
+      },
+      "epss": {
+        "score": 0.006,
+        "percentil": 0.5033,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3378,7 +3428,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-17T19:18:15Z",
       "resumo": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
-      "nvd_checado_em": "2026-12-19T00:31:41Z",
+      "nvd_checado_em": "2026-12-19T15:54:58Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3393,12 +3443,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T00:46:36Z"
+        "checado": "2026-12-19T15:54:58Z"
       },
       "epss": {
-        "score": 0.0061,
-        "percentil": 0.5065,
-        "data": "2026-12-18"
+        "score": 0.0081,
+        "percentil": 0.5861,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3434,12 +3484,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T00:46:36Z"
+        "checado": "2026-12-19T15:54:58Z"
       },
       "epss": {
-        "score": 0.0066,
-        "percentil": 0.5319,
-        "data": "2026-12-18"
+        "score": 0.0099,
+        "percentil": 0.6417,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3473,9 +3523,9 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
-        "score": 0.0058,
-        "percentil": 0.4953,
-        "data": "2026-12-18"
+        "score": 0.0069,
+        "percentil": 0.5458,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -3514,9 +3564,9 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
-        "score": 0.0095,
-        "percentil": 0.6315,
-        "data": "2026-12-18"
+        "score": 0.0105,
+        "percentil": 0.6591,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -3581,9 +3631,9 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0082,
-        "percentil": 0.5901,
-        "data": "2026-12-18"
+        "score": 0.035,
+        "percentil": 0.8977,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -3648,9 +3698,9 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0014,
-        "percentil": 0.0342,
-        "data": "2026-12-18"
+        "score": 0.008,
+        "percentil": 0.5843,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -3733,12 +3783,12 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json",
-        "checado": "2026-12-18T00:46:36Z"
+        "checado": "2026-12-19T15:54:58Z"
       },
       "epss": {
-        "score": 0.006,
-        "percentil": 0.5052,
-        "data": "2026-12-18"
+        "score": 0.0158,
+        "percentil": 0.768,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3759,7 +3809,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-16T21:22:25Z",
       "resumo": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using…",
-      "nvd_checado_em": "2026-12-19T00:31:41Z",
+      "nvd_checado_em": "2026-12-19T15:54:58Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3772,9 +3822,9 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
-        "score": 0.0077,
-        "percentil": 0.575,
-        "data": "2026-12-18"
+        "score": 0.0104,
+        "percentil": 0.6567,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -3819,8 +3869,8 @@
       },
       "epss": {
         "score": 0.0087,
-        "percentil": 0.6059,
-        "data": "2026-12-18"
+        "percentil": 0.6055,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3860,8 +3910,8 @@
       },
       "epss": {
         "score": 0.0055,
-        "percentil": 0.477,
-        "data": "2026-12-18"
+        "percentil": 0.4762,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3901,8 +3951,8 @@
       },
       "epss": {
         "score": 0.0079,
-        "percentil": 0.5822,
-        "data": "2026-12-18"
+        "percentil": 0.5817,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3941,9 +3991,9 @@
         "checado": "2026-12-18T21:09:37Z"
       },
       "epss": {
-        "score": 0.0648,
-        "percentil": 0.9406,
-        "data": "2026-12-18"
+        "score": 0.0731,
+        "percentil": 0.9466,
+        "data": "2026-12-19"
       }
     },
     {
@@ -3983,8 +4033,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5881,
-        "data": "2026-12-18"
+        "percentil": 0.5876,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4024,8 +4074,8 @@
       },
       "epss": {
         "score": 0.0064,
-        "percentil": 0.5229,
-        "data": "2026-12-18"
+        "percentil": 0.5222,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4065,8 +4115,8 @@
       },
       "epss": {
         "score": 0.0074,
-        "percentil": 0.5639,
-        "data": "2026-12-18"
+        "percentil": 0.5633,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4106,8 +4156,8 @@
       },
       "epss": {
         "score": 0.0074,
-        "percentil": 0.5639,
-        "data": "2026-12-18"
+        "percentil": 0.5633,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4147,8 +4197,8 @@
       },
       "epss": {
         "score": 0.0078,
-        "percentil": 0.5766,
-        "data": "2026-12-18"
+        "percentil": 0.5762,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4188,8 +4238,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5881,
-        "data": "2026-12-18"
+        "percentil": 0.5876,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4229,8 +4279,8 @@
       },
       "epss": {
         "score": 0.0074,
-        "percentil": 0.5639,
-        "data": "2026-12-18"
+        "percentil": 0.5633,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4270,8 +4320,8 @@
       },
       "epss": {
         "score": 0.0044,
-        "percentil": 0.3954,
-        "data": "2026-12-18"
+        "percentil": 0.3946,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4311,8 +4361,8 @@
       },
       "epss": {
         "score": 0.0028,
-        "percentil": 0.2143,
-        "data": "2026-12-18"
+        "percentil": 0.2135,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4352,8 +4402,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5881,
-        "data": "2026-12-18"
+        "percentil": 0.5876,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4393,8 +4443,8 @@
       },
       "epss": {
         "score": 0.0051,
-        "percentil": 0.4535,
-        "data": "2026-12-18"
+        "percentil": 0.4527,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4434,8 +4484,8 @@
       },
       "epss": {
         "score": 0.0184,
-        "percentil": 0.8011,
-        "data": "2026-12-18"
+        "percentil": 0.8013,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4475,8 +4525,8 @@
       },
       "epss": {
         "score": 0.0229,
-        "percentil": 0.8417,
-        "data": "2026-12-18"
+        "percentil": 0.8418,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4511,8 +4561,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0191,
-        "percentil": 0.8086,
-        "data": "2026-12-18"
+        "percentil": 0.8088,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 1,
@@ -4558,7 +4608,7 @@
       "epss": {
         "score": 0.0332,
         "percentil": 0.8922,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       }
     },
     {
@@ -4606,8 +4656,8 @@
       },
       "epss": {
         "score": 0.0097,
-        "percentil": 0.6385,
-        "data": "2026-12-18"
+        "percentil": 0.6384,
+        "data": "2026-12-19"
       }
     },
     {
@@ -4652,8 +4702,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0124,
-        "percentil": 0.7081,
-        "data": "2026-12-18"
+        "percentil": 0.7083,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -4701,8 +4751,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.006,
-        "percentil": 0.5024,
-        "data": "2026-12-18"
+        "percentil": 0.5017,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -4750,8 +4800,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0108,
-        "percentil": 0.6686,
-        "data": "2026-12-18"
+        "percentil": 0.6685,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -4801,8 +4851,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0095,
-        "percentil": 0.6303,
-        "data": "2026-12-18"
+        "percentil": 0.6302,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -4852,8 +4902,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0073,
-        "percentil": 0.5601,
-        "data": "2026-12-18"
+        "percentil": 0.5596,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -4927,8 +4977,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0266,
-        "percentil": 0.8649,
-        "data": "2026-12-18"
+        "percentil": 0.865,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 1,
@@ -5010,8 +5060,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0067,
-        "percentil": 0.5362,
-        "data": "2026-12-18"
+        "percentil": 0.5355,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 4,
@@ -5073,7 +5123,7 @@
       "epss": {
         "score": 0.2579,
         "percentil": 0.9806,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "cvss": 6.5,
       "cvss_versao": "3.1",
@@ -5139,8 +5189,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0351,
-        "percentil": 0.8978,
-        "data": "2026-12-18"
+        "percentil": 0.8979,
+        "data": "2026-12-19"
       },
       "cvss": 6.9,
       "cvss_versao": "4.0",
@@ -5207,7 +5257,7 @@
       "epss": {
         "score": 0.987,
         "percentil": 0.9992,
-        "data": "2026-12-18"
+        "data": "2026-12-19"
       },
       "cvss": 7.6,
       "cvss_versao": "3.1",
@@ -5273,8 +5323,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.1714,
-        "percentil": 0.9723,
-        "data": "2026-12-18"
+        "percentil": 0.9724,
+        "data": "2026-12-19"
       },
       "cvss": 6.9,
       "cvss_versao": "4.0",
@@ -5340,8 +5390,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0206,
-        "percentil": 0.8232,
-        "data": "2026-12-18"
+        "percentil": 0.8234,
+        "data": "2026-12-19"
       },
       "cvss": 6.1,
       "cvss_versao": "3.1",
@@ -5412,8 +5462,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0225,
-        "percentil": 0.8382,
-        "data": "2026-12-18"
+        "percentil": 0.8384,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
@@ -5479,17 +5529,23 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.028,
-        "percentil": 0.872,
-        "data": "2026-12-18"
+        "percentil": 0.8722,
+        "data": "2026-12-19"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T00:46:36Z"
+        "checado": "2026-12-19T15:54:58Z"
       }
     }
   ],
   "sem_cve": [
+    {
+      "fonte": "SecurityWeek",
+      "titulo": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "publicado": "2026-12-19T12:58:06Z"
+    },
     {
       "fonte": "SecurityWeek",
       "titulo": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -5633,12 +5689,6 @@
       "titulo": "Microsoft Exchange Servers under attack as critical zero-day exploitation spreads",
       "link": "https://cybernews.com/security/microsoft-exchange-servers-under-attack-critical-zero-day/",
       "publicado": "2026-12-07T09:43:00Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "publicado": "2026-12-07T08:30:41Z"
     }
   ]
 }
