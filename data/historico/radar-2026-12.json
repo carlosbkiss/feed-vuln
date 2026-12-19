@@ -2075,7 +2075,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-17T01:47:21Z",
     "epss_max": 0.8079,
-    "poc_qtd": 17,
+    "poc_qtd": 18,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
