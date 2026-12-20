@@ -3179,7 +3179,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.5948,
-    "poc_qtd": 7,
+    "poc_qtd": 8,
     "fontes": [
       {
         "nome": "NVD",
@@ -3210,6 +3210,11 @@
         "nome": "SecurityWeek",
         "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
         "publicado": "2026-12-14T13:30:05Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+        "publicado": "2026-12-20T06:07:55Z"
       }
     ],
     "prioridade_max": "P0"

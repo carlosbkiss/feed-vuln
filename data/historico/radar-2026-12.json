@@ -410,7 +410,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.9918,
-    "poc_qtd": 22,
+    "poc_qtd": 23,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -720,6 +720,39 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
         "publicado": "2026-12-08T16:17:56Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
+  "CVE-2026-126260": {
+    "cve": "CVE-2026-126260",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-08T15:17:44Z",
+    "primeira_noticia": "2026-12-09T14:52:14Z",
+    "publicado_nvd": "2026-12-08T15:17:44Z",
+    "exibido_em": "2026-12-20T16:10:35Z",
+    "aguardando_nota_desde": "2026-12-09T14:52:14Z",
+    "nota_chegou_em": "2026-12-20T16:10:35Z",
+    "epss_max": 0.0085,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
+        "publicado": "2026-12-08T15:17:44Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
+        "publicado": "2026-12-09T14:52:14Z"
       }
     ],
     "prioridade_max": "P1"
@@ -1112,7 +1145,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0985,
-    "poc_qtd": 2,
+    "poc_qtd": 4,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1266,8 +1299,8 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0239,
-    "poc_qtd": 0,
+    "epss_max": 0.0271,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1348,7 +1381,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-19T23:53:37Z",
     "epss_max": 0.0559,
-    "poc_qtd": null,
+    "poc_qtd": 0,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -1779,7 +1812,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
     "epss_max": 0.9999,
-    "poc_qtd": 268,
+    "poc_qtd": 278,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -2762,7 +2795,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0158,
+    "epss_max": 0.0169,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -2810,7 +2843,7 @@
     "exibido_em": "2026-12-18T16:47:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0104,
+    "epss_max": 0.0106,
     "poc_qtd": 0,
     "fontes": [
       {
