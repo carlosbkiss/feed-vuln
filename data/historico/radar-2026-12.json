@@ -2670,6 +2670,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+        "publicado": "2026-12-20T16:25:32Z"
       }
     ],
     "prioridade_max": "P2"
@@ -2713,6 +2718,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-18T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+        "publicado": "2026-12-20T16:25:32Z"
       }
     ],
     "prioridade_max": "P2"
