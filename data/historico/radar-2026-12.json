@@ -410,7 +410,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.9918,
-    "poc_qtd": 23,
+    "poc_qtd": 24,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -709,7 +709,7 @@
     "aguardando_nota_desde": "2026-12-10T12:00:00Z",
     "nota_chegou_em": "2026-12-21T00:24:33Z",
     "epss_max": 0.0126,
-    "poc_qtd": null,
+    "poc_qtd": 0,
     "fontes": [
       {
         "nome": "CISA Advisories",
@@ -753,6 +753,11 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
         "publicado": "2026-12-08T16:17:56Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
+        "publicado": "2026-12-21T17:06:00Z"
       }
     ],
     "prioridade_max": "P1"
@@ -1115,7 +1120,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0079,
+    "epss_max": 0.0114,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1458,7 +1463,7 @@
     "aguardando_nota_desde": "2026-12-03T06:44:42Z",
     "nota_chegou_em": "2026-12-08T22:25:57Z",
     "epss_max": 0.685,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -1746,7 +1751,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.3244,
+    "epss_max": 0.3409,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -1845,7 +1850,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
     "epss_max": 0.9999,
-    "poc_qtd": 278,
+    "poc_qtd": 279,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -1951,6 +1956,11 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/trend-micro-data-breach/",
         "publicado": "2026-12-15T15:38:40Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
+        "publicado": "2026-12-21T11:34:19Z"
       }
     ],
     "prioridade_max": "P0"
@@ -2469,7 +2479,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0307,
+    "epss_max": 0.0408,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -2686,7 +2696,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.008,
+    "epss_max": 0.0112,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -2975,7 +2985,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0164,
+    "epss_max": 0.0177,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3018,7 +3028,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0321,
+    "epss_max": 0.0329,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3061,7 +3071,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.006,
+    "epss_max": 0.0064,
     "poc_qtd": 0,
     "fontes": [
       {
