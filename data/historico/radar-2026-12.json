@@ -691,6 +691,39 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-123004": {
+    "cve": "CVE-2026-123004",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.4,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-10T12:00:00Z",
+    "primeira_noticia": "2026-12-10T12:00:00Z",
+    "publicado_nvd": "2026-12-11T03:20:20Z",
+    "exibido_em": "2026-12-21T00:24:33Z",
+    "aguardando_nota_desde": "2026-12-10T12:00:00Z",
+    "nota_chegou_em": "2026-12-21T00:24:33Z",
+    "epss_max": 0.0126,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+        "publicado": "2026-12-10T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123004",
+        "publicado": "2026-12-11T03:20:20Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-126124": {
     "cve": "CVE-2026-126124",
     "produto": "",
@@ -1111,7 +1144,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0731,
-    "poc_qtd": 13,
+    "poc_qtd": 12,
     "fontes": [
       {
         "nome": "NVD",
@@ -2437,7 +2470,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0307,
-    "poc_qtd": 0,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -2654,7 +2687,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.008,
-    "poc_qtd": 0,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",

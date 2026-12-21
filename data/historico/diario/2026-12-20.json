@@ -1,29 +1,29 @@
 {
   "dia": "2026-12-20",
-  "foto_em": "2026-12-20T16:10:35Z",
+  "foto_em": "2026-12-21T00:24:33Z",
   "metricas": {
     "janela_dias": 7,
-    "elegiveis": 88,
+    "elegiveis": 89,
     "explorados": 50,
     "p0": 29,
     "p1": 8,
-    "p2": 51,
-    "com_poc": 25,
+    "p2": 52,
+    "com_poc": 27,
     "epss_alto": 21,
     "novos_7d": 65,
     "radar_dias": 14,
-    "fora_do_escopo": 21,
-    "artigos": 827,
-    "artigos_com_cve": 584,
+    "fora_do_escopo": 52,
+    "artigos": 831,
+    "artigos_com_cve": 587,
     "keyword_rn004": 98,
     "keyword_rn004_util": 16,
     "keyword_precisao": 0.163,
     "antecipacao_nvd_mediana_h": -12.0,
-    "antes_da_nvd_pct": 0.403,
-    "antecipacao_nvd_n": 62,
+    "antes_da_nvd_pct": 0.413,
+    "antecipacao_nvd_n": 63,
     "antecipacao_kev_mediana_dias": 0,
-    "antes_da_nota_n": 11,
-    "antes_da_nota_mediana_h": 221.0,
+    "antes_da_nota_n": 12,
+    "antes_da_nota_mediana_h": 231.7,
     "aguardando_nota": 1,
     "kev_semana": 37,
     "kev_relevantes": 21,
@@ -52,11 +52,11 @@
       "grupo": "noticias",
       "estado": "ok",
       "papel": "mais do mesmo",
-      "artigos": 44,
-      "cves_elegiveis": 9,
+      "artigos": 46,
+      "cves_elegiveis": 11,
       "primeira": 0,
       "exclusivas": 0,
-      "atraso_mediano_h": 33.6
+      "atraso_mediano_h": 36.2
     },
     {
       "id": "bleeping",
@@ -76,7 +76,7 @@
       "grupo": "noticias",
       "estado": "ok",
       "papel": "sem retorno",
-      "artigos": 22,
+      "artigos": 23,
       "cves_elegiveis": 0,
       "primeira": 0,
       "exclusivas": 0,
@@ -127,7 +127,7 @@
       "artigos": 35,
       "cves_elegiveis": 37,
       "primeira": 0,
-      "exclusivas": 27,
+      "exclusivas": 25,
       "atraso_mediano_h": 354.7
     },
     {
@@ -148,7 +148,7 @@
       "grupo": "fabricante",
       "estado": "ok",
       "papel": "antecipa",
-      "artigos": 505,
+      "artigos": 506,
       "cves_elegiveis": 0,
       "primeira": 2,
       "exclusivas": 0,
@@ -215,9 +215,9 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
+  "rodadas": 3,
   "falhas_por_fonte": {
-    "Cybernews": 1
+    "Cybernews": 3
   },
   "p0": [
     "CVE-2026-146888",

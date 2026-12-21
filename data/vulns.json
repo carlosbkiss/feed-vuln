@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-20T16:10:35Z",
+  "atualizado": "2026-12-21T00:24:33Z",
   "itens": [
     {
       "cve": "CVE-2026-146888",
@@ -67,9 +67,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json",
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0307,
@@ -137,7 +137,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0209,
@@ -202,7 +202,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -1271,7 +1271,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142119.json",
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -1658,7 +1658,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -2099,7 +2099,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -2236,7 +2236,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-38474.json",
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -2440,7 +2440,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -2598,7 +2598,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -2864,7 +2864,7 @@
       "poc": {
         "qtd": 18,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json",
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -3003,7 +3003,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-18T21:18:27Z",
       "resumo": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile…",
-      "nvd_checado_em": "2026-12-20T16:10:35Z",
+      "nvd_checado_em": "2026-12-21T00:24:33Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3044,7 +3044,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-18T21:18:27Z",
       "resumo": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON…",
-      "nvd_checado_em": "2026-12-20T16:10:35Z",
+      "nvd_checado_em": "2026-12-21T00:24:33Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3126,7 +3126,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0165,
@@ -3193,7 +3193,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.034,
@@ -3260,7 +3260,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0157,
@@ -3327,7 +3327,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0164,
@@ -3394,7 +3394,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0321,
@@ -3461,7 +3461,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.006,
@@ -3589,7 +3589,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -3630,7 +3630,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -3659,6 +3659,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-18T12:00:00Z",
           "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+          "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+          "publicado": "2026-12-20T16:25:32Z",
+          "visto_em": "2026-12-21T00:24:33Z"
         }
       ],
       "detectado": "2026-12-18T21:09:37Z",
@@ -3684,7 +3692,7 @@
       "primeira_vez": "2026-12-17T15:24:44Z",
       "primeira_noticia": "2026-12-18T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-      "ultima_atividade": "2026-12-18T12:00:00Z",
+      "ultima_atividade": "2026-12-20T16:25:32Z",
       "exibido_em": "2026-12-18T21:09:37Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
@@ -3697,7 +3705,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -3726,6 +3734,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-18T12:00:00Z",
           "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+          "link": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+          "publicado": "2026-12-20T16:25:32Z",
+          "visto_em": "2026-12-21T00:24:33Z"
         }
       ],
       "detectado": "2026-12-18T21:09:37Z",
@@ -3751,7 +3767,7 @@
       "primeira_vez": "2026-12-17T15:24:42Z",
       "primeira_noticia": "2026-12-18T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "ultima_atividade": "2026-12-18T12:00:00Z",
+      "ultima_atividade": "2026-12-20T16:25:32Z",
       "exibido_em": "2026-12-18T21:09:37Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
@@ -3762,9 +3778,9 @@
         "data": "2026-12-20"
       },
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json",
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -3888,7 +3904,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -3924,7 +3940,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0087,
@@ -3965,7 +3981,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0055,
@@ -4006,7 +4022,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0079,
@@ -4045,9 +4061,9 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "poc": {
-        "qtd": 13,
+        "qtd": 12,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127507.json",
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0731,
@@ -4088,7 +4104,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4129,7 +4145,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0064,
@@ -4170,7 +4186,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4211,7 +4227,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4252,7 +4268,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0078,
@@ -4293,7 +4309,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4334,7 +4350,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4375,7 +4391,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0044,
@@ -4416,7 +4432,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0028,
@@ -4457,7 +4473,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4498,7 +4514,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0051,
@@ -4539,7 +4555,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       },
       "epss": {
         "score": 0.0184,
@@ -4667,6 +4683,52 @@
       "epss": {
         "score": 0.0332,
         "percentil": 0.8923,
+        "data": "2026-12-20"
+      }
+    },
+    {
+      "cve": "CVE-2026-123004",
+      "fontes": [
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+          "publicado": "2026-12-10T12:00:00Z",
+          "visto_em": "2026-12-11T04:26:07Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-123004",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123004",
+          "publicado": "2026-12-11T03:20:20Z",
+          "visto_em": "2026-12-21T00:24:33Z"
+        }
+      ],
+      "detectado": "2026-12-11T04:26:07Z",
+      "aguardando_nota_desde": "2026-12-10T12:00:00Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-10T12:00:00Z",
+      "primeira_noticia": "2026-12-10T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-123004",
+      "ultima_atividade": "2026-12-11T03:20:20Z",
+      "cvss": 9.4,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-11T03:20:20Z",
+      "resumo": "A path traversal vulnerability exists in the profile import functionality that could allow an authenticated administrator to achieve arbitrary code execution with elevated privileges on Windows systems. The vulnerability stems from insufficient validation of…",
+      "nvd_checado_em": "2026-12-21T00:24:33Z",
+      "nota_chegou_em": "2026-12-21T00:24:33Z",
+      "exibido_em": "2026-12-21T00:24:33Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "epss": {
+        "score": 0.0126,
+        "percentil": 0.711,
         "data": "2026-12-20"
       }
     },
@@ -4826,7 +4888,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -4975,7 +5037,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
@@ -5026,7 +5088,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T23:53:37Z"
+        "checado": "2026-12-21T00:24:33Z"
       }
     },
     {
