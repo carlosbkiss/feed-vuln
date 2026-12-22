@@ -1695,6 +1695,44 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-141110": {
+    "cve": "CVE-2026-141110",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.4,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-10T15:17:49Z",
+    "primeira_noticia": "2026-12-15T12:35:00Z",
+    "publicado_nvd": "2026-12-10T15:17:49Z",
+    "exibido_em": "2026-12-22T02:41:14Z",
+    "aguardando_nota_desde": "2026-12-15T12:35:00Z",
+    "nota_chegou_em": "2026-12-22T02:41:14Z",
+    "epss_max": 0.0098,
+    "poc_qtd": 3,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+        "publicado": "2026-12-10T15:17:49Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+        "publicado": "2026-12-15T12:35:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
+        "publicado": "2026-12-15T14:57:56Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-141275": {
     "cve": "CVE-2026-141275",
     "produto": "",
@@ -2189,7 +2227,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-17T01:47:21Z",
     "epss_max": 0.8079,
-    "poc_qtd": 18,
+    "poc_qtd": 19,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -2393,7 +2431,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0209,
-    "poc_qtd": 0,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -3144,6 +3182,34 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
         "publicado": "2026-12-18T21:18:27Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-156590": {
+    "cve": "CVE-2026-156590",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-22T02:19:13Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-22T02:19:13Z",
+    "exibido_em": "2026-12-22T02:41:14Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+        "publicado": "2026-12-22T02:19:13Z"
       }
     ],
     "prioridade_max": "P2"

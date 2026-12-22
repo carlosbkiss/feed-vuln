@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21T20:16:14Z",
+  "atualizado": "2026-12-22T02:41:14Z",
   "itens": [
     {
       "cve": "CVE-2026-146888",
@@ -69,7 +69,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json",
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0408,
@@ -135,9 +135,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json",
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0209,
@@ -202,7 +202,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -1279,107 +1279,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142119.json",
-        "checado": "2026-12-21T00:24:33Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-145693",
-      "fontes": [
-        {
-          "id": "kev",
-          "nome": "CISA KEV",
-          "titulo": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693",
-          "publicado": "2026-12-07",
-          "visto_em": "2026-12-08T00:32:30Z"
-        },
-        {
-          "id": "thn",
-          "nome": "The Hacker News",
-          "titulo": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-          "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-          "publicado": "2026-12-07T06:16:21Z",
-          "visto_em": "2026-12-08T00:32:30Z"
-        },
-        {
-          "id": "cisa-adv",
-          "nome": "CISA Advisories",
-          "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-          "publicado": "2026-12-07T12:00:00Z",
-          "visto_em": "2026-12-08T00:32:30Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-145693",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-          "publicado": "2026-12-07T19:17:39Z",
-          "visto_em": "2026-12-08T00:32:30Z"
-        },
-        {
-          "id": "thn",
-          "nome": "The Hacker News",
-          "titulo": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-          "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-          "publicado": "2026-12-08T06:10:57Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
-          "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
-          "publicado": "2026-12-09T05:15:30Z",
-          "visto_em": "2026-12-09T07:41:58Z"
-        },
-        {
-          "id": "msrc",
-          "nome": "Microsoft Security Update Guide",
-          "titulo": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
-          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-          "publicado": "2026-12-10T16:00:00Z",
-          "visto_em": "2026-12-11T04:26:07Z"
-        }
-      ],
-      "detectado": "2026-12-08T00:32:30Z",
-      "kev": {
-        "adicionado": "2026-12-07",
-        "prazo": "2026-12-10",
-        "ransomware": "Unknown"
-      },
-      "produto": "Microsoft Exchange Server",
-      "titulo": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "resumo": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute…",
-      "cvss": 9.3,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-07T19:17:39Z",
-      "nvd_checado_em": "2026-12-08T00:32:30Z",
-      "zero_day": true,
-      "zero_day_motivo": "CISA KEV",
-      "elegivel_por": [
-        "zero-day",
-        "CVSS ≥ 9",
-        "KEV"
-      ],
-      "primeira_vez": "2026-12-07T00:00:00Z",
-      "primeira_noticia": "2026-12-07T06:16:21Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-      "ultima_atividade": "2026-12-10T16:00:00Z",
-      "exibido_em": "2026-12-08T00:32:30Z",
-      "prioridade": "P0",
-      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
-      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
-      "poc": {
-        "qtd": 7,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145693.json",
-        "checado": "2026-12-21T20:16:14Z"
-      },
-      "epss": {
-        "score": 0.3028,
-        "percentil": 0.9831,
-        "data": "2026-12-21"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -1666,7 +1566,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -2107,7 +2007,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -2244,7 +2144,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-38474.json",
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -2448,7 +2348,66 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-141110",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-141110",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+          "publicado": "2026-12-10T15:17:49Z",
+          "visto_em": "2026-12-22T02:41:14Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+          "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+          "publicado": "2026-12-15T12:35:00Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability",
+          "link": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
+          "publicado": "2026-12-15T14:57:56Z",
+          "visto_em": "2026-12-16T05:02:52Z"
+        }
+      ],
+      "detectado": "2026-12-16T05:02:52Z",
+      "aguardando_nota_desde": "2026-12-15T12:35:00Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-10T15:17:49Z",
+      "primeira_noticia": "2026-12-15T12:35:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+      "ultima_atividade": "2026-12-15T14:57:56Z",
+      "cvss": 9.4,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-10T15:17:49Z",
+      "resumo": "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+      "nvd_checado_em": "2026-12-22T02:41:14Z",
+      "nota_chegou_em": "2026-12-22T02:41:14Z",
+      "exibido_em": "2026-12-22T02:41:14Z",
+      "prioridade": "P1",
+      "regra": "CVSS ≥ 9 em borda/acesso",
+      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
+      "epss": {
+        "score": 0.0098,
+        "percentil": 0.64,
+        "data": "2026-12-21"
+      },
+      "poc": {
+        "qtd": 3,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-141110.json",
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -2614,7 +2573,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -2878,9 +2837,9 @@
         "data": "2026-12-21"
       },
       "poc": {
-        "qtd": 18,
+        "qtd": 19,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json",
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -3000,6 +2959,37 @@
       "cvss_fonte": "NVD",
       "publicado_nvd": "2023-10-10T19:15:09Z",
       "nvd_checado_em": "2026-12-17T01:47:21Z"
+    },
+    {
+      "cve": "CVE-2026-156590",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-156590",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+          "publicado": "2026-12-22T02:19:13Z",
+          "visto_em": "2026-12-22T02:41:14Z"
+        }
+      ],
+      "detectado": "2026-12-22T02:41:14Z",
+      "cvss": 10.0,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-22T02:19:13Z",
+      "resumo": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command…",
+      "nvd_checado_em": "2026-12-22T02:41:14Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-22T02:19:13Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+      "ultima_atividade": "2026-12-22T02:19:13Z",
+      "exibido_em": "2026-12-22T02:41:14Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
     },
     {
       "cve": "CVE-2026-155911",
@@ -3142,7 +3132,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0165,
@@ -3209,7 +3199,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.034,
@@ -3276,7 +3266,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0157,
@@ -3343,7 +3333,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0177,
@@ -3410,7 +3400,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0329,
@@ -3477,7 +3467,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0064,
@@ -3605,7 +3595,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -3646,7 +3636,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -3721,7 +3711,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -3796,7 +3786,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json",
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -3920,7 +3910,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -3956,7 +3946,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0087,
@@ -3997,7 +3987,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0055,
@@ -4038,7 +4028,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0114,
@@ -4079,7 +4069,7 @@
       "poc": {
         "qtd": 12,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127507.json",
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0731,
@@ -4120,7 +4110,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4161,7 +4151,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0064,
@@ -4202,7 +4192,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4243,7 +4233,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4284,7 +4274,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0078,
@@ -4325,7 +4315,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4366,7 +4356,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4407,7 +4397,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0044,
@@ -4448,7 +4438,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0028,
@@ -4489,7 +4479,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4530,7 +4520,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0051,
@@ -4571,7 +4561,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
         "score": 0.0184,
@@ -4909,207 +4899,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T00:24:33Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-120171",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-120171",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-          "publicado": "2026-12-08T02:18:38Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
-          "link": "https://cybersecuritynews.com/sap-released-security-updates/",
-          "publicado": "2026-12-08T14:19:01Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "cvss": 10.0,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T02:18:38Z",
-      "resumo": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to…",
-      "nvd_checado_em": "2026-12-09T07:41:58Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T02:18:38Z",
-      "primeira_noticia": "2026-12-08T14:19:01Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-      "ultima_atividade": "2026-12-08T14:19:01Z",
-      "exibido_em": "2026-12-08T22:25:57Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.006,
-        "percentil": 0.502,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-120172",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-120172",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-          "publicado": "2026-12-08T02:18:38Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
-          "link": "https://cybersecuritynews.com/sap-released-security-updates/",
-          "publicado": "2026-12-08T14:19:01Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "cvss": 9.1,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T02:18:38Z",
-      "resumo": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash…",
-      "nvd_checado_em": "2026-12-10T01:31:31Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T02:18:38Z",
-      "primeira_noticia": "2026-12-08T14:19:01Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-      "ultima_atividade": "2026-12-08T14:19:01Z",
-      "exibido_em": "2026-12-08T22:25:57Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0108,
-        "percentil": 0.6689,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-120166",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-120166",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-          "publicado": "2026-12-08T02:18:37Z",
-          "visto_em": "2026-12-18T16:47:37Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
-          "link": "https://cybersecuritynews.com/sap-released-security-updates/",
-          "publicado": "2026-12-08T14:19:01Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "aguardando_nota_desde": "2026-12-08T14:19:01Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T02:18:37Z",
-      "primeira_noticia": "2026-12-08T14:19:01Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-      "ultima_atividade": "2026-12-08T14:19:01Z",
-      "cvss": 9.6,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T02:18:37Z",
-      "resumo": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping,…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
-      "nota_chegou_em": "2026-12-18T16:47:37Z",
-      "exibido_em": "2026-12-18T16:47:37Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0095,
-        "percentil": 0.6305,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T00:24:33Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-120161",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-120161",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
-          "publicado": "2026-12-08T02:18:36Z",
-          "visto_em": "2026-12-18T16:47:37Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
-          "link": "https://cybersecuritynews.com/sap-released-security-updates/",
-          "publicado": "2026-12-08T14:19:01Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "aguardando_nota_desde": "2026-12-08T14:19:01Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T02:18:36Z",
-      "primeira_noticia": "2026-12-08T14:19:01Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
-      "ultima_atividade": "2026-12-08T14:19:01Z",
-      "cvss": 9.0,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T02:18:36Z",
-      "resumo": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
-      "nota_chegou_em": "2026-12-18T16:47:37Z",
-      "exibido_em": "2026-12-18T16:47:37Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0073,
-        "percentil": 0.5599,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T00:24:33Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -5184,7 +4974,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23871.json",
-        "checado": "2026-12-20T16:10:35Z"
+        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {

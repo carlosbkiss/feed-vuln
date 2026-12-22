@@ -1,29 +1,29 @@
 {
   "dia": "2026-12-21",
-  "foto_em": "2026-12-21T20:16:14Z",
+  "foto_em": "2026-12-22T02:41:14Z",
   "metricas": {
     "janela_dias": 7,
-    "elegiveis": 89,
-    "explorados": 50,
-    "p0": 29,
-    "p1": 8,
-    "p2": 52,
-    "com_poc": 28,
-    "epss_alto": 21,
-    "novos_7d": 66,
+    "elegiveis": 86,
+    "explorados": 49,
+    "p0": 28,
+    "p1": 9,
+    "p2": 49,
+    "com_poc": 29,
+    "epss_alto": 20,
+    "novos_7d": 67,
     "radar_dias": 14,
-    "fora_do_escopo": 55,
-    "artigos": 833,
+    "fora_do_escopo": 57,
+    "artigos": 835,
     "artigos_com_cve": 587,
     "keyword_rn004": 95,
-    "keyword_rn004_util": 15,
-    "keyword_precisao": 0.158,
-    "antecipacao_nvd_mediana_h": -12.0,
-    "antes_da_nvd_pct": 0.413,
-    "antecipacao_nvd_n": 63,
-    "antecipacao_kev_mediana_dias": 0,
-    "antes_da_nota_n": 12,
-    "antes_da_nota_mediana_h": 231.7,
+    "keyword_rn004_util": 17,
+    "keyword_precisao": 0.179,
+    "antecipacao_nvd_mediana_h": -14.6,
+    "antes_da_nvd_pct": 0.424,
+    "antecipacao_nvd_n": 59,
+    "antecipacao_kev_mediana_dias": 0.0,
+    "antes_da_nota_n": 11,
+    "antes_da_nota_mediana_h": 216.9,
     "aguardando_nota": 1,
     "kev_semana": 37,
     "kev_relevantes": 21,
@@ -41,10 +41,10 @@
       "estado": "ok",
       "papel": "mais do mesmo",
       "artigos": 60,
-      "cves_elegiveis": 8,
+      "cves_elegiveis": 9,
       "primeira": 0,
       "exclusivas": 0,
-      "atraso_mediano_h": 51.3
+      "atraso_mediano_h": 69.6
     },
     {
       "id": "csn",
@@ -52,11 +52,11 @@
       "grupo": "noticias",
       "estado": "ok",
       "papel": "antecipa",
-      "artigos": 56,
-      "cves_elegiveis": 12,
+      "artigos": 58,
+      "cves_elegiveis": 13,
       "primeira": 1,
       "exclusivas": 1,
-      "atraso_mediano_h": 34.9
+      "atraso_mediano_h": 36.2
     },
     {
       "id": "bleeping",
@@ -215,9 +215,9 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
+  "rodadas": 2,
   "falhas_por_fonte": {
-    "Cybernews": 1
+    "Cybernews": 2
   },
   "p0": [
     "CVE-2026-146888",
@@ -234,7 +234,6 @@
     "CVE-2026-145717",
     "CVE-2026-142748",
     "CVE-2026-142119",
-    "CVE-2026-145693",
     "CVE-2026-136858",
     "CVE-2026-140097",
     "CVE-2026-123903",
