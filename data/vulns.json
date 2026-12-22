@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T17:58:45Z",
+  "atualizado": "2026-12-22T23:51:11Z",
   "itens": [
     {
       "cve": "CVE-2026-146888",
@@ -171,11 +171,27 @@
           "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
           "publicado": "2026-12-18T09:28:13Z",
           "visto_em": "2026-12-18T21:09:37Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+          "publicado": "2026-12-22",
+          "visto_em": "2026-12-22T23:51:11Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-22T12:00:00Z",
+          "visto_em": "2026-12-22T23:51:11Z"
         }
       ],
       "detectado": "2026-12-18T16:47:37Z",
       "zero_day": true,
-      "zero_day_motivo": "The Hacker News: exploração ativa relatada",
+      "zero_day_motivo": "CISA KEV",
       "cvss": 9.3,
       "cvss_versao": "4.0",
       "cvss_fonte": "CNA",
@@ -184,12 +200,13 @@
       "nvd_checado_em": "2026-12-18T16:47:37Z",
       "elegivel_por": [
         "zero-day",
-        "CVSS ≥ 9"
+        "CVSS ≥ 9",
+        "KEV"
       ],
       "primeira_vez": "2026-12-17T20:18:10Z",
       "primeira_noticia": "2026-12-18T05:21:43Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "ultima_atividade": "2026-12-18T09:28:13Z",
+      "ultima_atividade": "2026-12-22T12:00:00Z",
       "exibido_em": "2026-12-18T16:47:37Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
@@ -203,7 +220,14 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-22T02:41:14Z"
-      }
+      },
+      "kev": {
+        "adicionado": "2026-12-22",
+        "prazo": "2026-12-25",
+        "ransomware": "Unknown"
+      },
+      "produto": "ServiceNow ServiceNow AI Platform",
+      "titulo": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
     },
     {
       "cve": "CVE-2026-133146",
@@ -281,7 +305,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0287,
@@ -370,7 +394,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -455,9 +479,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "poc": {
-        "qtd": 4,
+        "qtd": 5,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131524.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0985,
@@ -555,7 +579,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-0342.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -647,7 +671,7 @@
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147577.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -729,9 +753,9 @@
         "data": "2026-12-22"
       },
       "poc": {
-        "qtd": 8,
+        "qtd": 9,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142383.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -825,7 +849,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131530.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.1018,
@@ -908,7 +932,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.051,
@@ -984,7 +1008,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145717.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.1386,
@@ -1209,9 +1233,9 @@
         "data": "2026-12-22"
       },
       "poc": {
-        "qtd": 279,
+        "qtd": 282,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -1372,7 +1396,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136858.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "kev": {
         "adicionado": "2026-12-10",
@@ -1482,7 +1506,7 @@
       "poc": {
         "qtd": 8,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140097.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -1658,7 +1682,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -1726,7 +1750,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -1802,7 +1826,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -1870,7 +1894,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -1933,7 +1957,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "cvss": 9.1,
       "cvss_versao": "3.1",
@@ -2073,9 +2097,9 @@
         "data": "2026-12-22"
       },
       "poc": {
-        "qtd": 140,
+        "qtd": 141,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29927.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -2206,7 +2230,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "cvss": 7.5,
       "cvss_versao": "3.1",
@@ -2279,7 +2303,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -2507,9 +2531,9 @@
       "regra": "explorado em plataforma corporativa",
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "poc": {
-        "qtd": 24,
+        "qtd": 25,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105519.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.9918,
@@ -2685,7 +2709,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "cvss": 5.3,
       "cvss_versao": "3.1",
@@ -2746,6 +2770,14 @@
           "visto_em": "2026-12-22T17:58:45Z"
         },
         {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Apple iOS and iPadOS SQL Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
+          "publicado": "2026-12-22",
+          "visto_em": "2026-12-22T23:51:11Z"
+        },
+        {
           "id": "thn",
           "nome": "The Hacker News",
           "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -2760,11 +2792,19 @@
           "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
           "publicado": "2026-12-22T07:06:58Z",
           "visto_em": "2026-12-22T17:58:45Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-22T12:00:00Z",
+          "visto_em": "2026-12-22T23:51:11Z"
         }
       ],
       "detectado": "2026-12-22T17:58:45Z",
       "zero_day": true,
-      "zero_day_motivo": "The Hacker News: exploração ativa relatada",
+      "zero_day_motivo": "CISA KEV",
       "cvss": 7.0,
       "cvss_versao": "3.1",
       "cvss_fonte": "CNA",
@@ -2772,12 +2812,13 @@
       "resumo": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a…",
       "nvd_checado_em": "2026-12-22T17:58:45Z",
       "elegivel_por": [
-        "zero-day"
+        "zero-day",
+        "KEV"
       ],
       "primeira_vez": "2026-12-21T21:18:02Z",
       "primeira_noticia": "2026-12-22T02:39:40Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-      "ultima_atividade": "2026-12-22T07:06:58Z",
+      "ultima_atividade": "2026-12-22T12:00:00Z",
       "exibido_em": "2026-12-22T17:58:45Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
@@ -2791,7 +2832,14 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-22T17:58:45Z"
-      }
+      },
+      "kev": {
+        "adicionado": "2026-12-22",
+        "prazo": "2026-12-25",
+        "ransomware": "Unknown"
+      },
+      "produto": "Apple iOS and iPadOS",
+      "titulo": "Apple iOS and iPadOS SQL Injection Vulnerability"
     },
     {
       "cve": "CVE-2026-155911",
@@ -2826,7 +2874,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0072,
@@ -2867,7 +2915,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.023,
@@ -3310,7 +3358,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0081,
@@ -3351,7 +3399,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0099,
@@ -3666,7 +3714,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0169,
@@ -4404,7 +4452,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0229,
@@ -4450,7 +4498,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-144346.json",
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -4486,7 +4534,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       },
       "epss": {
         "score": 0.0332,
@@ -4542,7 +4590,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-21T20:16:14Z"
+        "checado": "2026-12-22T23:51:11Z"
       }
     },
     {
@@ -5305,18 +5353,6 @@
       "titulo": "Authentication bypass in administrative interface",
       "link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
       "publicado": "2026-12-09T07:00:00Z"
-    },
-    {
-      "fonte": "Dark Reading",
-      "titulo": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "publicado": "2026-12-08T22:35:06Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "publicado": "2026-12-08T19:03:53Z"
     }
   ]
 }

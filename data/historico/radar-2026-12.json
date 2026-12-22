@@ -410,7 +410,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.9918,
-    "poc_qtd": 24,
+    "poc_qtd": 25,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1183,7 +1183,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0985,
-    "poc_qtd": 4,
+    "poc_qtd": 5,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1594,16 +1594,21 @@
   },
   "CVE-2026-138442": {
     "cve": "CVE-2026-138442",
-    "produto": "",
-    "titulo": "",
+    "produto": "ServiceNow ServiceNow AI Platform",
+    "titulo": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
     "cvss": 9.3,
     "prioridade": "P0",
     "elegivel_por": [
       "zero-day",
-      "CVSS ≥ 9"
+      "CVSS ≥ 9",
+      "KEV"
     ],
     "zero_day": true,
-    "kev": null,
+    "kev": {
+      "adicionado": "2026-12-22",
+      "prazo": "2026-12-25",
+      "ransomware": "Unknown"
+    },
     "primeira_vez": "2026-12-17T20:18:10Z",
     "primeira_noticia": "2026-12-18T05:21:43Z",
     "publicado_nvd": "2026-12-17T20:18:10Z",
@@ -1627,6 +1632,16 @@
         "nome": "Cyber Security News",
         "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
         "publicado": "2026-12-18T09:28:13Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+        "publicado": "2026-12-22"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-22T12:00:00Z"
       }
     ],
     "prioridade_max": "P0"
@@ -1834,7 +1849,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.7592,
-    "poc_qtd": 8,
+    "poc_qtd": 9,
     "fontes": [
       {
         "nome": "NVD",
@@ -1888,7 +1903,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-10T01:31:31Z",
     "epss_max": 0.9999,
-    "poc_qtd": 279,
+    "poc_qtd": 282,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -2142,15 +2157,20 @@
   },
   "CVE-2026-145459": {
     "cve": "CVE-2026-145459",
-    "produto": "",
-    "titulo": "",
+    "produto": "Apple iOS and iPadOS",
+    "titulo": "Apple iOS and iPadOS SQL Injection Vulnerability",
     "cvss": 7.0,
     "prioridade": "P2",
     "elegivel_por": [
-      "zero-day"
+      "zero-day",
+      "KEV"
     ],
     "zero_day": true,
-    "kev": null,
+    "kev": {
+      "adicionado": "2026-12-22",
+      "prazo": "2026-12-25",
+      "ransomware": "Unknown"
+    },
     "primeira_vez": "2026-12-21T21:18:02Z",
     "primeira_noticia": "2026-12-22T02:39:40Z",
     "publicado_nvd": "2026-12-21T21:18:02Z",
@@ -2166,6 +2186,11 @@
         "publicado": "2026-12-21T21:18:02Z"
       },
       {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
+        "publicado": "2026-12-22"
+      },
+      {
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
         "publicado": "2026-12-22T02:39:40Z"
@@ -2174,6 +2199,11 @@
         "nome": "SecurityWeek",
         "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
         "publicado": "2026-12-22T07:06:58Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-22T12:00:00Z"
       }
     ],
     "prioridade_max": "P2"
