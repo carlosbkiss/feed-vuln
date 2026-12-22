@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T02:41:14Z",
+  "atualizado": "2026-12-22T17:58:45Z",
   "itens": [
     {
       "cve": "CVE-2026-146888",
@@ -72,9 +72,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0408,
-        "percentil": 0.9123,
-        "data": "2026-12-21"
+        "score": 0.0384,
+        "percentil": 0.907,
+        "data": "2026-12-22"
       }
     },
     {
@@ -140,9 +140,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0209,
-        "percentil": 0.8269,
-        "data": "2026-12-21"
+        "score": 0.0245,
+        "percentil": 0.8528,
+        "data": "2026-12-22"
       }
     },
     {
@@ -196,8 +196,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0158,
-        "percentil": 0.7691,
-        "data": "2026-12-21"
+        "percentil": 0.7693,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -284,9 +284,9 @@
         "checado": "2026-12-21T20:16:14Z"
       },
       "epss": {
-        "score": 0.0271,
-        "percentil": 0.8681,
-        "data": "2026-12-21"
+        "score": 0.0287,
+        "percentil": 0.8758,
+        "data": "2026-12-22"
       }
     },
     {
@@ -364,8 +364,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0278,
-        "percentil": 0.8716,
-        "data": "2026-12-21"
+        "percentil": 0.8717,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -461,8 +461,8 @@
       },
       "epss": {
         "score": 0.0985,
-        "percentil": 0.9579,
-        "data": "2026-12-21"
+        "percentil": 0.958,
+        "data": "2026-12-22"
       }
     },
     {
@@ -549,8 +549,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0434,
-        "percentil": 0.9169,
-        "data": "2026-12-21"
+        "percentil": 0.917,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 2,
@@ -642,7 +642,7 @@
       "epss": {
         "score": 0.1061,
         "percentil": 0.9602,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 4,
@@ -726,7 +726,7 @@
       "epss": {
         "score": 0.7592,
         "percentil": 0.9954,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 8,
@@ -829,8 +829,8 @@
       },
       "epss": {
         "score": 0.1018,
-        "percentil": 0.9589,
-        "data": "2026-12-21"
+        "percentil": 0.959,
+        "data": "2026-12-22"
       }
     },
     {
@@ -912,8 +912,8 @@
       },
       "epss": {
         "score": 0.051,
-        "percentil": 0.9278,
-        "data": "2026-12-21"
+        "percentil": 0.9279,
+        "data": "2026-12-22"
       }
     },
     {
@@ -988,8 +988,8 @@
       },
       "epss": {
         "score": 0.1386,
-        "percentil": 0.9671,
-        "data": "2026-12-21"
+        "percentil": 0.9672,
+        "data": "2026-12-22"
       }
     },
     {
@@ -1206,7 +1206,7 @@
       "epss": {
         "score": 0.9984,
         "percentil": 0.9996,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 279,
@@ -1274,7 +1274,7 @@
       "epss": {
         "score": 0.3409,
         "percentil": 0.9848,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 1,
@@ -1367,7 +1367,7 @@
       "epss": {
         "score": 0.685,
         "percentil": 0.9936,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 2,
@@ -1477,7 +1477,7 @@
       "epss": {
         "score": 0.5948,
         "percentil": 0.9916,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 8,
@@ -1560,8 +1560,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.8605,
-        "percentil": 0.9973,
-        "data": "2026-12-21"
+        "percentil": 0.9974,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 2,
@@ -1652,8 +1652,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.013,
-        "percentil": 0.7208,
-        "data": "2026-12-21"
+        "percentil": 0.7211,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 1,
@@ -1721,7 +1721,7 @@
       "epss": {
         "score": 0.1049,
         "percentil": 0.9599,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -1796,8 +1796,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0144,
-        "percentil": 0.7472,
-        "data": "2026-12-21"
+        "percentil": 0.7474,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -1864,8 +1864,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0163,
-        "percentil": 0.7756,
-        "data": "2026-12-21"
+        "percentil": 0.7759,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 1,
@@ -1927,8 +1927,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0086,
-        "percentil": 0.6033,
-        "data": "2026-12-21"
+        "percentil": 0.6035,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -1995,8 +1995,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.016,
-        "percentil": 0.7717,
-        "data": "2026-12-21"
+        "percentil": 0.7719,
+        "data": "2026-12-22"
       },
       "cvss": 10.0,
       "cvss_versao": "3.1",
@@ -2070,7 +2070,7 @@
       "epss": {
         "score": 0.997,
         "percentil": 0.9995,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 140,
@@ -2132,8 +2132,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0445,
-        "percentil": 0.9188,
-        "data": "2026-12-21"
+        "percentil": 0.9189,
+        "data": "2026-12-22"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -2201,7 +2201,7 @@
       "epss": {
         "score": 0.2001,
         "percentil": 0.9757,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -2273,8 +2273,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0189,
-        "percentil": 0.8074,
-        "data": "2026-12-21"
+        "percentil": 0.8076,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -2337,7 +2337,7 @@
       "epss": {
         "score": 0.9984,
         "percentil": 0.9996,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -2401,8 +2401,8 @@
       "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
       "epss": {
         "score": 0.0098,
-        "percentil": 0.64,
-        "data": "2026-12-21"
+        "percentil": 0.6402,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 3,
@@ -2514,223 +2514,7 @@
       "epss": {
         "score": 0.9918,
         "percentil": 0.9993,
-        "data": "2026-12-21"
-      }
-    },
-    {
-      "cve": "CVE-2026-126124",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Ivanti Patches Critical Vulnerabilities in ITSM and Virtual Traffic Manager",
-          "link": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
-          "publicado": "2026-12-08T16:17:29Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-126124",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
-          "publicado": "2026-12-08T16:17:56Z",
-          "visto_em": "2026-12-17T17:14:00Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Ivanti Suspends Cloud IT Service Management After Security Incident",
-          "link": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
-          "publicado": "2026-12-21T17:06:00Z",
-          "visto_em": "2026-12-21T20:16:14Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "aguardando_nota_desde": "2026-12-08T16:17:29Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T16:17:29Z",
-      "primeira_noticia": "2026-12-08T16:17:29Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
-      "ultima_atividade": "2026-12-21T17:06:00Z",
-      "cvss": 10.0,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T16:17:56Z",
-      "resumo": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2…",
-      "nvd_checado_em": "2026-12-17T17:14:00Z",
-      "nota_chegou_em": "2026-12-17T17:14:00Z",
-      "exibido_em": "2026-12-17T17:14:00Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "epss": {
-        "score": 0.0386,
-        "percentil": 0.9073,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-22T02:41:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-141275",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Ivanti Patches Critical Vulnerabilities in ITSM and Virtual Traffic Manager",
-          "link": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
-          "publicado": "2026-12-08T16:17:29Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-141275",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275",
-          "publicado": "2026-12-08T16:17:57Z",
-          "visto_em": "2026-12-17T21:16:30Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "aguardando_nota_desde": "2026-12-08T16:17:29Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T16:17:29Z",
-      "primeira_noticia": "2026-12-08T16:17:29Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141275",
-      "ultima_atividade": "2026-12-08T16:17:57Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T16:17:57Z",
-      "resumo": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.",
-      "nvd_checado_em": "2026-12-17T21:16:30Z",
-      "nota_chegou_em": "2026-12-17T21:16:30Z",
-      "exibido_em": "2026-12-17T21:16:30Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "epss": {
-        "score": 0.0435,
-        "percentil": 0.917,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 1,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-141275.json",
-        "checado": "2026-12-21T20:16:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-118158",
-      "fontes": [
-        {
-          "id": "msrc",
-          "nome": "Microsoft Security Update Guide",
-          "titulo": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
-          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158",
-          "publicado": "2026-12-08T16:00:00Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-118158",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
-          "publicado": "2026-12-08T18:18:48Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
-          "link": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
-          "publicado": "2026-12-08T18:27:15Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T18:18:48Z",
-      "resumo": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-      "nvd_checado_em": "2026-12-09T07:41:58Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T16:00:00Z",
-      "primeira_noticia": "2026-12-08T16:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
-      "ultima_atividade": "2026-12-08T18:27:15Z",
-      "exibido_em": "2026-12-08T22:25:57Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
-      },
-      "epss": {
-        "score": 0.0554,
-        "percentil": 0.9322,
-        "data": "2026-12-21"
-      }
-    },
-    {
-      "cve": "CVE-2026-132573",
-      "fontes": [
-        {
-          "id": "msrc",
-          "nome": "Microsoft Security Update Guide",
-          "titulo": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
-          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
-          "publicado": "2026-12-08T16:00:00Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-132573",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573",
-          "publicado": "2026-12-08T18:22:04Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "cvss": 9.3,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T18:22:04Z",
-      "resumo": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-      "nvd_checado_em": "2026-12-09T07:41:58Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T16:00:00Z",
-      "primeira_noticia": "2026-12-08T16:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573",
-      "ultima_atividade": "2026-12-08T18:22:04Z",
-      "exibido_em": "2026-12-08T22:25:57Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
-      },
-      "epss": {
-        "score": 0.0102,
-        "percentil": 0.652,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       }
     },
     {
@@ -2834,63 +2618,12 @@
       "epss": {
         "score": 0.8079,
         "percentil": 0.9964,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 19,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json",
         "checado": "2026-12-22T02:41:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-126260",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-126260",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
-          "publicado": "2026-12-08T15:17:44Z",
-          "visto_em": "2026-12-20T16:10:35Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
-          "link": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
-          "publicado": "2026-12-09T14:52:14Z",
-          "visto_em": "2026-12-10T01:31:31Z"
-        }
-      ],
-      "detectado": "2026-12-10T01:31:31Z",
-      "aguardando_nota_desde": "2026-12-09T14:52:14Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T15:17:44Z",
-      "primeira_noticia": "2026-12-09T14:52:14Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
-      "ultima_atividade": "2026-12-09T14:52:14Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T15:17:44Z",
-      "resumo": "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an…",
-      "nvd_checado_em": "2026-12-20T16:10:35Z",
-      "nota_chegou_em": "2026-12-20T16:10:35Z",
-      "exibido_em": "2026-12-20T16:10:35Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "epss": {
-        "score": 0.0085,
-        "percentil": 0.6013,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
       }
     },
     {
@@ -2946,8 +2679,8 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.2781,
-        "percentil": 0.9818,
-        "data": "2026-12-21"
+        "percentil": 0.9819,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -2989,7 +2722,76 @@
       "exibido_em": "2026-12-22T02:41:14Z",
       "prioridade": "P2",
       "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "epss": {
+        "score": 0.0332,
+        "percentil": 0.8925,
+        "data": "2026-12-22"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-22T17:58:45Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-145459",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+          "publicado": "2026-12-21T21:18:02Z",
+          "visto_em": "2026-12-22T17:58:45Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "publicado": "2026-12-22T02:39:40Z",
+          "visto_em": "2026-12-22T17:58:45Z"
+        },
+        {
+          "id": "securityweek",
+          "nome": "SecurityWeek",
+          "titulo": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+          "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+          "publicado": "2026-12-22T07:06:58Z",
+          "visto_em": "2026-12-22T17:58:45Z"
+        }
+      ],
+      "detectado": "2026-12-22T17:58:45Z",
+      "zero_day": true,
+      "zero_day_motivo": "The Hacker News: exploração ativa relatada",
+      "cvss": 7.0,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-21T21:18:02Z",
+      "resumo": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a…",
+      "nvd_checado_em": "2026-12-22T17:58:45Z",
+      "elegivel_por": [
+        "zero-day"
+      ],
+      "primeira_vez": "2026-12-21T21:18:02Z",
+      "primeira_noticia": "2026-12-22T02:39:40Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "ultima_atividade": "2026-12-22T07:06:58Z",
+      "exibido_em": "2026-12-22T17:58:45Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0036,
+        "percentil": 0.3089,
+        "data": "2026-12-22"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-22T17:58:45Z"
+      }
     },
     {
       "cve": "CVE-2026-155911",
@@ -3029,7 +2831,7 @@
       "epss": {
         "score": 0.0072,
         "percentil": 0.5559,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       }
     },
     {
@@ -3069,8 +2871,8 @@
       },
       "epss": {
         "score": 0.023,
-        "percentil": 0.8423,
-        "data": "2026-12-21"
+        "percentil": 0.8425,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3135,9 +2937,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0165,
-        "percentil": 0.7784,
-        "data": "2026-12-21"
+        "score": 0.0149,
+        "percentil": 0.7551,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3202,9 +3004,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.034,
-        "percentil": 0.8949,
-        "data": "2026-12-21"
+        "score": 0.0316,
+        "percentil": 0.887,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3269,9 +3071,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0157,
-        "percentil": 0.7677,
-        "data": "2026-12-21"
+        "score": 0.0138,
+        "percentil": 0.7359,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3336,9 +3138,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0177,
-        "percentil": 0.7937,
-        "data": "2026-12-21"
+        "score": 0.0174,
+        "percentil": 0.79,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3403,9 +3205,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0329,
-        "percentil": 0.8914,
-        "data": "2026-12-21"
+        "score": 0.0313,
+        "percentil": 0.8857,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3470,9 +3272,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0064,
-        "percentil": 0.5241,
-        "data": "2026-12-21"
+        "score": 0.0057,
+        "percentil": 0.4865,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3512,8 +3314,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5864,
-        "data": "2026-12-21"
+        "percentil": 0.5865,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3553,8 +3355,8 @@
       },
       "epss": {
         "score": 0.0099,
-        "percentil": 0.642,
-        "data": "2026-12-21"
+        "percentil": 0.6422,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3589,8 +3391,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0069,
-        "percentil": 0.5462,
-        "data": "2026-12-21"
+        "percentil": 0.5461,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -3630,8 +3432,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0105,
-        "percentil": 0.6595,
-        "data": "2026-12-21"
+        "percentil": 0.6597,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -3704,9 +3506,9 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.035,
-        "percentil": 0.8979,
-        "data": "2026-12-21"
+        "score": 0.0346,
+        "percentil": 0.8968,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -3779,9 +3581,9 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0112,
-        "percentil": 0.6799,
-        "data": "2026-12-21"
+        "score": 0.01,
+        "percentil": 0.6463,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 1,
@@ -3868,8 +3670,8 @@
       },
       "epss": {
         "score": 0.0169,
-        "percentil": 0.7831,
-        "data": "2026-12-21"
+        "percentil": 0.7833,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3904,8 +3706,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0106,
-        "percentil": 0.6643,
-        "data": "2026-12-21"
+        "percentil": 0.6645,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
@@ -3950,8 +3752,8 @@
       },
       "epss": {
         "score": 0.0087,
-        "percentil": 0.6059,
-        "data": "2026-12-21"
+        "percentil": 0.6061,
+        "data": "2026-12-22"
       }
     },
     {
@@ -3991,8 +3793,8 @@
       },
       "epss": {
         "score": 0.0055,
-        "percentil": 0.4765,
-        "data": "2026-12-21"
+        "percentil": 0.4763,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4032,8 +3834,8 @@
       },
       "epss": {
         "score": 0.0114,
-        "percentil": 0.6828,
-        "data": "2026-12-21"
+        "percentil": 0.683,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4072,9 +3874,9 @@
         "checado": "2026-12-22T02:41:14Z"
       },
       "epss": {
-        "score": 0.0731,
-        "percentil": 0.9466,
-        "data": "2026-12-21"
+        "score": 0.5064,
+        "percentil": 0.9897,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4114,8 +3916,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5879,
-        "data": "2026-12-21"
+        "percentil": 0.5881,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4156,7 +3958,7 @@
       "epss": {
         "score": 0.0064,
         "percentil": 0.5224,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       }
     },
     {
@@ -4197,7 +3999,7 @@
       "epss": {
         "score": 0.0074,
         "percentil": 0.5637,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       }
     },
     {
@@ -4238,7 +4040,7 @@
       "epss": {
         "score": 0.0074,
         "percentil": 0.5637,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       }
     },
     {
@@ -4278,8 +4080,8 @@
       },
       "epss": {
         "score": 0.0078,
-        "percentil": 0.5765,
-        "data": "2026-12-21"
+        "percentil": 0.5766,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4319,8 +4121,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5879,
-        "data": "2026-12-21"
+        "percentil": 0.588,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4361,7 +4163,7 @@
       "epss": {
         "score": 0.0074,
         "percentil": 0.5637,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       }
     },
     {
@@ -4401,8 +4203,8 @@
       },
       "epss": {
         "score": 0.0044,
-        "percentil": 0.3947,
-        "data": "2026-12-21"
+        "percentil": 0.3944,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4442,8 +4244,8 @@
       },
       "epss": {
         "score": 0.0028,
-        "percentil": 0.2135,
-        "data": "2026-12-21"
+        "percentil": 0.2131,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4483,8 +4285,8 @@
       },
       "epss": {
         "score": 0.0081,
-        "percentil": 0.5879,
-        "data": "2026-12-21"
+        "percentil": 0.5881,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4524,8 +4326,8 @@
       },
       "epss": {
         "score": 0.0051,
-        "percentil": 0.4529,
-        "data": "2026-12-21"
+        "percentil": 0.4526,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4565,8 +4367,8 @@
       },
       "epss": {
         "score": 0.0184,
-        "percentil": 0.8015,
-        "data": "2026-12-21"
+        "percentil": 0.8017,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4606,8 +4408,8 @@
       },
       "epss": {
         "score": 0.0229,
-        "percentil": 0.842,
-        "data": "2026-12-21"
+        "percentil": 0.8422,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4642,8 +4444,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0191,
-        "percentil": 0.809,
-        "data": "2026-12-21"
+        "percentil": 0.8092,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 1,
@@ -4688,8 +4490,8 @@
       },
       "epss": {
         "score": 0.0332,
-        "percentil": 0.8924,
-        "data": "2026-12-21"
+        "percentil": 0.8925,
+        "data": "2026-12-22"
       }
     },
     {
@@ -4734,172 +4536,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0126,
-        "percentil": 0.7112,
-        "data": "2026-12-21"
+        "percentil": 0.7114,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
         "link": null,
         "checado": "2026-12-21T20:16:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-122851",
-      "fontes": [
-        {
-          "id": "msrc",
-          "nome": "Microsoft Security Update Guide",
-          "titulo": "CVE-2026-122851 Windows DNS Elevation of Privilege Vulnerability",
-          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122851",
-          "publicado": "2026-12-08T16:00:00Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-122851",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
-          "publicado": "2026-12-08T18:19:45Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T18:19:45Z",
-      "resumo": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
-      "nvd_checado_em": "2026-12-08T22:25:57Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T16:00:00Z",
-      "primeira_noticia": "2026-12-08T16:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
-      "ultima_atividade": "2026-12-08T18:19:45Z",
-      "exibido_em": "2026-12-08T22:25:57Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
-      },
-      "epss": {
-        "score": 0.0097,
-        "percentil": 0.6387,
-        "data": "2026-12-21"
-      }
-    },
-    {
-      "cve": "CVE-2026-135353",
-      "fontes": [
-        {
-          "id": "msrc",
-          "nome": "Microsoft Security Update Guide",
-          "titulo": "CVE-2026-135353 Windows OLE Remote Code Execution Vulnerability",
-          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353",
-          "publicado": "2026-12-08T16:00:00Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-135353",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
-          "publicado": "2026-12-08T18:22:35Z",
-          "visto_em": "2026-12-19T23:53:37Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
-          "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
-          "publicado": "2026-12-09T05:15:30Z",
-          "visto_em": "2026-12-09T07:41:58Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "aguardando_nota_desde": "2026-12-08T16:00:00Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T16:00:00Z",
-      "primeira_noticia": "2026-12-08T16:00:00Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
-      "ultima_atividade": "2026-12-09T05:15:30Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T18:22:35Z",
-      "resumo": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
-      "nvd_checado_em": "2026-12-19T23:53:37Z",
-      "nota_chegou_em": "2026-12-19T23:53:37Z",
-      "exibido_em": "2026-12-19T23:53:37Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0559,
-        "percentil": 0.9328,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-21T20:16:14Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-120164",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-120164",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
-          "publicado": "2026-12-08T07:17:38Z",
-          "visto_em": "2026-12-18T16:47:37Z"
-        },
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
-          "link": "https://cybersecuritynews.com/sap-released-security-updates/",
-          "publicado": "2026-12-08T14:19:01Z",
-          "visto_em": "2026-12-08T22:25:57Z"
-        }
-      ],
-      "detectado": "2026-12-08T22:25:57Z",
-      "aguardando_nota_desde": "2026-12-08T14:19:01Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-08T07:17:38Z",
-      "primeira_noticia": "2026-12-08T14:19:01Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
-      "ultima_atividade": "2026-12-08T14:19:01Z",
-      "cvss": 10.0,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-08T07:17:38Z",
-      "resumo": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication.…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
-      "nota_chegou_em": "2026-12-18T16:47:37Z",
-      "exibido_em": "2026-12-18T16:47:37Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0124,
-        "percentil": 0.7086,
-        "data": "2026-12-21"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-22T02:41:14Z"
       }
     },
     {
@@ -4968,8 +4611,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0266,
-        "percentil": 0.8652,
-        "data": "2026-12-21"
+        "percentil": 0.8653,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 1,
@@ -5051,13 +4694,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0067,
-        "percentil": 0.5359,
-        "data": "2026-12-21"
+        "percentil": 0.5358,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-52910.json",
-        "checado": "2026-12-19T00:31:41Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5114,7 +4757,7 @@
       "epss": {
         "score": 0.2579,
         "percentil": 0.9807,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "cvss": 6.5,
       "cvss_versao": "3.1",
@@ -5124,7 +4767,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5180,8 +4823,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0351,
-        "percentil": 0.898,
-        "data": "2026-12-21"
+        "percentil": 0.8981,
+        "data": "2026-12-22"
       },
       "cvss": 6.9,
       "cvss_versao": "4.0",
@@ -5191,7 +4834,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5248,7 +4891,7 @@
       "epss": {
         "score": 0.9881,
         "percentil": 0.9993,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "cvss": 7.6,
       "cvss_versao": "3.1",
@@ -5258,7 +4901,7 @@
       "poc": {
         "qtd": 6,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-4123.json",
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5315,7 +4958,7 @@
       "epss": {
         "score": 0.1714,
         "percentil": 0.9724,
-        "data": "2026-12-21"
+        "data": "2026-12-22"
       },
       "cvss": 6.9,
       "cvss_versao": "4.0",
@@ -5325,7 +4968,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5381,8 +5024,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0206,
-        "percentil": 0.8236,
-        "data": "2026-12-21"
+        "percentil": 0.8238,
+        "data": "2026-12-22"
       },
       "cvss": 6.1,
       "cvss_versao": "3.1",
@@ -5392,7 +5035,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-18T16:47:37Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5453,13 +5096,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0225,
-        "percentil": 0.8385,
-        "data": "2026-12-21"
+        "percentil": 0.8387,
+        "data": "2026-12-22"
       },
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-19T00:31:41Z"
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-32793.json",
+        "checado": "2026-12-22T17:58:45Z"
       }
     },
     {
@@ -5520,17 +5163,23 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.028,
-        "percentil": 0.8723,
-        "data": "2026-12-21"
+        "percentil": 0.8725,
+        "data": "2026-12-22"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-19T15:54:58Z"
+        "checado": "2026-12-22T17:58:45Z"
       }
     }
   ],
   "sem_cve": [
+    {
+      "fonte": "BleepingComputer",
+      "titulo": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "publicado": "2026-12-22T10:05:05Z"
+    },
     {
       "fonte": "BleepingComputer",
       "titulo": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -5668,12 +5317,6 @@
       "titulo": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
       "publicado": "2026-12-08T19:03:53Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "publicado": "2026-12-08T11:35:20Z"
     }
   ]
 }

@@ -1148,7 +1148,7 @@
     "exibido_em": "2026-12-16T05:02:52Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0731,
+    "epss_max": 0.5064,
     "poc_qtd": 12,
     "fontes": [
       {
@@ -1337,7 +1337,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0271,
+    "epss_max": 0.0287,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -2140,6 +2140,44 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-145459": {
+    "cve": "CVE-2026-145459",
+    "produto": "",
+    "titulo": "",
+    "cvss": 7.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day"
+    ],
+    "zero_day": true,
+    "kev": null,
+    "primeira_vez": "2026-12-21T21:18:02Z",
+    "primeira_noticia": "2026-12-22T02:39:40Z",
+    "publicado_nvd": "2026-12-21T21:18:02Z",
+    "exibido_em": "2026-12-22T17:58:45Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0036,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+        "publicado": "2026-12-21T21:18:02Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "publicado": "2026-12-22T02:39:40Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+        "publicado": "2026-12-22T07:06:58Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-145693": {
     "cve": "CVE-2026-145693",
     "produto": "Microsoft Exchange Server",
@@ -2430,7 +2468,7 @@
     "exibido_em": "2026-12-18T21:09:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0209,
+    "epss_max": 0.0245,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3203,8 +3241,8 @@
     "exibido_em": "2026-12-22T02:41:14Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
-    "poc_qtd": null,
+    "epss_max": 0.0332,
+    "poc_qtd": 0,
     "fontes": [
       {
         "nome": "NVD",
