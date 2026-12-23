@@ -724,6 +724,50 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-125615": {
+    "cve": "CVE-2026-125615",
+    "produto": "Six Apart Movable Type",
+    "titulo": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-23",
+      "prazo": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-01T08:17:13Z",
+    "primeira_noticia": "2026-12-23T12:00:00Z",
+    "publicado_nvd": "2026-12-01T08:17:13Z",
+    "exibido_em": "2026-12-23T23:44:10Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.2641,
+    "poc_qtd": 2,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "publicado": "2026-12-01T08:17:13Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
+        "publicado": "2026-12-23"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-23T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-126124": {
     "cve": "CVE-2026-126124",
     "produto": "",
@@ -1597,7 +1641,7 @@
     "aguardando_nota_desde": "2026-12-16T12:26:43Z",
     "nota_chegou_em": "2026-12-23T17:54:47Z",
     "epss_max": 0.0085,
-    "poc_qtd": null,
+    "poc_qtd": 0,
     "fontes": [
       {
         "nome": "NVD",
@@ -1697,6 +1741,39 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137661",
         "publicado": "2026-12-17T19:18:15Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-138046": {
+    "cve": "CVE-2026-138046",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-15T18:17:53Z",
+    "primeira_noticia": "2026-12-16T12:26:43Z",
+    "publicado_nvd": "2026-12-15T18:17:53Z",
+    "exibido_em": "2026-12-23T23:44:10Z",
+    "aguardando_nota_desde": "2026-12-16T12:26:43Z",
+    "nota_chegou_em": "2026-12-23T23:44:10Z",
+    "epss_max": 0.01,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138046",
+        "publicado": "2026-12-15T18:17:53Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+        "publicado": "2026-12-16T12:26:43Z"
       }
     ],
     "prioridade_max": "P2"
@@ -1823,6 +1900,39 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-140028": {
+    "cve": "CVE-2026-140028",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-15T18:17:53Z",
+    "primeira_noticia": "2026-12-16T12:26:43Z",
+    "publicado_nvd": "2026-12-15T18:17:53Z",
+    "exibido_em": "2026-12-23T23:44:10Z",
+    "aguardando_nota_desde": "2026-12-16T12:26:43Z",
+    "nota_chegou_em": "2026-12-23T23:44:10Z",
+    "epss_max": 0.003,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140028",
+        "publicado": "2026-12-15T18:17:53Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+        "publicado": "2026-12-16T12:26:43Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-141110": {
     "cve": "CVE-2026-141110",
@@ -2241,6 +2351,49 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-144980": {
+    "cve": "CVE-2026-144980",
+    "produto": "Six Apart Movable Type",
+    "titulo": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "cvss": 8.7,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-23",
+      "prazo": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-23T00:00:00Z",
+    "primeira_noticia": "2026-12-23T12:00:00Z",
+    "publicado_nvd": "2026-12-23T06:18:08Z",
+    "exibido_em": "2026-12-23T23:44:10Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0076,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
+        "publicado": "2026-12-23"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+        "publicado": "2026-12-23T06:18:08Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-23T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-145025": {
     "cve": "CVE-2026-145025",
     "produto": "",
@@ -2292,7 +2445,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0057,
-    "poc_qtd": 0,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -3397,6 +3550,93 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
         "publicado": "2026-12-18T21:18:27Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-156441": {
+    "cve": "CVE-2026-156441",
+    "produto": "Quantum CatDV",
+    "titulo": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "cvss": 9.1,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-23",
+      "prazo": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-21T15:38:26Z",
+    "primeira_noticia": "2026-12-23T12:00:00Z",
+    "publicado_nvd": "2026-12-21T15:38:26Z",
+    "exibido_em": "2026-12-23T23:44:10Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0082,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+        "publicado": "2026-12-21T15:38:26Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
+        "publicado": "2026-12-23"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-23T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-156442": {
+    "cve": "CVE-2026-156442",
+    "produto": "Quantum CatDV",
+    "titulo": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "cvss": 8.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-23",
+      "prazo": "2026-12-26",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-21T15:38:27Z",
+    "primeira_noticia": "2026-12-23T12:00:00Z",
+    "publicado_nvd": "2026-12-21T15:38:27Z",
+    "exibido_em": "2026-12-23T23:44:10Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0046,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+        "publicado": "2026-12-21T15:38:27Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+        "publicado": "2026-12-23"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-23T12:00:00Z"
       }
     ],
     "prioridade_max": "P2"

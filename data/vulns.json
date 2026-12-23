@@ -1,6 +1,74 @@
 {
-  "atualizado": "2026-12-23T17:54:47Z",
+  "atualizado": "2026-12-23T23:44:10Z",
   "itens": [
+    {
+      "cve": "CVE-2026-156441",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-156441",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+          "publicado": "2026-12-21T15:38:26Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
+          "publicado": "2026-12-23",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-23T12:00:00Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        }
+      ],
+      "detectado": "2026-12-23T23:44:10Z",
+      "kev": {
+        "adicionado": "2026-12-23",
+        "prazo": "2026-12-26",
+        "ransomware": "Unknown"
+      },
+      "produto": "Quantum CatDV",
+      "titulo": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "resumo": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the…",
+      "cvss": 9.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-21T15:38:26Z",
+      "nvd_checado_em": "2026-12-23T23:44:10Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-21T15:38:26Z",
+      "primeira_noticia": "2026-12-23T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "ultima_atividade": "2026-12-23T12:00:00Z",
+      "exibido_em": "2026-12-23T23:44:10Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0082,
+        "percentil": 0.591,
+        "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json",
+        "checado": "2026-12-23T23:44:10Z"
+      }
+    },
     {
       "cve": "CVE-2026-146888",
       "fontes": [
@@ -1416,6 +1484,74 @@
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "escalado": true
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-125615",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+          "publicado": "2026-12-01T08:17:13Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Six Apart Movable Type OS Command Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
+          "publicado": "2026-12-23",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-23T12:00:00Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        }
+      ],
+      "detectado": "2026-12-23T23:44:10Z",
+      "kev": {
+        "adicionado": "2026-12-23",
+        "prazo": "2026-12-26",
+        "ransomware": "Unknown"
+      },
+      "produto": "Six Apart Movable Type",
+      "titulo": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "resumo": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "cvss": 9.8,
+      "cvss_versao": "3.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-01T08:17:13Z",
+      "nvd_checado_em": "2026-12-23T23:44:10Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-01T08:17:13Z",
+      "primeira_noticia": "2026-12-23T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "ultima_atividade": "2026-12-23T12:00:00Z",
+      "exibido_em": "2026-12-23T23:44:10Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.2641,
+        "percentil": 0.9811,
+        "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 2,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125615.json",
+        "checado": "2026-12-23T23:44:10Z"
+      }
     },
     {
       "cve": "CVE-2026-140097",
@@ -2899,6 +3035,73 @@
       "nvd_checado_em": "2026-12-17T01:47:21Z"
     },
     {
+      "cve": "CVE-2026-144980",
+      "fontes": [
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
+          "publicado": "2026-12-23",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-144980",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+          "publicado": "2026-12-23T06:18:08Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-23T12:00:00Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        }
+      ],
+      "detectado": "2026-12-23T23:44:10Z",
+      "kev": {
+        "adicionado": "2026-12-23",
+        "prazo": "2026-12-26",
+        "ransomware": "Unknown"
+      },
+      "produto": "Six Apart Movable Type",
+      "titulo": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "resumo": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "cvss": 8.7,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-23T06:18:08Z",
+      "nvd_checado_em": "2026-12-23T23:44:10Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-23T00:00:00Z",
+      "primeira_noticia": "2026-12-23T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "ultima_atividade": "2026-12-23T12:00:00Z",
+      "exibido_em": "2026-12-23T23:44:10Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0076,
+        "percentil": 0.5719,
+        "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-23T23:44:10Z"
+      }
+    },
+    {
       "cve": "CVE-2026-156590",
       "fontes": [
         {
@@ -2936,7 +3139,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -3010,9 +3213,9 @@
         "data": "2026-12-23"
       },
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "qtd": 2,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json",
+        "checado": "2026-12-23T23:44:10Z"
       },
       "kev": {
         "adicionado": "2026-12-22",
@@ -3021,6 +3224,73 @@
       },
       "produto": "Apple iOS and iPadOS",
       "titulo": "Apple iOS and iPadOS SQL Injection Vulnerability"
+    },
+    {
+      "cve": "CVE-2026-156442",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-156442",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+          "publicado": "2026-12-21T15:38:27Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+          "publicado": "2026-12-23",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-23T12:00:00Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        }
+      ],
+      "detectado": "2026-12-23T23:44:10Z",
+      "kev": {
+        "adicionado": "2026-12-23",
+        "prazo": "2026-12-26",
+        "ransomware": "Unknown"
+      },
+      "produto": "Quantum CatDV",
+      "titulo": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "resumo": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "cvss": 8.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2026-12-21T15:38:27Z",
+      "nvd_checado_em": "2026-12-23T23:44:10Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-21T15:38:27Z",
+      "primeira_noticia": "2026-12-23T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "ultima_atividade": "2026-12-23T12:00:00Z",
+      "exibido_em": "2026-12-23T23:44:10Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0046,
+        "percentil": 0.4126,
+        "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-23T23:44:10Z"
+      }
     },
     {
       "cve": "CVE-2026-155911",
@@ -4601,6 +4871,108 @@
       }
     },
     {
+      "cve": "CVE-2026-138046",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-138046",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138046",
+          "publicado": "2026-12-15T18:17:53Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+          "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+          "publicado": "2026-12-16T12:26:43Z",
+          "visto_em": "2026-12-16T20:18:35Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "aguardando_nota_desde": "2026-12-16T12:26:43Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T18:17:53Z",
+      "primeira_noticia": "2026-12-16T12:26:43Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138046",
+      "ultima_atividade": "2026-12-16T12:26:43Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T18:17:53Z",
+      "resumo": "Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.1…",
+      "nvd_checado_em": "2026-12-23T23:44:10Z",
+      "nota_chegou_em": "2026-12-23T23:44:10Z",
+      "exibido_em": "2026-12-23T23:44:10Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "epss": {
+        "score": 0.01,
+        "percentil": 0.6474,
+        "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138046.json",
+        "checado": "2026-12-23T23:44:10Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-140028",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-140028",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140028",
+          "publicado": "2026-12-15T18:17:53Z",
+          "visto_em": "2026-12-23T23:44:10Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+          "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+          "publicado": "2026-12-16T12:26:43Z",
+          "visto_em": "2026-12-16T20:18:35Z"
+        }
+      ],
+      "detectado": "2026-12-16T20:18:35Z",
+      "aguardando_nota_desde": "2026-12-16T12:26:43Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-15T18:17:53Z",
+      "primeira_noticia": "2026-12-16T12:26:43Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140028",
+      "ultima_atividade": "2026-12-16T12:26:43Z",
+      "cvss": 9.1,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-15T18:17:53Z",
+      "resumo": "Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted cluster messages to be processed when TLS encryption and multicast membership was configured.\n\n\n\nThis issue affects…",
+      "nvd_checado_em": "2026-12-23T23:44:10Z",
+      "nota_chegou_em": "2026-12-23T23:44:10Z",
+      "exibido_em": "2026-12-23T23:44:10Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "epss": {
+        "score": 0.003,
+        "percentil": 0.2404,
+        "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-23T23:44:10Z"
+      }
+    },
+    {
       "cve": "CVE-2026-137115",
       "fontes": [
         {
@@ -4644,6 +5016,11 @@
         "score": 0.0085,
         "percentil": 0.6027,
         "data": "2026-12-23"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -4892,7 +5269,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23871.json",
-        "checado": "2026-12-22T02:41:14Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -4975,7 +5352,7 @@
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-52910.json",
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5042,7 +5419,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5109,7 +5486,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5176,7 +5553,7 @@
       "poc": {
         "qtd": 6,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-4123.json",
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5243,7 +5620,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5310,7 +5687,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5377,7 +5754,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-32793.json",
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     },
     {
@@ -5444,7 +5821,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-22T17:58:45Z"
+        "checado": "2026-12-23T23:44:10Z"
       }
     }
   ],
