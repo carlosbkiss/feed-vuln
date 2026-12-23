@@ -1159,6 +1159,44 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-129922": {
+    "cve": "CVE-2026-129922",
+    "produto": "",
+    "titulo": "",
+    "cvss": 8.7,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "zero-day"
+    ],
+    "zero_day": true,
+    "kev": null,
+    "primeira_vez": "2026-12-17T20:18:02Z",
+    "primeira_noticia": "2026-12-18T09:28:13Z",
+    "publicado_nvd": "2026-12-17T20:18:02Z",
+    "exibido_em": "2026-12-23T17:54:47Z",
+    "aguardando_nota_desde": "2026-12-18T09:28:13Z",
+    "nota_chegou_em": "2026-12-23T17:54:47Z",
+    "epss_max": 0.0091,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129922",
+        "publicado": "2026-12-17T20:18:02Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
+        "publicado": "2026-12-18T09:28:13Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
+        "publicado": "2026-12-23T11:25:13Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-131524": {
     "cve": "CVE-2026-131524",
     "produto": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
@@ -1401,6 +1439,44 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-133518": {
+    "cve": "CVE-2026-133518",
+    "produto": "",
+    "titulo": "",
+    "cvss": 6.9,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "zero-day"
+    ],
+    "zero_day": true,
+    "kev": null,
+    "primeira_vez": "2026-12-17T20:18:07Z",
+    "primeira_noticia": "2026-12-18T09:28:13Z",
+    "publicado_nvd": "2026-12-17T20:18:07Z",
+    "exibido_em": "2026-12-23T17:54:47Z",
+    "aguardando_nota_desde": "2026-12-18T09:28:13Z",
+    "nota_chegou_em": "2026-12-23T17:54:47Z",
+    "epss_max": 0.01,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133518",
+        "publicado": "2026-12-17T20:18:07Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
+        "publicado": "2026-12-18T09:28:13Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
+        "publicado": "2026-12-23T11:25:13Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
   "CVE-2026-135353": {
     "cve": "CVE-2026-135353",
     "produto": "",
@@ -1502,6 +1578,39 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-137115": {
+    "cve": "CVE-2026-137115",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-15T18:17:52Z",
+    "primeira_noticia": "2026-12-16T12:26:43Z",
+    "publicado_nvd": "2026-12-15T18:17:52Z",
+    "exibido_em": "2026-12-23T17:54:47Z",
+    "aguardando_nota_desde": "2026-12-16T12:26:43Z",
+    "nota_chegou_em": "2026-12-23T17:54:47Z",
+    "epss_max": 0.0085,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137115",
+        "publicado": "2026-12-15T18:17:52Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+        "publicado": "2026-12-16T12:26:43Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-137330": {
     "cve": "CVE-2026-137330",
@@ -1615,7 +1724,7 @@
     "exibido_em": "2026-12-18T16:47:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0158,
+    "epss_max": 0.0284,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1642,6 +1751,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-22T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
+        "publicado": "2026-12-23T11:25:13Z"
       }
     ],
     "prioridade_max": "P0"
@@ -2177,7 +2291,7 @@
     "exibido_em": "2026-12-22T17:58:45Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0036,
+    "epss_max": 0.0057,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2295,7 +2409,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-17T01:47:21Z",
     "epss_max": 0.8079,
-    "poc_qtd": 19,
+    "poc_qtd": 20,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -2697,6 +2811,39 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-151084": {
+    "cve": "CVE-2026-151084",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-13T23:18:12Z",
+    "primeira_noticia": "2026-12-16T11:24:34Z",
+    "publicado_nvd": "2026-12-13T23:18:12Z",
+    "exibido_em": "2026-12-23T17:54:47Z",
+    "aguardando_nota_desde": "2026-12-16T11:24:34Z",
+    "nota_chegou_em": "2026-12-23T17:54:47Z",
+    "epss_max": 0.0119,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151084",
+        "publicado": "2026-12-13T23:18:12Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "publicado": "2026-12-16T11:24:34Z"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-151342": {
     "cve": "CVE-2026-151342",
