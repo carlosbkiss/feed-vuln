@@ -455,6 +455,40 @@
     ],
     "prioridade_max": "P1"
   },
+  "CVE-2026-107101": {
+    "cve": "CVE-2026-107101",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.2,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9"
+    ],
+    "zero_day": true,
+    "kev": null,
+    "primeira_vez": "2026-12-14T20:18:33Z",
+    "primeira_noticia": "2026-12-24T09:24:16Z",
+    "publicado_nvd": "2026-12-14T20:18:33Z",
+    "exibido_em": "2026-12-24T17:46:59Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.007,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+        "publicado": "2026-12-14T20:18:33Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "publicado": "2026-12-24T09:24:16Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-118158": {
     "cve": "CVE-2026-118158",
     "produto": "",
@@ -747,7 +781,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.2641,
+    "epss_max": 0.7463,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -1265,7 +1299,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0985,
-    "poc_qtd": 5,
+    "poc_qtd": 7,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -1583,7 +1617,7 @@
     "aguardando_nota_desde": "2026-12-03T06:44:42Z",
     "nota_chegou_em": "2026-12-08T22:25:57Z",
     "epss_max": 0.685,
-    "poc_qtd": 2,
+    "poc_qtd": 3,
     "fontes": [
       {
         "nome": "NVD",
@@ -2373,7 +2407,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0076,
+    "epss_max": 0.0117,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3254,7 +3288,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0169,
+    "epss_max": 0.113,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -3577,7 +3611,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0082,
+    "epss_max": 0.014,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3594,6 +3628,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-23T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "publicado": "2026-12-24T05:48:28Z"
       }
     ],
     "prioridade_max": "P0"
@@ -3620,7 +3659,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0046,
+    "epss_max": 0.0087,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3665,6 +3704,62 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
         "publicado": "2026-12-22T02:19:13Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-159152": {
+    "cve": "CVE-2026-159152",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-24T00:19:20Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-24T00:19:20Z",
+    "exibido_em": "2026-12-24T17:46:59Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0087,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+        "publicado": "2026-12-24T00:19:20Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-159443": {
+    "cve": "CVE-2026-159443",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-24T14:19:41Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-24T14:19:41Z",
+    "exibido_em": "2026-12-24T17:46:59Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
+        "publicado": "2026-12-24T14:19:41Z"
       }
     ],
     "prioridade_max": "P2"
