@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T17:46:59Z",
+  "atualizado": "2026-12-24T23:28:25Z",
   "itens": [
     {
       "cve": "CVE-2026-156441",
@@ -145,7 +145,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0384,
@@ -213,7 +213,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0245,
@@ -303,7 +303,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "kev": {
         "adicionado": "2026-12-22",
@@ -959,7 +959,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142119.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -1314,7 +1314,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -1755,7 +1755,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -1892,7 +1892,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-38474.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -2096,7 +2096,79 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-159562",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-159562",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+          "publicado": "2026-12-24T21:18:05Z",
+          "visto_em": "2026-12-24T23:28:25Z"
+        }
+      ],
+      "detectado": "2026-12-24T23:28:25Z",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-24T21:18:05Z",
+      "resumo": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not…",
+      "nvd_checado_em": "2026-12-24T23:28:25Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-24T21:18:05Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+      "ultima_atividade": "2026-12-24T21:18:05Z",
+      "exibido_em": "2026-12-24T23:28:25Z",
+      "prioridade": "P1",
+      "regra": "CVSS ≥ 9 em borda/acesso",
+      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-24T23:28:25Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-159564",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-159564",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+          "publicado": "2026-12-24T21:18:05Z",
+          "visto_em": "2026-12-24T23:28:25Z"
+        }
+      ],
+      "detectado": "2026-12-24T23:28:25Z",
+      "cvss": 9.9,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-24T21:18:05Z",
+      "resumo": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload…",
+      "nvd_checado_em": "2026-12-24T23:28:25Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-24T21:18:05Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+      "ultima_atividade": "2026-12-24T21:18:05Z",
+      "exibido_em": "2026-12-24T23:28:25Z",
+      "prioridade": "P1",
+      "regra": "CVSS ≥ 9 em borda/acesso",
+      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -2157,7 +2229,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -2218,7 +2290,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -2269,7 +2341,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -2483,9 +2555,9 @@
         "data": "2026-12-24"
       },
       "poc": {
-        "qtd": 20,
+        "qtd": 21,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -2573,7 +2645,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-24T14:19:41Z",
       "resumo": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and…",
-      "nvd_checado_em": "2026-12-24T17:46:59Z",
+      "nvd_checado_em": "2026-12-24T23:28:25Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2609,7 +2681,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-24T00:19:20Z",
       "resumo": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default…",
-      "nvd_checado_em": "2026-12-24T17:46:59Z",
+      "nvd_checado_em": "2026-12-24T23:28:25Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -3031,7 +3103,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0149,
@@ -3098,7 +3170,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0316,
@@ -3165,7 +3237,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0138,
@@ -3232,7 +3304,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0174,
@@ -3299,7 +3371,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0313,
@@ -3366,7 +3438,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0057,
@@ -3494,7 +3566,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -3535,7 +3607,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -3610,7 +3682,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -3685,7 +3757,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -3809,7 +3881,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       }
     },
     {
@@ -3845,7 +3917,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0087,
@@ -3886,7 +3958,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0055,
@@ -3927,7 +3999,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0114,
@@ -3968,7 +4040,7 @@
       "poc": {
         "qtd": 12,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127507.json",
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.5064,
@@ -4009,7 +4081,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4050,7 +4122,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0064,
@@ -4091,7 +4163,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4132,7 +4204,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4173,7 +4245,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0078,
@@ -4214,7 +4286,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4255,7 +4327,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0074,
@@ -4296,7 +4368,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0044,
@@ -4337,7 +4409,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0028,
@@ -4378,7 +4450,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0081,
@@ -4419,7 +4491,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-23T17:54:47Z"
+        "checado": "2026-12-24T23:28:25Z"
       },
       "epss": {
         "score": 0.0051,
@@ -5287,12 +5359,6 @@
       "titulo": "Python Library With 8 Million Daily Downloads Has Unpatched Flaws Allowing Hackers to Take Over Apps",
       "link": "https://cybersecuritynews.com/python-json-library-orjson-flaws/",
       "publicado": "2026-12-11T03:20:19Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "publicado": "2026-12-10T20:18:19Z"
     }
   ]
 }

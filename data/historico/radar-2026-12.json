@@ -2596,7 +2596,7 @@
     "aguardando_nota_desde": "2026-12-08T16:00:00Z",
     "nota_chegou_em": "2026-12-17T01:47:21Z",
     "epss_max": 0.8079,
-    "poc_qtd": 20,
+    "poc_qtd": 21,
     "fontes": [
       {
         "nome": "Microsoft Security Update Guide",
@@ -3763,6 +3763,62 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-159562": {
+    "cve": "CVE-2026-159562",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.9,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-24T21:18:05Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-24T21:18:05Z",
+    "exibido_em": "2026-12-24T23:28:25Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+        "publicado": "2026-12-24T21:18:05Z"
+      }
+    ],
+    "prioridade_max": "P1"
+  },
+  "CVE-2026-159564": {
+    "cve": "CVE-2026-159564",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.9,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-24T21:18:05Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-24T21:18:05Z",
+    "exibido_em": "2026-12-24T23:28:25Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+        "publicado": "2026-12-24T21:18:05Z"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-41225": {
     "cve": "CVE-2026-41225",
