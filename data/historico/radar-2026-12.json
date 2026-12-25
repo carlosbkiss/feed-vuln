@@ -3037,6 +3037,39 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-151070": {
+    "cve": "CVE-2026-151070",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.3,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T15:06:19Z",
+    "primeira_noticia": "2026-12-17T15:06:19Z",
+    "publicado_nvd": "2026-12-17T15:24:38Z",
+    "exibido_em": "2026-12-25T23:26:38Z",
+    "aguardando_nota_desde": "2026-12-17T15:06:19Z",
+    "nota_chegou_em": "2026-12-25T23:26:38Z",
+    "epss_max": 0.0184,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/php-releases-security-update/",
+        "publicado": "2026-12-17T15:06:19Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151070",
+        "publicado": "2026-12-17T15:24:38Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-151084": {
     "cve": "CVE-2026-151084",
     "produto": "",
@@ -3069,6 +3102,39 @@
       }
     ],
     "prioridade_max": "P1"
+  },
+  "CVE-2026-151113": {
+    "cve": "CVE-2026-151113",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.2,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T15:06:19Z",
+    "primeira_noticia": "2026-12-17T15:06:19Z",
+    "publicado_nvd": "2026-12-17T15:24:39Z",
+    "exibido_em": "2026-12-25T23:26:38Z",
+    "aguardando_nota_desde": "2026-12-17T15:06:19Z",
+    "nota_chegou_em": "2026-12-25T23:26:38Z",
+    "epss_max": 0.0744,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/php-releases-security-update/",
+        "publicado": "2026-12-17T15:06:19Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151113",
+        "publicado": "2026-12-17T15:24:39Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-151342": {
     "cve": "CVE-2026-151342",
@@ -3275,6 +3341,39 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-152654": {
+    "cve": "CVE-2026-152654",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T20:18:28Z",
+    "primeira_noticia": "2026-12-18T05:21:26Z",
+    "publicado_nvd": "2026-12-17T20:18:28Z",
+    "exibido_em": "2026-12-25T23:26:38Z",
+    "aguardando_nota_desde": "2026-12-18T05:21:26Z",
+    "nota_chegou_em": "2026-12-25T23:26:38Z",
+    "epss_max": 0.0199,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+        "publicado": "2026-12-17T20:18:28Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+        "publicado": "2026-12-18T05:21:26Z"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-152952": {
     "cve": "CVE-2026-152952",
