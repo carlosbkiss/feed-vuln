@@ -473,7 +473,7 @@
     "exibido_em": "2026-12-24T17:46:59Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.007,
+    "epss_max": 0.0081,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -781,8 +781,8 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.7463,
-    "poc_qtd": 2,
+    "epss_max": 0.8246,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
@@ -1298,7 +1298,7 @@
     "exibido_em": "2026-12-16T20:18:35Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0985,
+    "epss_max": 0.1547,
     "poc_qtd": 7,
     "fontes": [
       {
@@ -1315,6 +1315,11 @@
         "nome": "Cisco PSIRT",
         "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
         "publicado": "2026-12-16T16:00:00Z"
+      },
+      {
+        "nome": "Cisco PSIRT",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+        "publicado": "2026-12-16T16:00:53Z"
       },
       {
         "nome": "NVD",
@@ -1796,7 +1801,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": "2026-12-16T12:26:43Z",
     "nota_chegou_em": "2026-12-23T23:44:10Z",
-    "epss_max": 0.01,
+    "epss_max": 0.0113,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -1835,7 +1840,7 @@
     "exibido_em": "2026-12-18T16:47:37Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0284,
+    "epss_max": 0.0313,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2407,7 +2412,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0117,
+    "epss_max": 0.013,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2478,8 +2483,8 @@
     "exibido_em": "2026-12-22T17:58:45Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0057,
-    "poc_qtd": 2,
+    "epss_max": 0.0184,
+    "poc_qtd": 3,
     "fontes": [
       {
         "nome": "NVD",
@@ -2999,6 +3004,39 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-150630": {
+    "cve": "CVE-2026-150630",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.2,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-17T15:06:19Z",
+    "primeira_noticia": "2026-12-17T15:06:19Z",
+    "publicado_nvd": "2026-12-17T15:24:30Z",
+    "exibido_em": "2026-12-25T17:48:22Z",
+    "aguardando_nota_desde": "2026-12-17T15:06:19Z",
+    "nota_chegou_em": "2026-12-25T17:48:22Z",
+    "epss_max": 0.0342,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/php-releases-security-update/",
+        "publicado": "2026-12-17T15:06:19Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
+        "publicado": "2026-12-17T15:24:30Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-151084": {
     "cve": "CVE-2026-151084",
     "produto": "",
@@ -3016,7 +3054,7 @@
     "exibido_em": "2026-12-23T17:54:47Z",
     "aguardando_nota_desde": "2026-12-16T11:24:34Z",
     "nota_chegou_em": "2026-12-23T17:54:47Z",
-    "epss_max": 0.0119,
+    "epss_max": 0.1129,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3083,7 +3121,7 @@
     "exibido_em": "2026-12-17T21:16:30Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0278,
+    "epss_max": 0.0726,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3611,7 +3649,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.014,
+    "epss_max": 0.0162,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3659,7 +3697,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0087,
+    "epss_max": 0.0114,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3697,7 +3735,7 @@
     "exibido_em": "2026-12-22T02:41:14Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0332,
+    "epss_max": 0.039,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3725,7 +3763,7 @@
     "exibido_em": "2026-12-24T17:46:59Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0087,
+    "epss_max": 0.0103,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3753,7 +3791,7 @@
     "exibido_em": "2026-12-24T17:46:59Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0084,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3781,7 +3819,7 @@
     "exibido_em": "2026-12-24T23:28:25Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0058,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3809,7 +3847,7 @@
     "exibido_em": "2026-12-24T23:28:25Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0071,
     "poc_qtd": 0,
     "fontes": [
       {
