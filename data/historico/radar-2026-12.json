@@ -798,6 +798,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-23T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+        "publicado": "2026-12-27T17:06:17Z"
       }
     ],
     "prioridade_max": "P0"
@@ -2429,6 +2434,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-23T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+        "publicado": "2026-12-27T17:06:17Z"
       }
     ],
     "prioridade_max": "P2"
@@ -2484,7 +2494,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0184,
-    "poc_qtd": 4,
+    "poc_qtd": 3,
     "fontes": [
       {
         "nome": "NVD",
@@ -3775,6 +3785,11 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
         "publicado": "2026-12-24T05:48:28Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+        "publicado": "2026-12-27T17:06:17Z"
       }
     ],
     "prioridade_max": "P0"
@@ -3818,6 +3833,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-23T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+        "publicado": "2026-12-27T17:06:17Z"
       }
     ],
     "prioridade_max": "P2"
@@ -3979,13 +3999,41 @@
     "exibido_em": "2026-12-26T16:51:48Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
-    "poc_qtd": 0,
+    "epss_max": 0.0074,
+    "poc_qtd": null,
     "fontes": [
       {
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227",
         "publicado": "2026-12-26T14:19:11Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-160551": {
+    "cve": "CVE-2026-160551",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-27T14:19:40Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-27T14:19:40Z",
+    "exibido_em": "2026-12-27T17:23:58Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160551",
+        "publicado": "2026-12-27T14:19:40Z"
       }
     ],
     "prioridade_max": "P2"
