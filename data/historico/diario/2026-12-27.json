@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-27",
-  "foto_em": "2026-12-27T17:23:58Z",
+  "foto_em": "2026-12-27T22:53:32Z",
   "metricas": {
     "janela_dias": 7,
     "elegiveis": 85,
@@ -12,7 +12,7 @@
     "epss_alto": 17,
     "novos_7d": 16,
     "radar_dias": 14,
-    "fora_do_escopo": 37,
+    "fora_do_escopo": 44,
     "artigos": 241,
     "artigos_com_cve": 71,
     "keyword_rn004": 35,
@@ -24,7 +24,7 @@
     "antecipacao_kev_mediana_dias": 0,
     "antes_da_nota_n": 11,
     "antes_da_nota_mediana_h": 179.3,
-    "aguardando_nota": 18,
+    "aguardando_nota": 19,
     "kev_semana": 6,
     "kev_relevantes": 3,
     "kev_com_noticia_antes": 6,
@@ -215,9 +215,9 @@
       "atraso_mediano_h": null
     }
   ],
-  "rodadas": 1,
+  "rodadas": 2,
   "falhas_por_fonte": {
-    "Cybernews": 1
+    "Cybernews": 2
   },
   "p0": [
     "CVE-2026-156441",
