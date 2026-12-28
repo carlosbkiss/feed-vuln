@@ -1945,6 +1945,50 @@
     ],
     "prioridade_max": "P0"
   },
+  "CVE-2026-139968": {
+    "cve": "CVE-2026-139968",
+    "produto": "Six Apart Movable Type",
+    "titulo": "Six Apart Movable Type Code Injection Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-28",
+      "prazo": "2026-12-31",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-23T06:18:08Z",
+    "primeira_noticia": "2026-12-28T12:00:00Z",
+    "publicado_nvd": "2026-12-23T06:18:08Z",
+    "exibido_em": "2026-12-28T21:31:28Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0223,
+    "poc_qtd": 2,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+        "publicado": "2026-12-23T06:18:08Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
+        "publicado": "2026-12-28"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-28T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-140028": {
     "cve": "CVE-2026-140028",
     "produto": "",
@@ -3359,15 +3403,21 @@
   },
   "CVE-2026-152654": {
     "cve": "CVE-2026-152654",
-    "produto": "",
-    "titulo": "",
+    "produto": "SonicWall SMA1000 Appliances",
+    "titulo": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
     "cvss": 9.8,
-    "prioridade": "P1",
+    "prioridade": "P0",
     "elegivel_por": [
-      "CVSS ≥ 9"
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
     ],
-    "zero_day": false,
-    "kev": null,
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-28",
+      "prazo": "2026-12-31",
+      "ransomware": "Unknown"
+    },
     "primeira_vez": "2026-12-17T20:18:28Z",
     "primeira_noticia": "2026-12-18T05:21:26Z",
     "publicado_nvd": "2026-12-17T20:18:28Z",
@@ -3386,9 +3436,19 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
         "publicado": "2026-12-18T05:21:26Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
+        "publicado": "2026-12-28"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-28T12:00:00Z"
       }
     ],
-    "prioridade_max": "P1"
+    "prioridade_max": "P0"
   },
   "CVE-2026-152952": {
     "cve": "CVE-2026-152952",
@@ -3684,6 +3744,49 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-155261": {
+    "cve": "CVE-2026-155261",
+    "produto": "Rocket Software Rocket Terminal Emulator",
+    "titulo": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "cvss": 7.2,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-28",
+      "prazo": "2026-12-31",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-18T17:18:19Z",
+    "primeira_noticia": "2026-12-28T12:00:00Z",
+    "publicado_nvd": "2026-12-18T17:18:19Z",
+    "exibido_em": "2026-12-28T21:31:28Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0058,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+        "publicado": "2026-12-18T17:18:19Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
+        "publicado": "2026-12-28"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-28T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-155911": {
     "cve": "CVE-2026-155911",
     "produto": "",
@@ -3763,7 +3866,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0162,
+    "epss_max": 0.0303,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3816,7 +3919,7 @@
     "exibido_em": "2026-12-23T23:44:10Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0114,
+    "epss_max": 0.0217,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4027,7 +4130,7 @@
     "exibido_em": "2026-12-27T17:23:58Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0094,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4055,8 +4158,8 @@
     "exibido_em": "2026-12-28T02:52:27Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
-    "poc_qtd": null,
+    "epss_max": 0.013,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
