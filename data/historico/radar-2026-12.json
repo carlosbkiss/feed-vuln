@@ -4038,6 +4038,34 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-160651": {
+    "cve": "CVE-2026-160651",
+    "produto": "",
+    "titulo": "",
+    "cvss": 10.0,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-28T02:19:19Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-28T02:19:19Z",
+    "exibido_em": "2026-12-28T02:52:27Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+        "publicado": "2026-12-28T02:19:19Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-41225": {
     "cve": "CVE-2026-41225",
     "produto": "F5 BIG-IP",

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27T17:23:58Z",
+  "atualizado": "2026-12-28T02:52:27Z",
   "itens": [
     {
       "cve": "CVE-2026-156441",
@@ -153,7 +153,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0384,
@@ -221,7 +221,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0245,
@@ -311,7 +311,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138442.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "kev": {
         "adicionado": "2026-12-22",
@@ -397,7 +397,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0287,
@@ -581,7 +581,7 @@
       "poc": {
         "qtd": 7,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131524.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.1547,
@@ -638,7 +638,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1042,7 +1042,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1110,7 +1110,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1254,7 +1254,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1391,7 +1391,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1459,7 +1459,7 @@
       "poc": {
         "qtd": 141,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29927.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1590,7 +1590,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "cvss": 7.5,
       "cvss_versao": "3.1",
@@ -1732,7 +1732,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1768,7 +1768,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0066,
@@ -1926,7 +1926,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -1987,58 +1987,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-151084",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-151084",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151084",
-          "publicado": "2026-12-13T23:18:12Z",
-          "visto_em": "2026-12-23T17:54:47Z"
-        },
-        {
-          "id": "thn",
-          "nome": "The Hacker News",
-          "titulo": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-          "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-          "publicado": "2026-12-16T11:24:34Z",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "aguardando_nota_desde": "2026-12-16T11:24:34Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-13T23:18:12Z",
-      "primeira_noticia": "2026-12-16T11:24:34Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-151084",
-      "ultima_atividade": "2026-12-16T11:24:34Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-13T23:18:12Z",
-      "resumo": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a…",
-      "nvd_checado_em": "2026-12-23T17:54:47Z",
-      "nota_chegou_em": "2026-12-23T17:54:47Z",
-      "exibido_em": "2026-12-23T17:54:47Z",
-      "prioridade": "P1",
-      "regra": "CVSS ≥ 9 em borda/acesso",
-      "tratamento": "Crítico em borda, acesso ou CI/CD, sem exploração confirmada: checar exposição; exposto à internet vira P0.",
-      "epss": {
-        "score": 0.1129,
-        "percentil": 0.9621,
-        "data": "2026-12-27"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -2218,6 +2167,37 @@
       "nvd_checado_em": "2026-12-17T01:47:21Z"
     },
     {
+      "cve": "CVE-2026-160651",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-160651",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+          "publicado": "2026-12-28T02:19:19Z",
+          "visto_em": "2026-12-28T02:52:27Z"
+        }
+      ],
+      "detectado": "2026-12-28T02:52:27Z",
+      "cvss": 10.0,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-28T02:19:19Z",
+      "resumo": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching…",
+      "nvd_checado_em": "2026-12-28T02:52:27Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-28T02:19:19Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+      "ultima_atividade": "2026-12-28T02:19:19Z",
+      "exibido_em": "2026-12-28T02:52:27Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
+    },
+    {
       "cve": "CVE-2026-160551",
       "fontes": [
         {
@@ -2235,7 +2215,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-27T14:19:40Z",
       "resumo": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to…",
-      "nvd_checado_em": "2026-12-27T17:23:58Z",
+      "nvd_checado_em": "2026-12-28T02:52:27Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2246,7 +2226,12 @@
       "exibido_em": "2026-12-27T17:23:58Z",
       "prioridade": "P2",
       "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-28T02:52:27Z"
+      }
     },
     {
       "cve": "CVE-2026-160227",
@@ -2266,7 +2251,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-26T14:19:11Z",
       "resumo": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force…",
-      "nvd_checado_em": "2026-12-27T17:23:58Z",
+      "nvd_checado_em": "2026-12-28T02:52:27Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -2282,6 +2267,11 @@
         "score": 0.0074,
         "percentil": 0.564,
         "data": "2026-12-27"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -2561,9 +2551,9 @@
         "data": "2026-12-27"
       },
       "poc": {
-        "qtd": 3,
+        "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "kev": {
         "adicionado": "2026-12-22",
@@ -2681,7 +2671,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0072,
@@ -2789,7 +2779,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0163,
@@ -2856,7 +2846,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0556,
@@ -2923,7 +2913,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0138,
@@ -2990,7 +2980,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0174,
@@ -3057,7 +3047,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0313,
@@ -3124,7 +3114,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0057,
@@ -3165,7 +3155,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0092,
@@ -3206,7 +3196,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0099,
@@ -3252,7 +3242,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3293,7 +3283,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3368,7 +3358,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3443,7 +3433,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3494,7 +3484,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150630.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3545,7 +3535,7 @@
       "poc": {
         "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151070.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3596,7 +3586,7 @@
       "poc": {
         "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151113.json",
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3674,7 +3664,7 @@
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json",
-        "checado": "2026-12-25T17:48:22Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.2396,
@@ -3720,7 +3710,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       }
     },
     {
@@ -3756,7 +3746,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0105,
@@ -3797,7 +3787,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0055,
@@ -3838,7 +3828,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-26T16:51:48Z"
+        "checado": "2026-12-28T02:52:27Z"
       },
       "epss": {
         "score": 0.0114,
