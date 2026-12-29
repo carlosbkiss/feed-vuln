@@ -1968,7 +1968,7 @@
     "exibido_em": "2026-12-28T21:31:28Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0223,
+    "epss_max": 0.0881,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -3063,6 +3063,39 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-149358": {
+    "cve": "CVE-2026-149358",
+    "produto": "CAREL boss Supervisors",
+    "titulo": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "cvss": null,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-29",
+      "prazo": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-29T00:00:00Z",
+    "primeira_noticia": null,
+    "publicado_nvd": null,
+    "exibido_em": "2026-12-29T18:51:48Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
+        "publicado": "2026-12-29"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
   "CVE-2026-150630": {
     "cve": "CVE-2026-150630",
     "produto": "",
@@ -3424,7 +3457,7 @@
     "exibido_em": "2026-12-25T23:26:38Z",
     "aguardando_nota_desde": "2026-12-18T05:21:26Z",
     "nota_chegou_em": "2026-12-25T23:26:38Z",
-    "epss_max": 0.0199,
+    "epss_max": 0.0267,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3766,7 +3799,7 @@
     "exibido_em": "2026-12-28T21:31:28Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0058,
+    "epss_max": 0.014,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4130,7 +4163,7 @@
     "exibido_em": "2026-12-27T17:23:58Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0094,
+    "epss_max": 0.014,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4158,7 +4191,7 @@
     "exibido_em": "2026-12-28T02:52:27Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.013,
+    "epss_max": 0.0153,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -4168,6 +4201,45 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-161211": {
+    "cve": "CVE-2026-161211",
+    "produto": "Validator Nu.Validator",
+    "titulo": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-29",
+      "prazo": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-28T22:19:27Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-28T22:19:27Z",
+    "exibido_em": "2026-12-29T18:51:48Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0295,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+        "publicado": "2026-12-28T22:19:27Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
+        "publicado": "2026-12-29"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-41225": {
     "cve": "CVE-2026-41225",
@@ -4201,6 +4273,44 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-52728": {
+    "cve": "CVE-2026-52728",
+    "produto": "pluginsGLPI GenericObject",
+    "titulo": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "cvss": 8.9,
+    "prioridade": "P1",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-29",
+      "prazo": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-23T19:18:30Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-23T19:18:30Z",
+    "exibido_em": "2026-12-29T18:51:48Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0069,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+        "publicado": "2026-12-23T19:18:30Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728",
+        "publicado": "2026-12-29"
+      }
+    ],
+    "prioridade_max": "P1"
   },
   "CVE-2026-73689": {
     "cve": "CVE-2026-73689",

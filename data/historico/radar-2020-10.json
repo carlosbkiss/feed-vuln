@@ -1,0 +1,41 @@
+{
+  "CVE-2020-15175": {
+    "cve": "CVE-2020-15175",
+    "produto": "GLPI Project / Teclib GLPI",
+    "titulo": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "cvss": 9.1,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-29",
+      "prazo": "2027-01-01",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2020-10-07T19:15:12Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2020-10-07T19:15:12Z",
+    "exibido_em": "2026-12-29T18:51:48Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.6986,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+        "publicado": "2020-10-07T19:15:12Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175",
+        "publicado": "2026-12-29"
+      }
+    ],
+    "prioridade_max": "P0"
+  }
+}
