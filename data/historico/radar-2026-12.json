@@ -782,7 +782,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.8246,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -2161,7 +2161,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.7819,
-    "poc_qtd": 9,
+    "poc_qtd": 10,
     "fontes": [
       {
         "nome": "NVD",
@@ -3080,10 +3080,10 @@
       "ransomware": "Unknown"
     },
     "primeira_vez": "2026-12-29T00:00:00Z",
-    "primeira_noticia": null,
+    "primeira_noticia": "2026-12-29T12:00:00Z",
     "publicado_nvd": null,
     "exibido_em": "2026-12-29T18:51:48Z",
-    "aguardando_nota_desde": null,
+    "aguardando_nota_desde": "2026-12-29T12:00:00Z",
     "nota_chegou_em": null,
     "epss_max": null,
     "poc_qtd": 0,
@@ -3092,6 +3092,11 @@
         "nome": "CISA KEV",
         "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
         "publicado": "2026-12-29"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-29T12:00:00Z"
       }
     ],
     "prioridade_max": "P2"
@@ -4220,7 +4225,7 @@
       "ransomware": "Unknown"
     },
     "primeira_vez": "2026-12-28T22:19:27Z",
-    "primeira_noticia": null,
+    "primeira_noticia": "2026-12-29T12:00:00Z",
     "publicado_nvd": "2026-12-28T22:19:27Z",
     "exibido_em": "2026-12-29T18:51:48Z",
     "aguardando_nota_desde": null,
@@ -4237,6 +4242,11 @@
         "nome": "CISA KEV",
         "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
         "publicado": "2026-12-29"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-29T12:00:00Z"
       }
     ],
     "prioridade_max": "P0"
@@ -4291,7 +4301,7 @@
       "ransomware": "Unknown"
     },
     "primeira_vez": "2026-12-23T19:18:30Z",
-    "primeira_noticia": null,
+    "primeira_noticia": "2026-12-29T12:00:00Z",
     "publicado_nvd": "2026-12-23T19:18:30Z",
     "exibido_em": "2026-12-29T18:51:48Z",
     "aguardando_nota_desde": null,
@@ -4308,6 +4318,11 @@
         "nome": "CISA KEV",
         "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728",
         "publicado": "2026-12-29"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-29T12:00:00Z"
       }
     ],
     "prioridade_max": "P1"
