@@ -457,20 +457,25 @@
   },
   "CVE-2026-107101": {
     "cve": "CVE-2026-107101",
-    "produto": "",
-    "titulo": "",
-    "cvss": 9.2,
+    "produto": "Trellix Trellix HX Console",
+    "titulo": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "cvss": 10.0,
     "prioridade": "P0",
     "elegivel_por": [
       "zero-day",
-      "CVSS ≥ 9"
+      "CVSS ≥ 9",
+      "KEV"
     ],
     "zero_day": true,
-    "kev": null,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-02",
+      "ransomware": "Unknown"
+    },
     "primeira_vez": "2026-12-14T20:18:33Z",
     "primeira_noticia": "2026-12-24T09:24:16Z",
     "publicado_nvd": "2026-12-14T20:18:33Z",
-    "exibido_em": "2026-12-24T17:46:59Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0081,
@@ -485,6 +490,60 @@
         "nome": "The Hacker News",
         "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
         "publicado": "2026-12-24T09:24:16Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
+  "CVE-2026-107105": {
+    "cve": "CVE-2026-107105",
+    "produto": "Trellix Trellix HX Console",
+    "titulo": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "cvss": 9.2,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-14T20:18:33Z",
+    "primeira_noticia": "2026-12-30T12:00:00Z",
+    "publicado_nvd": "2026-12-14T20:18:33Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.008,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+        "publicado": "2026-12-14T20:18:33Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
       }
     ],
     "prioridade_max": "P0"
@@ -1565,6 +1624,50 @@
     ],
     "prioridade_max": "P1"
   },
+  "CVE-2026-13403": {
+    "cve": "CVE-2026-13403",
+    "produto": "Trellix Trellix HX Console",
+    "titulo": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "cvss": 10.0,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-14T20:18:34Z",
+    "primeira_noticia": "2026-12-30T12:00:00Z",
+    "publicado_nvd": "2026-12-14T20:18:34Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0068,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+        "publicado": "2026-12-14T20:18:34Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-135353": {
     "cve": "CVE-2026-135353",
     "produto": "",
@@ -1968,7 +2071,7 @@
     "exibido_em": "2026-12-28T21:31:28Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0881,
+    "epss_max": 0.0936,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -3101,6 +3204,49 @@
     ],
     "prioridade_max": "P2"
   },
+  "CVE-2026-149566": {
+    "cve": "CVE-2026-149566",
+    "produto": "Broadcom VMware vCenter",
+    "titulo": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "cvss": 7.2,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-17T17:20:29Z",
+    "primeira_noticia": "2026-12-30T12:00:00Z",
+    "publicado_nvd": "2026-12-17T17:20:29Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0126,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+        "publicado": "2026-12-17T17:20:29Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
+  },
   "CVE-2026-150630": {
     "cve": "CVE-2026-150630",
     "produto": "",
@@ -3462,7 +3608,7 @@
     "exibido_em": "2026-12-25T23:26:38Z",
     "aguardando_nota_desde": "2026-12-18T05:21:26Z",
     "nota_chegou_em": "2026-12-25T23:26:38Z",
-    "epss_max": 0.0267,
+    "epss_max": 0.027,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -3804,7 +3950,7 @@
     "exibido_em": "2026-12-28T21:31:28Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.014,
+    "epss_max": 0.016,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4169,7 +4315,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.014,
-    "poc_qtd": 0,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
@@ -4178,6 +4324,151 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-160616": {
+    "cve": "CVE-2026-160616",
+    "produto": "PaperCut PaperCut NG/MF",
+    "titulo": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "cvss": 7.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-13",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-29T00:18:45Z",
+    "primeira_noticia": "2026-12-30T10:09:22Z",
+    "publicado_nvd": "2026-12-29T00:18:45Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0054,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+        "publicado": "2026-12-29T00:18:45Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+        "publicado": "2026-12-30T10:09:22Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-160618": {
+    "cve": "CVE-2026-160618",
+    "produto": "PaperCut NG/MF",
+    "titulo": "PaperCut MF External Control of File Name or Path Vulnerability",
+    "cvss": 5.9,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "zero-day",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-13",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-29T00:18:45Z",
+    "primeira_noticia": "2026-12-30T10:09:22Z",
+    "publicado_nvd": "2026-12-29T00:18:45Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0061,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+        "publicado": "2026-12-29T00:18:45Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160618",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+        "publicado": "2026-12-30T10:09:22Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-160619": {
+    "cve": "CVE-2026-160619",
+    "produto": "PaperCut MF",
+    "titulo": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-29T00:18:45Z",
+    "primeira_noticia": "2026-12-30T10:09:22Z",
+    "publicado_nvd": "2026-12-29T00:18:45Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0148,
+    "poc_qtd": 1,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+        "publicado": "2026-12-29T00:18:45Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160619",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+        "publicado": "2026-12-30T10:09:22Z"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-160651": {
     "cve": "CVE-2026-160651",
@@ -4230,7 +4521,7 @@
     "exibido_em": "2026-12-29T18:51:48Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0295,
+    "epss_max": 0.0626,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -4250,6 +4541,34 @@
       }
     ],
     "prioridade_max": "P0"
+  },
+  "CVE-2026-162566": {
+    "cve": "CVE-2026-162566",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-30T16:19:22Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-30T16:19:22Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": null,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+        "publicado": "2026-12-30T16:19:22Z"
+      }
+    ],
+    "prioridade_max": "P2"
   },
   "CVE-2026-41225": {
     "cve": "CVE-2026-41225",
@@ -4306,7 +4625,7 @@
     "exibido_em": "2026-12-29T18:51:48Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0069,
+    "epss_max": 0.0211,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4495,5 +4814,49 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-94182": {
+    "cve": "CVE-2026-94182",
+    "produto": "PaperCut PaperCut NG/MF",
+    "titulo": "PaperCut NG/MF Weak Authentication Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-30",
+      "prazo": "2027-01-02",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-10T05:20:13Z",
+    "primeira_noticia": "2026-12-30T12:00:00Z",
+    "publicado_nvd": "2026-12-10T05:20:13Z",
+    "exibido_em": "2026-12-30T23:13:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0076,
+    "poc_qtd": 2,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+        "publicado": "2026-12-10T05:20:13Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182",
+        "publicado": "2026-12-30"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "publicado": "2026-12-30T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
   }
 }

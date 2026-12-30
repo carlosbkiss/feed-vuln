@@ -1,6 +1,82 @@
 {
-  "atualizado": "2026-12-30T00:41:26Z",
+  "atualizado": "2026-12-30T23:13:34Z",
   "itens": [
+    {
+      "cve": "CVE-2026-160619",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-160619",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+          "publicado": "2026-12-29T00:18:45Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160619",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+          "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+          "publicado": "2026-12-30T10:09:22Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-02",
+        "ransomware": "Unknown"
+      },
+      "produto": "PaperCut MF",
+      "titulo": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "resumo": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2026-12-29T00:18:45Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-29T00:18:45Z",
+      "primeira_noticia": "2026-12-30T10:09:22Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0148,
+        "percentil": 0.7552,
+        "data": "2026-12-30"
+      },
+      "poc": {
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160619.json",
+        "checado": "2026-12-30T23:13:34Z"
+      }
+    },
     {
       "cve": "CVE-2026-161211",
       "fontes": [
@@ -59,14 +135,14 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0295,
-        "percentil": 0.8799,
-        "data": "2026-12-29"
+        "score": 0.0626,
+        "percentil": 0.9396,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json",
-        "checado": "2026-12-29T18:51:48Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -127,9 +203,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0881,
-        "percentil": 0.9546,
-        "data": "2026-12-29"
+        "score": 0.0936,
+        "percentil": 0.9568,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 2,
@@ -212,8 +288,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0303,
-        "percentil": 0.8829,
-        "data": "2026-12-29"
+        "percentil": 0.8831,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
@@ -289,12 +365,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0384,
-        "percentil": 0.9074,
-        "data": "2026-12-29"
+        "percentil": 0.9076,
+        "data": "2026-12-30"
       }
     },
     {
@@ -357,12 +433,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0245,
-        "percentil": 0.8536,
-        "data": "2026-12-29"
+        "percentil": 0.8538,
+        "data": "2026-12-30"
       }
     },
     {
@@ -424,9 +500,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0267,
-        "percentil": 0.8664,
-        "data": "2026-12-29"
+        "score": 0.027,
+        "percentil": 0.8685,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
@@ -520,13 +596,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0333,
-        "percentil": 0.8932,
-        "data": "2026-12-29"
+        "percentil": 0.8934,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138442.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "kev": {
         "adicionado": "2026-12-22",
@@ -535,6 +611,73 @@
       },
       "produto": "ServiceNow ServiceNow AI Platform",
       "titulo": "ServiceNow AI Platform Unsafe Reflection Vulnerability"
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-149566",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+          "publicado": "2026-12-17T17:20:29Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-02",
+        "ransomware": "Unknown"
+      },
+      "produto": "Broadcom VMware vCenter",
+      "titulo": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "resumo": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "cvss": 7.2,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-17T17:20:29Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-17T17:20:29Z",
+      "primeira_noticia": "2026-12-30T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0126,
+        "percentil": 0.7144,
+        "data": "2026-12-30"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-30T23:13:34Z"
+      }
     },
     {
       "cve": "CVE-2026-133146",
@@ -612,12 +755,12 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0287,
-        "percentil": 0.8764,
-        "data": "2026-12-29"
+        "percentil": 0.8767,
+        "data": "2026-12-30"
       }
     },
     {
@@ -695,8 +838,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0726,
-        "percentil": 0.9467,
-        "data": "2026-12-29"
+        "percentil": 0.9468,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -796,12 +939,292 @@
       "poc": {
         "qtd": 7,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131524.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.1547,
-        "percentil": 0.9699,
-        "data": "2026-12-29"
+        "percentil": 0.97,
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-13403",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+          "publicado": "2026-12-14T20:18:34Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-02",
+        "ransomware": "Unknown"
+      },
+      "produto": "Trellix Trellix HX Console",
+      "titulo": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "resumo": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary…",
+      "cvss": 10.0,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-14T20:18:34Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-14T20:18:34Z",
+      "primeira_noticia": "2026-12-30T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0068,
+        "percentil": 0.5402,
+        "data": "2026-12-30"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-30T23:13:34Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-107101",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+          "publicado": "2026-12-14T20:18:33Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+          "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "publicado": "2026-12-24T09:24:16Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-02",
+        "ransomware": "Unknown"
+      },
+      "produto": "Trellix Trellix HX Console",
+      "titulo": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "resumo": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information.…",
+      "cvss": 10.0,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2026-12-14T20:18:33Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-14T20:18:33Z",
+      "primeira_noticia": "2026-12-24T09:24:16Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0081,
+        "percentil": 0.5872,
+        "data": "2026-12-30"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-30T23:13:34Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-107105",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-107105",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+          "publicado": "2026-12-14T20:18:33Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-02",
+        "ransomware": "Unknown"
+      },
+      "produto": "Trellix Trellix HX Console",
+      "titulo": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "resumo": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization…",
+      "cvss": 9.2,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-14T20:18:33Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-14T20:18:33Z",
+      "primeira_noticia": "2026-12-30T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.008,
+        "percentil": 0.5841,
+        "data": "2026-12-30"
+      },
+      "poc": {
+        "qtd": 0,
+        "link": null,
+        "checado": "2026-12-30T23:13:34Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-94182",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+          "publicado": "2026-12-10T05:20:13Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "PaperCut NG/MF Weak Authentication Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-02",
+        "ransomware": "Unknown"
+      },
+      "produto": "PaperCut PaperCut NG/MF",
+      "titulo": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "resumo": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "NVD",
+      "publicado_nvd": "2026-12-10T05:20:13Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-10T05:20:13Z",
+      "primeira_noticia": "2026-12-30T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0076,
+        "percentil": 0.5711,
+        "data": "2026-12-30"
+      },
+      "poc": {
+        "qtd": 2,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json",
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -880,7 +1303,7 @@
       "epss": {
         "score": 0.7819,
         "percentil": 0.9959,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 10,
@@ -956,7 +1379,7 @@
       "epss": {
         "score": 0.8246,
         "percentil": 0.9968,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 2,
@@ -1047,13 +1470,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0129,
-        "percentil": 0.7187,
-        "data": "2026-12-29"
+        "percentil": 0.7191,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1115,13 +1538,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.1049,
-        "percentil": 0.9601,
-        "data": "2026-12-29"
+        "percentil": 0.9602,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1191,8 +1614,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0144,
-        "percentil": 0.7486,
-        "data": "2026-12-29"
+        "percentil": 0.749,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -1259,13 +1682,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0163,
-        "percentil": 0.777,
-        "data": "2026-12-29"
+        "percentil": 0.7774,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1321,9 +1744,9 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0086,
-        "percentil": 0.6038,
-        "data": "2026-12-29"
+        "score": 0.0088,
+        "percentil": 0.61,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -1390,8 +1813,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.016,
-        "percentil": 0.7731,
-        "data": "2026-12-29"
+        "percentil": 0.7734,
+        "data": "2026-12-30"
       },
       "cvss": 10.0,
       "cvss_versao": "3.1",
@@ -1402,7 +1825,7 @@
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1465,12 +1888,12 @@
       "epss": {
         "score": 0.9903,
         "percentil": 0.9993,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 141,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29927.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1527,8 +1950,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0502,
-        "percentil": 0.9272,
-        "data": "2026-12-29"
+        "percentil": 0.9273,
+        "data": "2026-12-30"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -1596,12 +2019,12 @@
       "epss": {
         "score": 0.8011,
         "percentil": 0.9963,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "cvss": 7.5,
       "cvss_versao": "3.1",
@@ -1668,8 +2091,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0189,
-        "percentil": 0.8085,
-        "data": "2026-12-29"
+        "percentil": 0.8087,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -1732,7 +2155,7 @@
       "epss": {
         "score": 0.9984,
         "percentil": 0.9996,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "cvss": 9.8,
       "cvss_versao": "3.1",
@@ -1743,7 +2166,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1772,6 +2195,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-29T12:00:00Z",
           "visto_em": "2026-12-30T00:41:26Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "publicado": "2026-12-30T05:18:45Z",
+          "visto_em": "2026-12-30T23:13:34Z"
         }
       ],
       "detectado": "2026-12-29T18:51:48Z",
@@ -1798,20 +2229,20 @@
       "primeira_vez": "2020-10-07T19:15:12Z",
       "primeira_noticia": "2026-12-29T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-      "ultima_atividade": "2026-12-29T12:00:00Z",
+      "ultima_atividade": "2026-12-30T05:18:45Z",
       "exibido_em": "2026-12-29T18:51:48Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.6986,
+        "score": 0.6975,
         "percentil": 0.994,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-15175.json",
-        "checado": "2026-12-29T18:51:48Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -1847,12 +2278,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0066,
-        "percentil": 0.5292,
-        "data": "2026-12-29"
+        "percentil": 0.5294,
+        "data": "2026-12-30"
       }
     },
     {
@@ -1892,8 +2323,8 @@
       },
       "epss": {
         "score": 0.0084,
-        "percentil": 0.5971,
-        "data": "2026-12-29"
+        "percentil": 0.5975,
+        "data": "2026-12-30"
       }
     },
     {
@@ -1953,14 +2384,14 @@
       "regra": "explorado em plataforma corporativa",
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
-        "score": 0.0069,
-        "percentil": 0.5423,
-        "data": "2026-12-29"
+        "score": 0.0211,
+        "percentil": 0.8295,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T18:51:48Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -2015,13 +2446,13 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.01,
-        "percentil": 0.6486,
-        "data": "2026-12-29"
+        "percentil": 0.6491,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -2076,13 +2507,13 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.0104,
-        "percentil": 0.6574,
-        "data": "2026-12-29"
+        "percentil": 0.6579,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -2186,7 +2617,7 @@
       "epss": {
         "score": 0.8079,
         "percentil": 0.9964,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 21,
@@ -2248,7 +2679,7 @@
       "epss": {
         "score": 0.3656,
         "percentil": 0.9858,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -2260,6 +2691,177 @@
       "cvss_fonte": "NVD",
       "publicado_nvd": "2023-10-10T19:15:09Z",
       "nvd_checado_em": "2026-12-17T01:47:21Z"
+    },
+    {
+      "cve": "CVE-2026-162566",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-162566",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+          "publicado": "2026-12-30T16:19:22Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-30T16:19:22Z",
+      "resumo": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and…",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "elegivel_por": [
+        "CVSS ≥ 9"
+      ],
+      "primeira_vez": "2026-12-30T16:19:22Z",
+      "primeira_noticia": null,
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+      "ultima_atividade": "2026-12-30T16:19:22Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P2",
+      "regra": "CVSS ≥ 9 em plataforma corporativa",
+      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal."
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-160616",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+          "publicado": "2026-12-29T00:18:45Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+          "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+          "publicado": "2026-12-30T10:09:22Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-13",
+        "ransomware": "Unknown"
+      },
+      "produto": "PaperCut PaperCut NG/MF",
+      "titulo": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "resumo": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "cvss": 7.1,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-29T00:18:45Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-29T00:18:45Z",
+      "primeira_noticia": "2026-12-30T10:09:22Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0054,
+        "percentil": 0.4675,
+        "data": "2026-12-30"
+      }
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-160618",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+          "publicado": "2026-12-29T00:18:45Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "PaperCut MF External Control of File Name or Path Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160618",
+          "publicado": "2026-12-30",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+          "link": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+          "publicado": "2026-12-30T10:09:22Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publicado": "2026-12-30T12:00:00Z",
+          "visto_em": "2026-12-30T23:13:34Z"
+        }
+      ],
+      "detectado": "2026-12-30T23:13:34Z",
+      "kev": {
+        "adicionado": "2026-12-30",
+        "prazo": "2027-01-13",
+        "ransomware": "Unknown"
+      },
+      "produto": "PaperCut NG/MF",
+      "titulo": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "resumo": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "cvss": 5.9,
+      "cvss_versao": "4.0",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-29T00:18:45Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-29T00:18:45Z",
+      "primeira_noticia": "2026-12-30T10:09:22Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "exibido_em": "2026-12-30T23:13:34Z",
+      "prioridade": "P2",
+      "regra": "explorado fora das listas",
+      "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
+      "epss": {
+        "score": 0.0061,
+        "percentil": 0.5077,
+        "data": "2026-12-30"
+      }
     },
     {
       "cve": "CVE-2026-149358",
@@ -2290,7 +2892,7 @@
       "produto": "CAREL boss Supervisors",
       "titulo": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
       "resumo": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide…",
-      "nvd_checado_em": "2026-12-29T18:51:48Z",
+      "nvd_checado_em": "2026-12-30T23:13:34Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -2308,7 +2910,7 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T18:51:48Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "aguardando_nota_desde": "2026-12-29T12:00:00Z"
     },
@@ -2344,8 +2946,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0153,
-        "percentil": 0.7629,
-        "data": "2026-12-29"
+        "percentil": 0.7633,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
@@ -2384,14 +2986,14 @@
       "regra": "CVSS ≥ 9 em plataforma corporativa",
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "qtd": 1,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160551.json",
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.014,
-        "percentil": 0.7415,
-        "data": "2026-12-29"
+        "percentil": 0.7419,
+        "data": "2026-12-30"
       }
     },
     {
@@ -2426,13 +3028,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0074,
-        "percentil": 0.5643,
-        "data": "2026-12-29"
+        "percentil": 0.5645,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -2472,8 +3074,8 @@
       },
       "epss": {
         "score": 0.0084,
-        "percentil": 0.5967,
-        "data": "2026-12-29"
+        "percentil": 0.5971,
+        "data": "2026-12-30"
       }
     },
     {
@@ -2508,8 +3110,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0103,
-        "percentil": 0.6571,
-        "data": "2026-12-29"
+        "percentil": 0.6575,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -2583,8 +3185,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.013,
-        "percentil": 0.7213,
-        "data": "2026-12-29"
+        "percentil": 0.7217,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -2624,8 +3226,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.039,
-        "percentil": 0.9087,
-        "data": "2026-12-29"
+        "percentil": 0.9089,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -2708,13 +3310,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0184,
-        "percentil": 0.8024,
-        "data": "2026-12-29"
+        "percentil": 0.8026,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json",
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "kev": {
         "adicionado": "2026-12-22",
@@ -2790,8 +3392,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0217,
-        "percentil": 0.8341,
-        "data": "2026-12-29"
+        "percentil": 0.8344,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -2832,12 +3434,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0072,
-        "percentil": 0.5553,
-        "data": "2026-12-29"
+        "percentil": 0.5555,
+        "data": "2026-12-30"
       }
     },
     {
@@ -2877,8 +3479,8 @@
       },
       "epss": {
         "score": 0.0277,
-        "percentil": 0.8718,
-        "data": "2026-12-29"
+        "percentil": 0.872,
+        "data": "2026-12-30"
       }
     },
     {
@@ -2938,14 +3540,14 @@
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.014,
-        "percentil": 0.7406,
-        "data": "2026-12-29"
+        "score": 0.016,
+        "percentil": 0.7734,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -3007,12 +3609,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0163,
-        "percentil": 0.7778,
-        "data": "2026-12-29"
+        "percentil": 0.7782,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3074,12 +3676,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0556,
-        "percentil": 0.9329,
-        "data": "2026-12-29"
+        "percentil": 0.933,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3141,12 +3743,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0138,
-        "percentil": 0.7371,
-        "data": "2026-12-29"
+        "percentil": 0.7375,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3208,12 +3810,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0174,
-        "percentil": 0.7911,
-        "data": "2026-12-29"
+        "percentil": 0.7914,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3275,12 +3877,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0313,
-        "percentil": 0.8863,
-        "data": "2026-12-29"
+        "percentil": 0.8865,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3342,12 +3944,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0057,
-        "percentil": 0.4844,
-        "data": "2026-12-29"
+        "percentil": 0.4845,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3383,12 +3985,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0092,
-        "percentil": 0.6218,
-        "data": "2026-12-29"
+        "percentil": 0.6223,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3424,12 +4026,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       },
       "epss": {
         "score": 0.0099,
-        "percentil": 0.643,
-        "data": "2026-12-29"
+        "percentil": 0.6434,
+        "data": "2026-12-30"
       }
     },
     {
@@ -3464,13 +4066,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0069,
-        "percentil": 0.5454,
-        "data": "2026-12-29"
+        "percentil": 0.5456,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -3505,13 +4107,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0105,
-        "percentil": 0.6606,
-        "data": "2026-12-29"
+        "percentil": 0.6611,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-29T04:39:38Z"
+        "checado": "2026-12-30T23:13:34Z"
       }
     },
     {
@@ -3580,8 +4182,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0317,
-        "percentil": 0.8879,
-        "data": "2026-12-29"
+        "percentil": 0.8881,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -3655,8 +4257,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0092,
-        "percentil": 0.6208,
-        "data": "2026-12-29"
+        "percentil": 0.6213,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
@@ -3706,8 +4308,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0342,
-        "percentil": 0.8959,
-        "data": "2026-12-29"
+        "percentil": 0.8961,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
@@ -3757,8 +4359,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0184,
-        "percentil": 0.8033,
-        "data": "2026-12-29"
+        "percentil": 0.8036,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 3,
@@ -3808,8 +4410,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0744,
-        "percentil": 0.9477,
-        "data": "2026-12-29"
+        "percentil": 0.9478,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 3,
@@ -3897,89 +4499,7 @@
       "epss": {
         "score": 0.2396,
         "percentil": 0.9796,
-        "data": "2026-12-29"
-      }
-    },
-    {
-      "cve": "CVE-2026-154329",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-154329",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
-          "publicado": "2026-12-16T21:22:25Z",
-          "visto_em": "2026-12-18T16:47:37Z"
-        }
-      ],
-      "detectado": "2026-12-18T16:47:37Z",
-      "cvss": 9.9,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-16T21:22:25Z",
-      "resumo": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using…",
-      "nvd_checado_em": "2026-12-19T15:54:58Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-16T21:22:25Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
-      "ultima_atividade": "2026-12-16T21:22:25Z",
-      "exibido_em": "2026-12-18T16:47:37Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0106,
-        "percentil": 0.6654,
-        "data": "2026-12-29"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-29T04:39:38Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-73689",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-73689",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689",
-          "publicado": "2026-12-16T15:18:10Z",
-          "visto_em": "2026-12-16T20:18:35Z"
-        }
-      ],
-      "detectado": "2026-12-16T20:18:35Z",
-      "cvss": 9.3,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-16T15:18:10Z",
-      "resumo": "ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is…",
-      "nvd_checado_em": "2026-12-18T16:47:37Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-16T15:18:10Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-73689",
-      "ultima_atividade": "2026-12-16T15:18:10Z",
-      "exibido_em": "2026-12-16T20:18:35Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-29T04:39:38Z"
-      },
-      "epss": {
-        "score": 0.0105,
-        "percentil": 0.6613,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       }
     },
     {
@@ -4035,8 +4555,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.2887,
-        "percentil": 0.9825,
-        "data": "2026-12-29"
+        "percentil": 0.9826,
+        "data": "2026-12-30"
       },
       "cvss": 6.5,
       "cvss_versao": "3.1",
@@ -4102,8 +4622,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0351,
-        "percentil": 0.8986,
-        "data": "2026-12-29"
+        "percentil": 0.8988,
+        "data": "2026-12-30"
       },
       "cvss": 6.9,
       "cvss_versao": "4.0",
@@ -4170,7 +4690,7 @@
       "epss": {
         "score": 0.9881,
         "percentil": 0.9993,
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       "cvss": 7.6,
       "cvss_versao": "3.1",
@@ -4236,8 +4756,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.1714,
-        "percentil": 0.9726,
-        "data": "2026-12-29"
+        "percentil": 0.9727,
+        "data": "2026-12-30"
       },
       "cvss": 6.9,
       "cvss_versao": "4.0",
@@ -4303,8 +4823,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0206,
-        "percentil": 0.8246,
-        "data": "2026-12-29"
+        "percentil": 0.8248,
+        "data": "2026-12-30"
       },
       "cvss": 6.1,
       "cvss_versao": "3.1",
@@ -4375,8 +4895,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0225,
-        "percentil": 0.8395,
-        "data": "2026-12-29"
+        "percentil": 0.8398,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 1,
@@ -4442,8 +4962,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.028,
-        "percentil": 0.873,
-        "data": "2026-12-29"
+        "percentil": 0.8732,
+        "data": "2026-12-30"
       },
       "poc": {
         "qtd": 0,
@@ -4453,6 +4973,12 @@
     }
   ],
   "sem_cve": [
+    {
+      "fonte": "SecurityWeek",
+      "titulo": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "publicado": "2026-12-30T08:22:42Z"
+    },
     {
       "fonte": "BleepingComputer",
       "titulo": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -4536,24 +5062,6 @@
       "titulo": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
       "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
       "publicado": "2026-12-17T07:14:15Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "publicado": "2026-12-16T19:04:36Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "publicado": "2026-12-16T15:28:51Z"
-    },
-    {
-      "fonte": "SecurityWeek",
-      "titulo": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-      "publicado": "2026-12-16T09:30:43Z"
     }
   ]
 }
