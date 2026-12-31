@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T00:28:52Z",
+  "atualizado": "2026-12-31T18:48:40Z",
   "itens": [
     {
       "cve": "CVE-2026-160619",
@@ -35,6 +35,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -50,7 +58,7 @@
       "cvss_versao": "3.1",
       "cvss_fonte": "NVD",
       "publicado_nvd": "2026-12-29T00:18:45Z",
-      "nvd_checado_em": "2026-12-31T00:28:52Z",
+      "nvd_checado_em": "2026-12-31T18:48:40Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -61,15 +69,15 @@
       "primeira_vez": "2026-12-29T00:18:45Z",
       "primeira_noticia": "2026-12-30T10:09:22Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0148,
-        "percentil": 0.7552,
-        "data": "2026-12-30"
+        "score": 0.0389,
+        "percentil": 0.9088,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
@@ -136,13 +144,81 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0626,
-        "percentil": 0.9396,
-        "data": "2026-12-30"
+        "percentil": 0.9397,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json",
         "checado": "2026-12-30T23:13:34Z"
+      }
+    },
+    {
+      "cve": "CVE-2026-160777",
+      "fontes": [
+        {
+          "id": "nvd",
+          "nome": "NVD",
+          "titulo": "CVE-2026-160777",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+          "publicado": "2026-12-28T22:19:27Z",
+          "visto_em": "2026-12-31T18:48:40Z"
+        },
+        {
+          "id": "kev",
+          "nome": "CISA KEV",
+          "titulo": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+          "publicado": "2026-12-31",
+          "visto_em": "2026-12-31T18:48:40Z"
+        },
+        {
+          "id": "cisa-adv",
+          "nome": "CISA Advisories",
+          "titulo": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "publicado": "2026-12-31T12:00:00Z",
+          "visto_em": "2026-12-31T18:48:40Z"
+        }
+      ],
+      "detectado": "2026-12-31T18:48:40Z",
+      "kev": {
+        "adicionado": "2026-12-31",
+        "prazo": "2027-01-03",
+        "ransomware": "Unknown"
+      },
+      "produto": "Halo Service Solutions HaloPSA",
+      "titulo": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "resumo": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute…",
+      "cvss": 9.8,
+      "cvss_versao": "3.1",
+      "cvss_fonte": "CNA",
+      "publicado_nvd": "2026-12-28T22:19:27Z",
+      "nvd_checado_em": "2026-12-31T18:48:40Z",
+      "zero_day": true,
+      "zero_day_motivo": "CISA KEV",
+      "elegivel_por": [
+        "zero-day",
+        "CVSS ≥ 9",
+        "KEV"
+      ],
+      "primeira_vez": "2026-12-28T22:19:27Z",
+      "primeira_noticia": "2026-12-31T12:00:00Z",
+      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "ultima_atividade": "2026-12-31T12:00:00Z",
+      "exibido_em": "2026-12-31T18:48:40Z",
+      "prioridade": "P0",
+      "regra": "explorado + borda/acesso ou CVSS ≥ 9",
+      "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
+      "epss": {
+        "score": 0.0145,
+        "percentil": 0.7495,
+        "data": "2026-12-31"
+      },
+      "poc": {
+        "qtd": 2,
+        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160777.json",
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -205,12 +281,12 @@
       "epss": {
         "score": 0.0936,
         "percentil": 0.9568,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 2,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-139968.json",
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -288,13 +364,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0303,
-        "percentil": 0.8831,
-        "data": "2026-12-30"
+        "percentil": 0.8832,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json",
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -370,7 +446,7 @@
       "epss": {
         "score": 0.0384,
         "percentil": 0.9076,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       }
     },
     {
@@ -437,8 +513,8 @@
       },
       "epss": {
         "score": 0.0245,
-        "percentil": 0.8538,
-        "data": "2026-12-30"
+        "percentil": 0.8539,
+        "data": "2026-12-31"
       }
     },
     {
@@ -500,14 +576,14 @@
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.027,
-        "percentil": 0.8685,
-        "data": "2026-12-30"
+        "score": 0.0739,
+        "percentil": 0.9477,
+        "data": "2026-12-31"
       },
       "poc": {
-        "qtd": 1,
+        "qtd": 4,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152654.json",
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       },
       "kev": {
         "adicionado": "2026-12-28",
@@ -596,8 +672,8 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0333,
-        "percentil": 0.8934,
-        "data": "2026-12-30"
+        "percentil": 0.8935,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
@@ -638,6 +714,22 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "securityweek",
+          "nome": "SecurityWeek",
+          "titulo": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "publicado": "2026-12-31T10:30:44Z",
+          "visto_em": "2026-12-31T18:48:40Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -663,15 +755,15 @@
       "primeira_vez": "2026-12-17T17:20:29Z",
       "primeira_noticia": "2026-12-30T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0126,
-        "percentil": 0.7144,
-        "data": "2026-12-30"
+        "score": 0.0221,
+        "percentil": 0.8369,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -760,7 +852,7 @@
       "epss": {
         "score": 0.0287,
         "percentil": 0.8767,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       }
     },
     {
@@ -838,13 +930,13 @@
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
         "score": 0.0726,
-        "percentil": 0.9468,
-        "data": "2026-12-30"
+        "percentil": 0.9469,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -873,6 +965,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -899,15 +999,15 @@
       "primeira_vez": "2026-12-14T20:18:34Z",
       "primeira_noticia": "2026-12-30T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0068,
-        "percentil": 0.5402,
-        "data": "2026-12-30"
+        "score": 0.0167,
+        "percentil": 0.7829,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -949,6 +1049,22 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "thn",
+          "nome": "The Hacker News",
+          "titulo": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publicado": "2026-12-31T08:48:35Z",
+          "visto_em": "2026-12-31T18:48:40Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -975,15 +1091,15 @@
       "primeira_vez": "2026-12-14T20:18:33Z",
       "primeira_noticia": "2026-12-24T09:24:16Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0081,
-        "percentil": 0.5872,
-        "data": "2026-12-30"
+        "score": 0.0135,
+        "percentil": 0.7316,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1017,6 +1133,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -1043,15 +1167,15 @@
       "primeira_vez": "2026-12-14T20:18:33Z",
       "primeira_noticia": "2026-12-30T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.008,
-        "percentil": 0.5841,
-        "data": "2026-12-30"
+        "score": 0.014,
+        "percentil": 0.7418,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1085,6 +1209,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -1111,15 +1243,15 @@
       "primeira_vez": "2026-12-10T05:20:13Z",
       "primeira_noticia": "2026-12-30T12:00:00Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P0",
       "regra": "explorado + borda/acesso ou CVSS ≥ 9",
       "tratamento": "Explorado em borda, acesso, identidade ou CI/CD: corrigir em até 24h e caçar IOCs retroativos.",
       "epss": {
-        "score": 0.0076,
-        "percentil": 0.5711,
-        "data": "2026-12-30"
+        "score": 0.0169,
+        "percentil": 0.7859,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 2,
@@ -1195,12 +1327,12 @@
       "epss": {
         "score": 0.8246,
         "percentil": 0.9968,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       },
       "poc": {
-        "qtd": 2,
+        "qtd": 3,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125615.json",
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -1271,7 +1403,7 @@
       "epss": {
         "score": 0.6975,
         "percentil": 0.994,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
@@ -1317,7 +1449,7 @@
       "epss": {
         "score": 0.0066,
         "percentil": 0.5294,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       }
     },
     {
@@ -1353,12 +1485,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       },
       "epss": {
         "score": 0.0084,
-        "percentil": 0.5975,
-        "data": "2026-12-30"
+        "percentil": 0.5977,
+        "data": "2026-12-31"
       }
     },
     {
@@ -1419,8 +1551,8 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.0211,
-        "percentil": 0.8295,
-        "data": "2026-12-30"
+        "percentil": 0.8296,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1480,8 +1612,8 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.01,
-        "percentil": 0.6491,
-        "data": "2026-12-30"
+        "percentil": 0.6492,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1541,8 +1673,8 @@
       "tratamento": "Explorado em plataforma corporativa: confirmar inventário e corrigir em até 72h.",
       "epss": {
         "score": 0.0104,
-        "percentil": 0.6579,
-        "data": "2026-12-30"
+        "percentil": 0.658,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1568,7 +1700,7 @@
       "cvss_fonte": "CNA",
       "publicado_nvd": "2026-12-30T16:19:22Z",
       "resumo": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and…",
-      "nvd_checado_em": "2026-12-31T00:28:52Z",
+      "nvd_checado_em": "2026-12-31T18:48:40Z",
       "elegivel_por": [
         "CVSS ≥ 9"
       ],
@@ -1584,6 +1716,11 @@
         "qtd": 0,
         "link": null,
         "checado": "2026-12-31T00:28:52Z"
+      },
+      "epss": {
+        "score": 0.0081,
+        "percentil": 0.5894,
+        "data": "2026-12-31"
       }
     },
     {
@@ -1620,6 +1757,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -1645,15 +1790,15 @@
       "primeira_vez": "2026-12-29T00:18:45Z",
       "primeira_noticia": "2026-12-30T10:09:22Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0054,
-        "percentil": 0.4675,
-        "data": "2026-12-30"
+        "score": 0.0098,
+        "percentil": 0.6426,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1695,6 +1840,14 @@
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "publicado": "2026-12-30T12:00:00Z",
           "visto_em": "2026-12-30T23:13:34Z"
+        },
+        {
+          "id": "csn",
+          "nome": "Cyber Security News",
+          "titulo": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+          "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+          "publicado": "2026-12-31T11:08:19Z",
+          "visto_em": "2026-12-31T18:48:40Z"
         }
       ],
       "detectado": "2026-12-30T23:13:34Z",
@@ -1720,15 +1873,15 @@
       "primeira_vez": "2026-12-29T00:18:45Z",
       "primeira_noticia": "2026-12-30T10:09:22Z",
       "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
-      "ultima_atividade": "2026-12-30T12:00:00Z",
+      "ultima_atividade": "2026-12-31T11:08:19Z",
       "exibido_em": "2026-12-30T23:13:34Z",
       "prioridade": "P2",
       "regra": "explorado fora das listas",
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
-        "score": 0.0061,
-        "percentil": 0.5077,
-        "data": "2026-12-30"
+        "score": 0.0102,
+        "percentil": 0.6545,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1765,7 +1918,7 @@
       "produto": "CAREL boss Supervisors",
       "titulo": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
       "resumo": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide…",
-      "nvd_checado_em": "2026-12-30T23:13:34Z",
+      "nvd_checado_em": "2026-12-31T18:48:40Z",
       "zero_day": true,
       "zero_day_motivo": "CISA KEV",
       "elegivel_por": [
@@ -1819,13 +1972,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0153,
-        "percentil": 0.7633,
-        "data": "2026-12-30"
+        "percentil": 0.7635,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160651.json",
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -1865,8 +2018,8 @@
       },
       "epss": {
         "score": 0.014,
-        "percentil": 0.7419,
-        "data": "2026-12-30"
+        "percentil": 0.7421,
+        "data": "2026-12-31"
       }
     },
     {
@@ -1901,8 +2054,8 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0074,
-        "percentil": 0.5645,
-        "data": "2026-12-30"
+        "percentil": 0.5646,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -1943,12 +2096,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       },
       "epss": {
         "score": 0.0084,
-        "percentil": 0.5971,
-        "data": "2026-12-30"
+        "percentil": 0.5972,
+        "data": "2026-12-31"
       }
     },
     {
@@ -1983,13 +2136,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.0103,
-        "percentil": 0.6575,
-        "data": "2026-12-30"
+        "percentil": 0.6577,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -2058,13 +2211,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.013,
-        "percentil": 0.7217,
-        "data": "2026-12-30"
+        "percentil": 0.7218,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -2099,13 +2252,13 @@
       "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
       "epss": {
         "score": 0.039,
-        "percentil": 0.9089,
-        "data": "2026-12-30"
+        "percentil": 0.909,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -2183,8 +2336,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0184,
-        "percentil": 0.8026,
-        "data": "2026-12-30"
+        "percentil": 0.8027,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 4,
@@ -2265,13 +2418,13 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0217,
-        "percentil": 0.8344,
-        "data": "2026-12-30"
+        "percentil": 0.8345,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       }
     },
     {
@@ -2311,8 +2464,8 @@
       },
       "epss": {
         "score": 0.0072,
-        "percentil": 0.5555,
-        "data": "2026-12-30"
+        "percentil": 0.5556,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2348,12 +2501,12 @@
       "poc": {
         "qtd": 0,
         "link": null,
-        "checado": "2026-12-30T00:41:26Z"
+        "checado": "2026-12-31T18:48:40Z"
       },
       "epss": {
         "score": 0.0277,
-        "percentil": 0.872,
-        "data": "2026-12-30"
+        "percentil": 0.8721,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2414,8 +2567,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.016,
-        "percentil": 0.7734,
-        "data": "2026-12-30"
+        "percentil": 0.7735,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -2486,8 +2639,8 @@
       },
       "epss": {
         "score": 0.0163,
-        "percentil": 0.7782,
-        "data": "2026-12-30"
+        "percentil": 0.7783,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2553,8 +2706,8 @@
       },
       "epss": {
         "score": 0.0556,
-        "percentil": 0.933,
-        "data": "2026-12-30"
+        "percentil": 0.9331,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2620,8 +2773,8 @@
       },
       "epss": {
         "score": 0.0138,
-        "percentil": 0.7375,
-        "data": "2026-12-30"
+        "percentil": 0.7377,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2687,8 +2840,8 @@
       },
       "epss": {
         "score": 0.0174,
-        "percentil": 0.7914,
-        "data": "2026-12-30"
+        "percentil": 0.7916,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2754,8 +2907,8 @@
       },
       "epss": {
         "score": 0.0313,
-        "percentil": 0.8865,
-        "data": "2026-12-30"
+        "percentil": 0.8866,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2821,8 +2974,8 @@
       },
       "epss": {
         "score": 0.0057,
-        "percentil": 0.4845,
-        "data": "2026-12-30"
+        "percentil": 0.4843,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2862,8 +3015,8 @@
       },
       "epss": {
         "score": 0.0092,
-        "percentil": 0.6223,
-        "data": "2026-12-30"
+        "percentil": 0.6224,
+        "data": "2026-12-31"
       }
     },
     {
@@ -2903,90 +3056,8 @@
       },
       "epss": {
         "score": 0.0099,
-        "percentil": 0.6434,
-        "data": "2026-12-30"
-      }
-    },
-    {
-      "cve": "CVE-2026-154890",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-154890",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154890",
-          "publicado": "2026-12-17T15:26:11Z",
-          "visto_em": "2026-12-17T17:14:00Z"
-        }
-      ],
-      "detectado": "2026-12-17T17:14:00Z",
-      "cvss": 9.9,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-17T15:26:11Z",
-      "resumo": "A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0) role aggregation as utilized by OpenShift Data Foundation. OLMv0 automatically aggregates permissions for operator-owned custom resources into default Kubernetes roles. A user…",
-      "nvd_checado_em": "2026-12-17T17:14:00Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-17T15:26:11Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-154890",
-      "ultima_atividade": "2026-12-17T15:26:11Z",
-      "exibido_em": "2026-12-17T17:14:00Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0069,
-        "percentil": 0.5456,
-        "data": "2026-12-30"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-30T23:13:34Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-154729",
-      "fontes": [
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-154729",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154729",
-          "publicado": "2026-12-17T15:25:48Z",
-          "visto_em": "2026-12-17T17:14:00Z"
-        }
-      ],
-      "detectado": "2026-12-17T17:14:00Z",
-      "cvss": 9.8,
-      "cvss_versao": "3.1",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-17T15:25:48Z",
-      "resumo": "Nette php-generator before 4.2.5 contains a code injection vulnerability in Dumper::dumpArguments() that allows attackers to inject PHP code by supplying unvalidated array keys used as named-argument names. Attackers controlling array keys passed through the…",
-      "nvd_checado_em": "2026-12-17T17:14:00Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-17T15:25:48Z",
-      "primeira_noticia": null,
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-154729",
-      "ultima_atividade": "2026-12-17T15:25:48Z",
-      "exibido_em": "2026-12-17T17:14:00Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0105,
-        "percentil": 0.6611,
-        "data": "2026-12-30"
-      },
-      "poc": {
-        "qtd": 0,
-        "link": null,
-        "checado": "2026-12-30T23:13:34Z"
+        "percentil": 0.6436,
+        "data": "2026-12-31"
       }
     },
     {
@@ -3055,8 +3126,8 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0317,
-        "percentil": 0.8881,
-        "data": "2026-12-30"
+        "percentil": 0.8882,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 0,
@@ -3130,165 +3201,12 @@
       "tratamento": "Explorado, mas fora do parque típico de banco: se aparecer no inventário, é shadow IT; remover ou corrigir.",
       "epss": {
         "score": 0.0092,
-        "percentil": 0.6213,
-        "data": "2026-12-30"
+        "percentil": 0.6214,
+        "data": "2026-12-31"
       },
       "poc": {
         "qtd": 1,
         "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json",
-        "checado": "2026-12-31T00:28:52Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-150630",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
-          "link": "https://cybersecuritynews.com/php-releases-security-update/",
-          "publicado": "2026-12-17T15:06:19Z",
-          "visto_em": "2026-12-18T00:46:36Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-150630",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
-          "publicado": "2026-12-17T15:24:30Z",
-          "visto_em": "2026-12-25T17:48:22Z"
-        }
-      ],
-      "detectado": "2026-12-18T00:46:36Z",
-      "aguardando_nota_desde": "2026-12-17T15:06:19Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-17T15:06:19Z",
-      "primeira_noticia": "2026-12-17T15:06:19Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
-      "ultima_atividade": "2026-12-17T15:24:30Z",
-      "cvss": 9.2,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-17T15:24:30Z",
-      "resumo": "PHP Apache module memory corruption after an included script is aborted.\n\nPHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal…",
-      "nvd_checado_em": "2026-12-25T17:48:22Z",
-      "nota_chegou_em": "2026-12-25T17:48:22Z",
-      "exibido_em": "2026-12-25T17:48:22Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0342,
-        "percentil": 0.8961,
-        "data": "2026-12-30"
-      },
-      "poc": {
-        "qtd": 1,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150630.json",
-        "checado": "2026-12-31T00:28:52Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-151070",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
-          "link": "https://cybersecuritynews.com/php-releases-security-update/",
-          "publicado": "2026-12-17T15:06:19Z",
-          "visto_em": "2026-12-18T00:46:36Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-151070",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151070",
-          "publicado": "2026-12-17T15:24:38Z",
-          "visto_em": "2026-12-25T23:26:38Z"
-        }
-      ],
-      "detectado": "2026-12-18T00:46:36Z",
-      "aguardando_nota_desde": "2026-12-17T15:06:19Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-17T15:06:19Z",
-      "primeira_noticia": "2026-12-17T15:06:19Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-151070",
-      "ultima_atividade": "2026-12-17T15:24:38Z",
-      "cvss": 9.3,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-17T15:24:38Z",
-      "resumo": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.\n\nThe MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that…",
-      "nvd_checado_em": "2026-12-25T23:26:38Z",
-      "nota_chegou_em": "2026-12-25T23:26:38Z",
-      "exibido_em": "2026-12-25T23:26:38Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0184,
-        "percentil": 0.8036,
-        "data": "2026-12-30"
-      },
-      "poc": {
-        "qtd": 3,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151070.json",
-        "checado": "2026-12-31T00:28:52Z"
-      }
-    },
-    {
-      "cve": "CVE-2026-151113",
-      "fontes": [
-        {
-          "id": "csn",
-          "nome": "Cyber Security News",
-          "titulo": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
-          "link": "https://cybersecuritynews.com/php-releases-security-update/",
-          "publicado": "2026-12-17T15:06:19Z",
-          "visto_em": "2026-12-18T00:46:36Z"
-        },
-        {
-          "id": "nvd",
-          "nome": "NVD",
-          "titulo": "CVE-2026-151113",
-          "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151113",
-          "publicado": "2026-12-17T15:24:39Z",
-          "visto_em": "2026-12-25T23:26:38Z"
-        }
-      ],
-      "detectado": "2026-12-18T00:46:36Z",
-      "aguardando_nota_desde": "2026-12-17T15:06:19Z",
-      "elegivel_por": [
-        "CVSS ≥ 9"
-      ],
-      "primeira_vez": "2026-12-17T15:06:19Z",
-      "primeira_noticia": "2026-12-17T15:06:19Z",
-      "link_nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-151113",
-      "ultima_atividade": "2026-12-17T15:24:39Z",
-      "cvss": 9.2,
-      "cvss_versao": "4.0",
-      "cvss_fonte": "CNA",
-      "publicado_nvd": "2026-12-17T15:24:39Z",
-      "resumo": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory…",
-      "nvd_checado_em": "2026-12-25T23:26:38Z",
-      "nota_chegou_em": "2026-12-25T23:26:38Z",
-      "exibido_em": "2026-12-25T23:26:38Z",
-      "prioridade": "P2",
-      "regra": "CVSS ≥ 9 em plataforma corporativa",
-      "tratamento": "Crítico em plataforma corporativa, sem exploração: confirmar no inventário e corrigir no ciclo normal.",
-      "epss": {
-        "score": 0.0744,
-        "percentil": 0.9478,
-        "data": "2026-12-30"
-      },
-      "poc": {
-        "qtd": 3,
-        "link": "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151113.json",
         "checado": "2026-12-31T00:28:52Z"
       }
     },
@@ -3372,7 +3290,7 @@
       "epss": {
         "score": 0.2396,
         "percentil": 0.9796,
-        "data": "2026-12-30"
+        "data": "2026-12-31"
       }
     }
   ],
@@ -3454,18 +3372,6 @@
       "titulo": "Critical Ping Identity Vulnerability Exploited in Attacks",
       "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
       "publicado": "2026-12-18T11:41:57Z"
-    },
-    {
-      "fonte": "BleepingComputer",
-      "titulo": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "publicado": "2026-12-17T11:19:46Z"
-    },
-    {
-      "fonte": "The Hacker News",
-      "titulo": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "publicado": "2026-12-17T07:14:15Z"
     }
   ]
 }

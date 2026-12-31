@@ -478,7 +478,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0081,
+    "epss_max": 0.0135,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -500,6 +500,16 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "publicado": "2026-12-31T08:48:35Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P0"
@@ -527,7 +537,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.008,
+    "epss_max": 0.014,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -544,6 +554,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P0"
@@ -841,7 +856,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.8246,
-    "poc_qtd": 2,
+    "poc_qtd": 3,
     "fontes": [
       {
         "nome": "NVD",
@@ -1647,7 +1662,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0068,
+    "epss_max": 0.0167,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -1664,6 +1679,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P0"
@@ -3226,7 +3246,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0126,
+    "epss_max": 0.0221,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -3243,6 +3263,16 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "SecurityWeek",
+        "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+        "publicado": "2026-12-31T10:30:44Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P0"
@@ -3608,8 +3638,8 @@
     "exibido_em": "2026-12-25T23:26:38Z",
     "aguardando_nota_desde": "2026-12-18T05:21:26Z",
     "nota_chegou_em": "2026-12-25T23:26:38Z",
-    "epss_max": 0.027,
-    "poc_qtd": 1,
+    "epss_max": 0.0739,
+    "poc_qtd": 4,
     "fontes": [
       {
         "nome": "NVD",
@@ -4347,7 +4377,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0054,
+    "epss_max": 0.0098,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4369,6 +4399,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P2"
@@ -4395,7 +4430,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0061,
+    "epss_max": 0.0102,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4417,6 +4452,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P2"
@@ -4444,7 +4484,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0148,
+    "epss_max": 0.0389,
     "poc_qtd": 1,
     "fontes": [
       {
@@ -4466,6 +4506,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P0"
@@ -4497,6 +4542,50 @@
       }
     ],
     "prioridade_max": "P2"
+  },
+  "CVE-2026-160777": {
+    "cve": "CVE-2026-160777",
+    "produto": "Halo Service Solutions HaloPSA",
+    "titulo": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "cvss": 9.8,
+    "prioridade": "P0",
+    "elegivel_por": [
+      "zero-day",
+      "CVSS ≥ 9",
+      "KEV"
+    ],
+    "zero_day": true,
+    "kev": {
+      "adicionado": "2026-12-31",
+      "prazo": "2027-01-03",
+      "ransomware": "Unknown"
+    },
+    "primeira_vez": "2026-12-28T22:19:27Z",
+    "primeira_noticia": "2026-12-31T12:00:00Z",
+    "publicado_nvd": "2026-12-28T22:19:27Z",
+    "exibido_em": "2026-12-31T18:48:40Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": 0.0145,
+    "poc_qtd": 2,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+        "publicado": "2026-12-28T22:19:27Z"
+      },
+      {
+        "nome": "CISA KEV",
+        "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+        "publicado": "2026-12-31"
+      },
+      {
+        "nome": "CISA Advisories",
+        "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "publicado": "2026-12-31T12:00:00Z"
+      }
+    ],
+    "prioridade_max": "P0"
   },
   "CVE-2026-161211": {
     "cve": "CVE-2026-161211",
@@ -4559,7 +4648,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0081,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4838,7 +4927,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0076,
+    "epss_max": 0.0169,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -4855,6 +4944,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-30T12:00:00Z"
+      },
+      {
+        "nome": "Cyber Security News",
+        "link": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "publicado": "2026-12-31T11:08:19Z"
       }
     ],
     "prioridade_max": "P0"
