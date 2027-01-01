@@ -1969,7 +1969,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0333,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -3209,7 +3209,7 @@
     "aguardando_nota_desde": "2026-12-29T12:00:00Z",
     "nota_chegou_em": null,
     "epss_max": null,
-    "poc_qtd": 0,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "CISA KEV",
@@ -4485,7 +4485,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0389,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -4655,6 +4655,34 @@
         "nome": "NVD",
         "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
         "publicado": "2026-12-30T16:19:22Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  },
+  "CVE-2026-162952": {
+    "cve": "CVE-2026-162952",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.1,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2026-12-31T21:18:02Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2026-12-31T21:18:02Z",
+    "exibido_em": "2027-01-01T00:40:34Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162952",
+        "publicado": "2026-12-31T21:18:02Z"
       }
     ],
     "prioridade_max": "P2"
