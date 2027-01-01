@@ -1662,7 +1662,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0167,
+    "epss_max": 0.0317,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -2091,8 +2091,8 @@
     "exibido_em": "2026-12-28T21:31:28Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0936,
-    "poc_qtd": 2,
+    "epss_max": 0.109,
+    "poc_qtd": 1,
     "fontes": [
       {
         "nome": "NVD",
@@ -3190,10 +3190,11 @@
     "cve": "CVE-2026-149358",
     "produto": "CAREL boss Supervisors",
     "titulo": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-    "cvss": null,
-    "prioridade": "P2",
+    "cvss": 9.3,
+    "prioridade": "P0",
     "elegivel_por": [
       "zero-day",
+      "CVSS ≥ 9",
       "KEV"
     ],
     "zero_day": true,
@@ -3204,10 +3205,10 @@
     },
     "primeira_vez": "2026-12-29T00:00:00Z",
     "primeira_noticia": "2026-12-29T12:00:00Z",
-    "publicado_nvd": null,
+    "publicado_nvd": "2027-01-01T12:19:17Z",
     "exibido_em": "2026-12-29T18:51:48Z",
     "aguardando_nota_desde": "2026-12-29T12:00:00Z",
-    "nota_chegou_em": null,
+    "nota_chegou_em": "2027-01-01T18:52:56Z",
     "epss_max": null,
     "poc_qtd": 1,
     "fontes": [
@@ -3220,9 +3221,14 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
         "publicado": "2026-12-29T12:00:00Z"
+      },
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+        "publicado": "2027-01-01T12:19:17Z"
       }
     ],
-    "prioridade_max": "P2"
+    "prioridade_max": "P0"
   },
   "CVE-2026-149566": {
     "cve": "CVE-2026-149566",
@@ -3246,7 +3252,7 @@
     "exibido_em": "2026-12-30T23:13:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0221,
+    "epss_max": 0.0453,
     "poc_qtd": 0,
     "fontes": [
       {
@@ -4081,7 +4087,7 @@
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
     "epss_max": 0.0303,
-    "poc_qtd": 1,
+    "poc_qtd": 2,
     "fontes": [
       {
         "nome": "NVD",
@@ -4566,7 +4572,7 @@
     "exibido_em": "2026-12-31T18:48:40Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": 0.0145,
+    "epss_max": 0.0855,
     "poc_qtd": 2,
     "fontes": [
       {
@@ -4583,6 +4589,11 @@
         "nome": "CISA Advisories",
         "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
         "publicado": "2026-12-31T12:00:00Z"
+      },
+      {
+        "nome": "The Hacker News",
+        "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "publicado": "2027-01-01T05:47:13Z"
       }
     ],
     "prioridade_max": "P0"
@@ -4676,7 +4687,7 @@
     "exibido_em": "2027-01-01T00:40:34Z",
     "aguardando_nota_desde": null,
     "nota_chegou_em": null,
-    "epss_max": null,
+    "epss_max": 0.0296,
     "poc_qtd": 0,
     "fontes": [
       {
