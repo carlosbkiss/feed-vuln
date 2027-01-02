@@ -1,0 +1,30 @@
+{
+  "CVE-2026-156503": {
+    "cve": "CVE-2026-156503",
+    "produto": "",
+    "titulo": "",
+    "cvss": 9.8,
+    "prioridade": "P2",
+    "elegivel_por": [
+      "CVSS ≥ 9"
+    ],
+    "zero_day": false,
+    "kev": null,
+    "primeira_vez": "2027-01-01T20:18:34Z",
+    "primeira_noticia": null,
+    "publicado_nvd": "2027-01-01T20:18:34Z",
+    "exibido_em": "2027-01-02T00:44:31Z",
+    "aguardando_nota_desde": null,
+    "nota_chegou_em": null,
+    "epss_max": null,
+    "poc_qtd": 0,
+    "fontes": [
+      {
+        "nome": "NVD",
+        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+        "publicado": "2027-01-01T20:18:34Z"
+      }
+    ],
+    "prioridade_max": "P2"
+  }
+}
